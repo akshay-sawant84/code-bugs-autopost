@@ -15,7 +15,7 @@ import sys
 from collections import Counter
 from datetime import timedelta
 
-from common import (ROOT, SAME_DAY_KINDS, WEEKLY_KINDS, as_date, build_calendar, load_config,
+from common import (LEARNING_KINDS, ROOT, SAME_DAY_KINDS, WEEKLY_KINDS, as_date, build_calendar, load_config,
                     load_ledger, post_path, today_local)
 
 
@@ -56,25 +56,26 @@ def cmd_show(a):
 
 
 def kind_name(k: str) -> str:
-    return {"lesson": "Lesson", "concept": "Concept", "ai_tip": "AI tip", "claude_tip": "Claude tip",
-            "trend": "Trends"}[k]
+    return {"lesson": "Lesson", "concept": "Concept", "cheatsheet": "Cheat sheet", "ai_tip": "AI tip",
+            "claude_tip": "Claude tip", "trend": "Trends"}[k]
 
 
 def cmd_calendar(a):
     cfg = load_config()
     ledger = load_ledger()
     slots = build_calendar(cfg)
-    learning = [s for s in slots if s.kind in ("lesson", "concept")]
+    learning = [s for s in slots if s.kind in LEARNING_KINDS]
     c = Counter(s.kind for s in slots)
     lines = [
         "# Posting calendar", "",
         f"Generated from `config.yaml` + `curriculum/syllabus.yaml` ({cfg['schedule']['timezone']}). "
-        f"**{len(learning)} learning posts** ({c['lesson']} lessons, {c['concept']} concepts) from "
+        f"**{len(learning)} learning posts** ({c['lesson']} lessons, {c['concept']} concepts, "
+        f"{c['cheatsheet']} cheat sheets) from "
         f"{slots[0].date} to {learning[-1].date}, plus {c['trend']} trend posts and "
         f"{c['ai_tip'] + c['claude_tip']} weekend tips in that time. Trend posts and tips keep going after that.",
         "", "✅ published · 📝 written · 📡 written on the day (trends) · blank = not written yet", "",
-        "| Date | Time | Post | Type | Topic | Covers | |",
-        "|---|---|---|---|---|---|---|",
+        "| Date | Time | Post | Level | Type | Topic | Covers | |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for s in slots:
         d = as_date(s.date)
@@ -86,7 +87,7 @@ def cmd_calendar(a):
             status = "📡" if s.kind == "trend" else ""
         subs = ", ".join(str(x) for x in s.subtopics)
         esc = lambda t: t.replace("|", "\\|").replace("<", "&lt;").replace(">", "&gt;")
-        lines.append(f"| {d.strftime('%a %d %b')} | {s.time} | {s.series_label.title()} | {kind_name(s.kind)} | "
+        lines.append(f"| {d.strftime('%a %d %b')} | {s.time} | {s.series_label.title()} | {s.level.title()} | {kind_name(s.kind)} | "
                      f"{esc(s.title)} | {esc(subs)} | {status} |")
     (ROOT / "CALENDAR.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Wrote CALENDAR.md: {len(slots)} posts, learning path ends {learning[-1].date}")
@@ -95,7 +96,7 @@ def cmd_calendar(a):
 def cmd_summary(a):
     cfg = load_config()
     slots = build_calendar(cfg)
-    learning = [s for s in slots if s.kind in ("lesson", "concept")]
+    learning = [s for s in slots if s.kind in LEARNING_KINDS]
     by_track: dict[str, list] = {}
     for s in learning:
         by_track.setdefault(s.track, []).append(s)
@@ -103,7 +104,8 @@ def cmd_summary(a):
           f"({(as_date(learning[-1].date) - as_date(slots[0].date)).days // 7 + 1} weeks)")
     for tr, ss in by_track.items():
         conc = sum(1 for s in ss if s.kind == "concept")
-        print(f"  {tr:<14} {len(ss):>3} posts ({conc} concepts)  {ss[0].date} → {ss[-1].date}")
+        sheets = sum(1 for s in ss if s.kind == "cheatsheet")
+        print(f"  {tr:<14} {len(ss):>3} posts ({conc} concepts, {sheets} cheat sheets)  {ss[0].date} → {ss[-1].date}")
     per_week = Counter(s.kind for s in slots if s.date < (as_date(slots[0].date) + timedelta(days=7)).isoformat())
     print("First week:", dict(per_week), "=", sum(per_week.values()), "posts")
 

@@ -19,7 +19,7 @@
 html, body { width: 1080px; height: 1350px; overflow: hidden; }
 body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
 /* no programming ligatures: beginners must see the real characters (</, =>, !==) */
-code, pre, .badge, .pill, .tag, .ln, .n, .fname, .label, .k { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+code, pre, .badge, .pill, .tag, .ln, .n, .fname, .label, .k, .eyebrow, .sheet .k { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
 
 /* ── themes ───────────────────────────────────────────── */
 .theme-dark {
@@ -56,10 +56,16 @@ code, pre, .badge, .pill, .tag, .ln, .n, .fname, .label, .k { font-variant-ligat
 .post > * { position: relative; }
 
 /* ── header ───────────────────────────────────────────── */
-.top { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.top { display: flex; align-items: center; justify-content: space-between; height: 74px; }
 .brand { display: flex; align-items: center; gap: 16px; }
-.brand img { width: 60px; height: 60px; border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--card-border), 0 0 24px rgba(34,211,238,.25); }
+/* avatar: brand-gradient ring + gap, so the dark logo never blends into the background */
+.avatar { position: relative; width: 74px; height: 74px; border-radius: 50%; padding: 3.5px; flex: 0 0 auto;
+  background: conic-gradient(from 210deg, #67e8f9, #22d3ee, #3b82f6, #8b5cf6, #22d3ee, #67e8f9);
+  box-shadow: 0 0 22px rgba(34, 211, 238, .38), 0 0 2px rgba(103, 232, 249, .8); }
+.avatar .gap { display: block; width: 100%; height: 100%; border-radius: 50%; padding: 3px; background: var(--bg); }
+.avatar img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover;
+  background: #040828; filter: brightness(1.12) saturate(1.1); }
+.theme-light .avatar { box-shadow: 0 6px 18px rgba(37, 99, 235, .22); }
 .brand .handle { font-family: "Grotesk"; font-weight: 600; font-size: 28px; letter-spacing: -.01em; }
 .badge { display: flex; align-items: center; gap: 12px; padding: 12px 22px 12px 18px; border-radius: 999px;
   font-family: "Mono"; font-weight: 700; font-size: 23px; letter-spacing: .06em; text-transform: uppercase;
@@ -72,6 +78,31 @@ code, pre, .badge, .pill, .tag, .ln, .n, .fname, .label, .k { font-variant-ligat
 .badges { display: flex; align-items: center; gap: 12px; }
 .pill { font-family: "Mono"; font-weight: 700; font-size: 21px; letter-spacing: .08em; text-transform: uppercase;
   padding: 13px 18px; border-radius: 999px; background: var(--hl); color: #04102e; }
+
+/* level + type line above the title */
+.eyebrow { display: flex; align-items: center; gap: 14px; font-family: "Mono"; font-weight: 700;
+  font-size: calc(20px * var(--fit)); letter-spacing: .12em; text-transform: uppercase; margin-bottom: calc(-12px * var(--fit)); }
+.eyebrow .lvl { display: inline-flex; align-items: center; gap: 10px; }
+.eyebrow .lvl i { width: 34px; height: 8px; border-radius: 4px; display: inline-block; }
+.lvl-beginner { color: #34d399; } .lvl-beginner i { background: linear-gradient(90deg, #34d399 25%, rgba(52,211,153,.2) 25%); }
+.lvl-intermediate { color: #60a5fa; } .lvl-intermediate i { background: linear-gradient(90deg, #60a5fa 50%, rgba(96,165,250,.2) 50%); }
+.lvl-advanced { color: #c084fc; } .lvl-advanced i { background: linear-gradient(90deg, #c084fc 75%, rgba(192,132,252,.2) 75%); }
+.lvl-expert { color: #fb923c; } .lvl-expert i { background: #fb923c; }
+.theme-light .lvl-beginner { color: #059669; } .theme-light .lvl-intermediate { color: #2563eb; }
+.theme-light .lvl-advanced { color: #9333ea; } .theme-light .lvl-expert { color: #ea580c; }
+.eyebrow .sep { color: var(--faint); }
+.eyebrow .type { color: var(--muted); }
+
+/* cheat-sheet table */
+.sheet { border-radius: 20px; overflow: hidden; background: var(--card); border: 1.5px solid var(--card-border); }
+.theme-light .sheet { box-shadow: 0 8px 24px rgba(15, 23, 80, .05); }
+.sheet .row { display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); align-items: center;
+  gap: 22px; padding: calc(15px * var(--fit)) 26px; border-top: 1px solid var(--line); }
+.sheet .row:first-child { border-top: 0; }
+.sheet .row:nth-child(even) { background: color-mix(in srgb, var(--accent) 4%, transparent); }
+.sheet .k { font-family: "Mono"; font-weight: 600; font-size: calc(23px * var(--fit)); color: var(--chip-text); line-height: 1.35; }
+.sheet .k code.inl { font-size: 1em; padding: 0; background: none; }
+.sheet .v { font-size: calc(24px * var(--fit)); line-height: 1.38; font-weight: 500; }
 
 /* items: news cards / comparisons */
 .items { display: flex; flex-direction: column; gap: calc(16px * var(--fit)); }
@@ -154,11 +185,12 @@ b { font-weight: 700; }
 <body>
 <div class="post theme-{{ theme }}">
   <header class="top">
-    <div class="brand"><img src="{{ avatar }}" alt=""><span class="handle">{{ handle }}</span></div>
-    <div class="badges">{% if is_concept %}<span class="pill">Concept</span>{% endif %}<div class="badge"><span class="dot"></span>{{ series_label }}</div></div>
+    <div class="brand"><span class="avatar"><span class="gap"><img src="{{ avatar }}" alt=""></span></span><span class="handle">{{ handle }}</span></div>
+    <div class="badge"><span class="dot"></span>{{ series_label }}</div>
   </header>
 
   <main class="content" id="content">
+    {% if level %}<div class="eyebrow"><span class="lvl lvl-{{ level }}"><i></i>{{ level }}</span><span class="sep">/</span><span class="type">{{ kind_label }}</span></div>{% endif %}
     <h1 class="title">{{ title_html }}</h1>
     {% if subtitle_html %}<p class="subtitle">{{ subtitle_html }}</p>{% endif %}
 
@@ -166,6 +198,12 @@ b { font-weight: 700; }
     <ul class="points">
       {% for p in points_html %}<li><span class="n">{{ "%02d" % loop.index }}</span><span>{{ p }}</span></li>{% endfor %}
     </ul>
+    {% endif %}
+
+    {% if table %}
+    <div class="sheet">
+      {% for r in table %}<div class="row"><div class="k">{{ r[0] }}</div><div class="v">{{ r[1] }}</div></div>{% endfor %}
+    </div>
     {% endif %}
 
     {% if items %}

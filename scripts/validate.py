@@ -16,6 +16,7 @@ import re
 import sys
 from datetime import timedelta
 
+from check_code import check_snippet
 from common import (as_date, calendar_index, image_path, load_config, load_ledger, load_post,
                     all_post_ids, post_path, save_post, slot_date, today_local)
 
@@ -23,12 +24,12 @@ from common import (as_date, calendar_index, image_path, load_config, load_ledge
 LIMITS = {
     "title": 56, "subtitle": 120, "point": 95, "tip": 140,
     "code_lines": 13, "code_cols": 46, "caption": 1900, "alt_min": 60, "alt_max": 1000,
-    "item_tag": 14, "item_headline": 80, "item_why": 120,
+    "item_tag": 14, "item_headline": 80, "item_why": 120, "row_key": 34, "row_value": 70,
 }
 CAPTION_MAX_TOTAL = 2200        # Instagram's hard limit (caption + hashtags)
 MAX_HASHTAGS = 5                # Instagram's limit since Dec 2025
 TREND_SOURCE_MAX_AGE_DAYS = 10
-SYNC_FIELDS = ["slot", "kind", "series_label", "track", "accent", "next_up"]
+SYNC_FIELDS = ["slot", "kind", "series_label", "track", "accent", "next_up", "level"]
 REQUIRED = ["slot", "kind", "series_label", "track", "title", "caption", "hashtags", "alt_text"]
 WRAP_LANGS = ("text", "prompt", "markdown", "md")
 
@@ -67,16 +68,34 @@ def check(sid: str, post: dict, slot) -> list[str]:
     pts = post.get("points") or []
     items = post.get("items") or []
     code = post.get("code") or {}
+    table = post.get("table") or []
+    if post.get("table") and len(pts) > 2:
+        e.append("with a table, use at most 2 points")
     if kind == "trend":
         if not 3 <= len(items) <= 4:
             e.append(f"trend posts need 3-4 items (has {len(items)})")
         if len(pts) > 2:
             e.append("trend posts: at most 2 points (use items)")
     else:
-        if not 2 <= len(pts) <= 4 and not items:
+        if not 2 <= len(pts) <= 4 and not items and not table:
             e.append(f"needs 2-4 points (has {len(pts)})")
-    if kind in ("lesson", "concept") and not code.get("snippet") and not items:
-        e.append(f"{kind} posts need a code example (or comparison items)")
+    if kind == "cheatsheet" and not table:
+        e.append("cheat sheets need a table (rows of [syntax, meaning])")
+    if slot is not None and getattr(slot, "code_required", False) and not code.get("snippet"):
+        e.append(f"this {kind} must include a code example (only topics marked 'code: optional' may skip it)")
+    elif kind in ("lesson", "concept") and not (code.get("snippet") or items or table):
+        e.append(f"{kind} posts need a code example (or comparison items / a table)")
+    e += check_snippet(code)
+    if table:
+        if not 3 <= len(table) <= 10:
+            e.append(f"table needs 3-10 rows (has {len(table)})")
+        for i, row in enumerate(table, 1):
+            if not (isinstance(row, list) and len(row) == 2 and all(isinstance(x, str) and x for x in row)):
+                e.append(f"table row {i} must be [\"syntax\", \"meaning\"]"); continue
+            if len(strip_md(row[0])) > LIMITS["row_key"]:
+                e.append(f"table row {i} left cell longer than {LIMITS['row_key']} chars")
+            if len(strip_md(row[1])) > LIMITS["row_value"]:
+                e.append(f"table row {i} right cell longer than {LIMITS['row_value']} chars")
     for i, p in enumerate(pts, 1):
         if len(strip_md(p)) > LIMITS["point"]:
             e.append(f"point {i} longer than {LIMITS['point']} chars")

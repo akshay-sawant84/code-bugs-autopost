@@ -1,0 +1,51 @@
+name: Reschedule posts
+
+# Run this after changing curriculum/syllabus.yaml or the slots in config.yaml while posts are
+# already written: it moves each unpublished post to its new slot, fixes labels, the "next up"
+# footer and caption line, re-renders the images, updates CALENDAR.md and commits.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish          # never runs at the same time as publishing
+  cancel-in-progress: false
+
+jobs:
+  reschedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Move posts to their new slots
+        run: python scripts/reschedule.py
+      - name: Check and re-render
+        run: |
+          # Posts written under older rules may fail a newer check; they're kept here and the next
+          # "Generate posts" run rewrites any that still fail (you'll see them in its PR).
+          python scripts/validate.py --upcoming --fix || echo "::warning::Some posts need a rewrite; the next Generate posts run handles them."
+          python scripts/render.py --upcoming || echo "::warning::Some images didn't render; the next Generate posts run handles them."
+          python scripts/plan.py calendar
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content CALENDAR.md
+          git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
+          git commit -m "Reschedule posts to the current calendar"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: Summary
+        if: always()
+        run: |
+          echo "### Upcoming posts" >> "$GITHUB_STEP_SUMMARY"
+          python scripts/plan.py next --days 14 | python -c 'import json,sys; [print(f"- {s[\"slot_id\"]} · {s[\"series_label\"]} · {s[\"title\"]}") for s in json.load(sys.stdin)]' >> "$GITHUB_STEP_SUMMARY"

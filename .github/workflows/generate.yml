@@ -1,13 +1,13 @@
 name: Generate posts (Claude)
 
-# Thursdays: Claude writes every missing lesson, concept and tip for the next 10 days and opens
-# (or updates) one PR with previews. Sundays: catch-up run, only acts if something is missing.
+# Mondays and Thursdays: Claude writes every missing lesson, concept, cheat sheet and tip for the
+# next 10 days and opens (or updates) one PR with previews (about 9 posts each time).
 # Big batches are split into several Claude runs so hitting a usage limit never loses finished posts.
 # config.yaml → approval.weekly_posts: auto merges the PR automatically.
 on:
   schedule:
+    - cron: "41 4 * * 1"          # Monday 10:11 IST
     - cron: "41 4 * * 4"          # Thursday 10:11 IST
-    - cron: "41 4 * * 0"          # Sunday 10:11 IST (catch-up)
   workflow_dispatch:
     inputs:
       days:
@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DAYS: ${{ inputs.days || (github.event.schedule == '41 4 * * 0' && '5' || '10') }}
+  DAYS: ${{ inputs.days || '10' }}
   BRANCH: posts/next
 
 jobs:

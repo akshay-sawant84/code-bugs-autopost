@@ -28,7 +28,9 @@ TREND = {
     "dev": {"track": "Dev Trends", "label": "DEV TRENDS", "title": "Trending for developers this week"},
 }
 # Kinds Claude writes in the weekly batch vs. on the day itself (trends need fresh news)
-WEEKLY_KINDS = {"lesson", "concept", "ai_tip", "claude_tip"}
+LEARNING_KINDS = {"lesson", "concept", "cheatsheet"}
+WEEKLY_KINDS = LEARNING_KINDS | {"ai_tip", "claude_tip"}
+LEVELS = ["beginner", "intermediate", "advanced", "expert"]
 SAME_DAY_KINDS = {"trend"}
 
 
@@ -69,7 +71,7 @@ class Slot:
     slot_id: str
     date: str
     time: str                # "08:30", local time
-    kind: str                # lesson | concept | ai_tip | claude_tip | trend
+    kind: str                # lesson | concept | cheatsheet | ai_tip | claude_tip | trend
     number: int              # position within its track (or tip/trend count)
     total: int               # size of the track (0 for tips/trends)
     series_label: str        # "JAVASCRIPT 12/34" / "AI TIP 3" / "TECH NEWS · 15 DEC"
@@ -81,6 +83,8 @@ class Slot:
     code_file: str = "snippet"
     stream: str = ""
     focus: str = ""          # trends: news | dev
+    level: str = ""          # learning posts: beginner | intermediate | advanced | expert
+    code_required: bool = False   # lessons and most concepts must include a code snippet
     next_up: str = ""        # footer teaser for the following post
 
     def to_dict(self) -> dict:
@@ -145,7 +149,7 @@ def build_calendar(cfg: dict | None = None, syl: dict | None = None, until: date
                 sid = slot_id(d, s["time"])
                 typ = s["type"]
                 if typ == "path":
-                    name = s.get("stream")
+                    name = s.get("stream") or next(iter(streams))
                     if name not in streams or pos[name] >= len(streams[name]):
                         left = [k for k in streams if pos[k] < len(streams[k])]
                         if not left:
@@ -162,7 +166,9 @@ def build_calendar(cfg: dict | None = None, syl: dict | None = None, until: date
                         number=track_n[tr], total=totals[tr],
                         series_label=f"{tr.upper()} {track_n[tr]}/{totals[tr]}", track=tr,
                         title=it["title"], subtopics=list(it.get("subtopics", [])),
-                        accent=t["color"], code_lang=t["lang"], code_file=t["file"], stream=name))
+                        accent=t["color"], code_lang=t["lang"], code_file=t["file"], stream=name,
+                        level=it.get("level", ""),
+                        code_required=kind in ("lesson", "concept") and it.get("code") != "optional"))
                 elif typ in TIP_KIND:
                     kind = TIP_KIND[typ]
                     pool = pools[kind]

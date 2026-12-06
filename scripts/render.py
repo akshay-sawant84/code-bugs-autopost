@@ -77,14 +77,16 @@ def build_html(post: dict, cfg: dict, theme: str) -> str:
     pyg_css = re.sub(r"^pre \{.*$", "", pyg_css, flags=re.M)
     return tpl.render(
         fonts=(ROOT / "assets" / "fonts").as_uri(),
-        avatar=(ROOT / "brand" / "profile-picture.jpg").as_uri(),
+        avatar=(ROOT / "brand" / "avatar-post.png").as_uri(),
         theme=theme,
         accent=post.get("accent", "#22d3ee"),
         handle=cfg["brand"]["handle"],
         cta=html.escape(cfg["brand"].get("cta", "Save this for later")),
         series_label=html.escape(post["series_label"]),
         track=html.escape(post["track"]),
-        is_concept=post.get("kind") == "concept",
+        level=post.get("level", "") if post.get("kind") in ("lesson", "concept", "cheatsheet") else "",
+        kind_label={"lesson": "Lesson", "concept": "Concept", "cheatsheet": "Cheat sheet"}.get(post.get("kind"), ""),
+        table=[[inline(r[0]), inline(r[1])] for r in (post.get("table") or []) if isinstance(r, list) and len(r) == 2],
         items=[{"tag": html.escape(it.get("tag", "")), "headline": inline(it.get("headline", "")),
                 "why": inline(it.get("why", ""))} for it in post.get("items") or []],
         title_html=title_html(post["title"]),

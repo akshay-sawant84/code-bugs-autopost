@@ -68,6 +68,16 @@ class FakeInstagram:
         return FakeResp({"error": {"message": f"unexpected {path}", "code": 100}}, 400)
 
 
+from datetime import timedelta
+
+START = common.as_date(common.load_config()["schedule"]["start_date"])   # a Monday
+
+
+def day(n: int) -> str:
+    """Date n days after the start date, YYYY-MM-DD."""
+    return (START + timedelta(days=n)).isoformat()
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -89,25 +99,55 @@ class Base(unittest.TestCase):
 class PlannerTests(unittest.TestCase):
     def test_week_one(self):
         cal = common.build_calendar()
-        first = [(c.slot_id, c.series_label) for c in cal[:14]]
-        self.assertEqual(first[0], ("2026-12-14-0830", "HTML 1/6"))
-        self.assertEqual(first[1], ("2026-12-14-1930", "PYTHON 1/23"))
-        self.assertEqual(first[3], ("2026-12-15-1930", "TECH NEWS · 15 DEC"))
-        self.assertEqual(len(first), 14)                      # 14 posts a week
-        self.assertEqual(cal[0].next_up, "Tonight · Your first Python program")
-        self.assertEqual(cal[1].next_up, "Tomorrow · How the web works")
+        first = [(c.slot_id, c.series_label) for c in cal[:21]]
+        self.assertEqual(first[0], (f"{day(0)}-0830", "HTML 1/28"))
+        self.assertEqual(first[1], (f"{day(0)}-1300", "HTML 2/28"))     # one sequence, 3 a day
+        self.assertEqual(first[2], (f"{day(0)}-1930", "HTML 3/28"))
+        self.assertEqual(first[5][0], f"{day(1)}-1930")
+        self.assertTrue(first[5][1].startswith("TECH NEWS · "))
+        self.assertEqual(sum(1 for c in cal if c.date < day(7)), 21)   # 21 posts a week
+
+        self.assertEqual(cal[0].next_up, "Later today · How the web works")
+        self.assertEqual(cal[1].next_up, "Tonight · Document structure & the <head>")
+        self.assertTrue(all(c.level for c in cal if c.kind in common.LEARNING_KINDS))
 
     def test_every_learning_item_scheduled_once_in_order(self):
         syl = common.load_syllabus()
         cal = common.build_calendar()
-        learning = [c for c in cal if c.kind in ("lesson", "concept")]
+        learning = [c for c in cal if c.kind in common.LEARNING_KINDS]
         self.assertEqual(len(learning), sum(len(v) for v in syl["streams"].values()))
         for name, items in syl["streams"].items():
             self.assertEqual([c.title for c in learning if c.stream == name], [i["title"] for i in items])
 
-    def test_finishes_in_about_three_months(self):
+    def test_levels_go_up_within_each_track(self):
+        order = {l: i for i, l in enumerate(common.LEVELS)}
+        last = {}
+        for c in common.build_calendar():
+            if c.kind in common.LEARNING_KINDS:
+                self.assertGreaterEqual(order[c.level], last.get(c.track, 0), f"{c.track}: {c.title}")
+                last[c.track] = order[c.level]
+
+    def test_cheatsheet_sample_is_valid(self):
+        sample = json.loads((common.ROOT / "samples" / "cheatsheet-example.json").read_text())
+        sample["kind"] = "cheatsheet"
+        errs = [e for e in validate.check(f"{day(0)}-0830", sample, None) if "calendar" not in e and "slot" not in e]
+        self.assertEqual(errs, [])
+
+    def test_one_track_at_a_time(self):
+        tracks = [c.track for c in common.build_calendar() if c.kind in common.LEARNING_KINDS]
+        runs = [t for i, t in enumerate(tracks) if i == 0 or tracks[i - 1] != t]
+        self.assertEqual(len(runs), len(set(runs)), f"a track appears in more than one block: {runs}")
+
+    def test_finishes_in_about_four_months(self):
         cal = common.build_calendar()
-        self.assertLessEqual(cal[-1].date, "2027-03-31")
+        self.assertLessEqual(cal[-1].date, day(7 * 26))
+
+    def test_reschedule_is_a_no_op_on_current_posts(self):
+        import io, contextlib, reschedule
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            reschedule.main()
+        self.assertIn("0 post(s) moved", out.getvalue())
 
 
 class ValidatorTests(Base):
@@ -118,7 +158,7 @@ class ValidatorTests(Base):
             self.assertEqual(validate.check(f.stem, post, cal.get(f.stem)), [], f.stem)
 
     def test_catches_hashtag_mention_and_too_many_tags(self):
-        sid = "2026-12-14-0830"
+        sid = f"{day(0)}-0830"
         post = json.loads((self.tmp / "posts" / f"{sid}.json").read_text())
         post["caption"] += "\nAI Tip #1, mail me at asha@example.com"
         post["hashtags"] += ["#a", "#b"]
@@ -129,16 +169,43 @@ class ValidatorTests(Base):
 
     def test_trend_needs_recent_sources(self):
         sample = json.loads((common.ROOT / "samples" / "trend-example.json").read_text())
-        sid = "2026-12-15-1930"
+        sid = f"{day(1)}-1930"
         slot = common.slot_for(sid)
         for f in validate.SYNC_FIELDS:
             sample[f] = validate.slot_value(slot, f)
         errs = " | ".join(validate.check(sid, sample, slot))
         self.assertIn("at least 3 sources", errs)
-        sample["sources"] = [{"name": n, "url": "https://x.example/a", "date": "2026-12-14"} for n in "abc"]
+        sample["sources"] = [{"name": n, "url": "https://x.example/a", "date": day(0)} for n in "abc"]
         self.assertEqual(validate.check(sid, sample, slot), [])
-        sample["sources"][0]["date"] = "2026-11-20"
+        sample["sources"][0]["date"] = day(-25)
         self.assertIn("older than", " | ".join(validate.check(sid, sample, slot)))
+
+
+class CodeRuleTests(Base):
+    def test_lessons_must_have_code(self):
+        sid = f"{day(0)}-0830"                               # HTML 1/28, a lesson
+        post = json.loads((self.tmp / "posts" / f"{sid}.json").read_text())
+        post.pop("code")
+        errs = " | ".join(validate.check(sid, post, common.slot_for(sid)))
+        self.assertIn("must include a code example", errs)
+
+    def test_code_optional_topics_may_skip_code(self):
+        sid = f"{day(0)}-1300"                               # HTML 2/28 "How the web works" (cards)
+        post = json.loads((self.tmp / "posts" / f"{sid}.json").read_text())
+        self.assertFalse(post.get("code"))
+        self.assertEqual(validate.check(sid, post, common.slot_for(sid)), [])
+
+    def test_broken_code_is_rejected(self):
+        sid = f"{day(0)}-0830"
+        post = json.loads((self.tmp / "posts" / f"{sid}.json").read_text())
+        post["code"]["snippet"] = post["code"]["snippet"].replace("</body>", "")
+        errs = " | ".join(validate.check(sid, post, common.slot_for(sid)))
+        self.assertIn("is not closed", errs)
+
+    def test_most_topics_require_code(self):
+        cal = [c for c in common.build_calendar() if c.kind in ("lesson", "concept")]
+        self.assertGreaterEqual(sum(c.code_required for c in cal) / len(cal), 0.8)
+        self.assertTrue(all(c.code_required for c in cal if c.kind == "lesson"))
 
 
 class ScheduleTests(unittest.TestCase):
@@ -154,7 +221,7 @@ class ScheduleTests(unittest.TestCase):
 
 
 class PublishTests(Base):
-    SID = "2026-12-14-0830"
+    SID = f"{day(0)}-0830"
 
     def run_publish(self, fake, sid=SID):
         args = mock.Mock(slot=sid, dry_run=False, force=False)
@@ -204,22 +271,23 @@ class PublishTests(Base):
         cfg = common.load_config()
         z = common.tz(cfg)
         at = lambda t: datetime.fromisoformat(t).replace(tzinfo=z)
-        self.assertIsNone(publish.due_slot(cfg, at("2026-12-14 08:00"))[0])
-        self.assertEqual(publish.due_slot(cfg, at("2026-12-14 08:33"))[0], "2026-12-14-0830")
-        self.assertEqual(publish.due_slot(cfg, at("2026-12-14 19:33"))[0], "2026-12-14-1930")
-        # morning post still pending at 19:33 is far too late: skipped, evening one goes out
-        self.assertEqual(publish.due_slot(cfg, at("2026-12-14 23:55"))[0], None)
+        self.assertIsNone(publish.due_slot(cfg, at(f"{day(0)} 08:00"))[0])
+        self.assertEqual(publish.due_slot(cfg, at(f"{day(0)} 08:33"))[0], f"{day(0)}-0830")
+        self.assertEqual(publish.due_slot(cfg, at(f"{day(0)} 13:03"))[0], f"{day(0)}-1300")
+        self.assertEqual(publish.due_slot(cfg, at(f"{day(0)} 11:30"))[0], None)              # 08:30 too late now
+        # morning post still pending late at night is far too late: skipped
+        self.assertEqual(publish.due_slot(cfg, at(f"{day(0)} 23:55"))[0], None)
 
     def test_alerts_fire_once(self):
         cfg = common.load_config()
         z = common.tz(cfg)
         at = lambda t: datetime.fromisoformat(t).replace(tzinfo=z)
         # trend slot on 15 Dec 19:30 isn't written: alert in the first 20 minutes only
-        self.assertTrue(publish.due_slot(cfg, at("2026-12-15 19:33"))[2])
-        self.assertFalse(publish.due_slot(cfg, at("2026-12-15 19:53"))[2])
+        self.assertTrue(publish.due_slot(cfg, at(f"{day(1)} 19:33"))[2])
+        self.assertFalse(publish.due_slot(cfg, at(f"{day(1)} 19:53"))[2])
         # a written post that never went out: alert once, right after max_delay
-        self.assertTrue(publish.due_slot(cfg, at("2026-12-14 11:03"))[2])
-        self.assertFalse(publish.due_slot(cfg, at("2026-12-14 11:23"))[2])
+        self.assertTrue(publish.due_slot(cfg, at(f"{day(0)} 11:03"))[2])
+        self.assertFalse(publish.due_slot(cfg, at(f"{day(0)} 11:23"))[2])
 
 
 if __name__ == "__main__":

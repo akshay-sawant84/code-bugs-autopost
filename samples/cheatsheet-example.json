@@ -1,0 +1,54 @@
+{
+  "slot": "sample-cheatsheet",
+  "kind": "cheatsheet",
+  "level": "intermediate",
+  "series_label": "HTML 15/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Semantic text & media tags cheat sheet",
+  "title": "Semantic *layout* tags",
+  "subtitle": "Use these instead of a pile of divs. Screen readers and Google read them as page landmarks.",
+  "table": [
+    [
+      "`<header>`",
+      "Intro of the page or a section: logo, title, nav"
+    ],
+    [
+      "`<nav>`",
+      "A block of main navigation links"
+    ],
+    [
+      "`<main>`",
+      "The unique main content. Only one per page"
+    ],
+    [
+      "`<section>`",
+      "A themed group of content, usually with a heading"
+    ],
+    [
+      "`<article>`",
+      "Self-contained: a blog post, product card, comment"
+    ],
+    [
+      "`<aside>`",
+      "Related but secondary: sidebar, tips, ads"
+    ],
+    [
+      "`<footer>`",
+      "End of a page or section: links, copyright, author"
+    ]
+  ],
+  "tip": {
+    "label": "Rule of thumb",
+    "text": "If it would make sense on its own (shared or syndicated), it's an `<article>`. Otherwise, `<section>`."
+  },
+  "caption": "HTML 15/28 🐞 Semantic layout tags\n\n...\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Semantic text & media tags cheat sheet",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#accessibility",
+    "#frontend"
+  ],
+  "alt_text": "HTML 15 of 28, intermediate cheat sheet: Semantic layout tags. A table lists header, nav, main, section, article, aside and footer with what each is for. Tip: if it makes sense on its own it is an article, otherwise a section."
+}

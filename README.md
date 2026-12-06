@@ -7,17 +7,22 @@ Claude subscription), rendered as clean branded images, and published automatica
 
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| **08:30** | Web | Web | Web | Web | Web | | |
-| **11:30** | | | | | | AI tip | Claude tip |
-| **19:30** | Python | 📡 Tech news | Python | Python | 📡 Dev trends | Web | Python |
+| **08:30** | Course | Course | Course | Course | Course | Course | Course |
+| **13:00** | Course | Course | Course | Course | Course | 🤖 AI tip | Claude tip |
+| **19:30** | Course | 📡 Tech news | Course | Course | 📡 Dev trends | Course | Course |
 
-- **Web stream:** HTML → CSS → JavaScript → Git → Node.js → Docker / System design (84 posts)
-- **Python stream:** Python → Databases → PostgreSQL → FastAPI (54 posts)
-- **58 of the 138 are concept posts:** closures, hoisting, the event loop, debouncing, throttling,
-  CORS, JWT vs sessions, the GIL, decorators, ACID, indexes, N+1 queries, caching, rate limiting…
-- The whole learning path runs **14 Dec 2026 → 19 Mar 2027 (14 weeks)**. Trends and tips keep going after
-  that. Add a Phase 2 (React, TypeScript, DSA…) to `curriculum/syllabus.yaml` whenever you like.
-- See every slot in [`CALENDAR.md`](CALENDAR.md).
+- **One course, in order**, like a cheat-sheet book. Every "Course" slot is the next post, and each
+  track goes **beginner → intermediate → advanced → expert**:
+  HTML (28) → CSS (38) → JavaScript (69) → TypeScript (18) → React (36) → Next.js (25) → Git (13) →
+  Node.js (32) → Databases (15) → PostgreSQL (34) → Python (48) → FastAPI (25) → DevOps (16) →
+  System Design (24).
+- **421 posts:** 243 lessons (tested code), 153 concepts (closures, event loop, virtual DOM, ACID,
+  the GIL, caching, sharding…) and 25 cheat sheets (semantic tags, input types, array methods, Flexbox,
+  Grid, hooks, Git commands, SQL joins, Linux commands…). Every post shows its level.
+- The course runs **7 Dec 2026 → 28 May 2027** at 3 posts a day. Trend posts and tips keep going after
+  that. Add a Phase 2 to the end of `curriculum/syllabus.yaml` whenever you like.
+- See every slot in [`CALENDAR.md`](CALENDAR.md). Changed the order or the slots while posts are
+  already written? Run **Actions → Reschedule posts** and they move to their new places.
 
 ## How it works
 
@@ -120,7 +125,7 @@ so there's nothing to renew.
 
 | You want to… | Do this |
 |---|---|
-| Approve the week | Merge the "📝 Next posts" PR (fine to do on your phone) |
+| Approve posts | Merge the "📝 Next posts" PR on Monday and Thursday (fine to do on your phone) |
 | Approve a trend post | Merge the "📡 Trend post" PR before 19:30 (check the sources listed) |
 | Change one post | Edit `content/posts/<slot>.json`. The image re-renders automatically |
 | Have Claude redo a post | Delete its JSON in the PR. The next run writes it again |

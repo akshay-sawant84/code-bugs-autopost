@@ -9,37 +9,36 @@ brand:
 
 schedule:
   timezone: Asia/Kolkata
-  start_date: 2026-12-14        # first post goes out on this date
+  start_date: 2026-12-07        # first post goes out on this date
   max_delay_minutes: 150        # if publishing runs this late, skip the post instead of posting it late
   skip_dates: []                # e.g. [2026-12-25], no posts at all on these dates
 
-  # Weekly slots: 14 posts a week.
-  #   path    → next item from a learning stream in curriculum/syllabus.yaml
-  #             (web = HTML/CSS/JS/Git/Node/DevOps, python = Python/DB/Postgres/FastAPI)
+  # Weekly slots: 21 posts a week (3 a day).
+  #   path    → the NEXT item of the course in curriculum/syllabus.yaml (one sequence, read like a book)
   #   trends  → "what's trending" post, researched and written on the same day (focus: news | dev)
   #   ai_tools / claude → weekend tips
-  # If you change times, run `python scripts/check_schedule.py`: it tells you whether
-  # the publish workflow's cron still covers them.
+  # If you change times, run `python scripts/check_schedule.py`: it tells you whether the publish
+  # workflow's cron still covers them. After changing slots or the syllabus while posts are already
+  # written, run the "Reschedule posts" workflow so they move to their new slots.
   slots:
-    - { days: [mon, tue, wed, thu, fri], time: "08:30", type: path, stream: web }
-    - { days: [mon, wed, thu],           time: "19:30", type: path, stream: python }
-    - { days: [tue],                     time: "19:30", type: trends, focus: news }
-    - { days: [fri],                     time: "19:30", type: trends, focus: dev }
-    - { days: [sat],                     time: "11:30", type: ai_tools }
-    - { days: [sat],                     time: "19:30", type: path, stream: web }
-    - { days: [sun],                     time: "11:30", type: claude }
-    - { days: [sun],                     time: "19:30", type: path, stream: python }
+    - { days: [mon, tue, wed, thu, fri, sat, sun], time: "08:30", type: path }
+    - { days: [mon, tue, wed, thu, fri],           time: "13:00", type: path }
+    - { days: [mon, wed, thu, sat, sun],           time: "19:30", type: path }
+    - { days: [tue],                               time: "19:30", type: trends, focus: news }
+    - { days: [fri],                               time: "19:30", type: trends, focus: dev }
+    - { days: [sat],                               time: "13:00", type: ai_tools }
+    - { days: [sun],                               time: "13:00", type: claude }
 
 approval:
   # review → Claude opens a pull request, the post goes out only after you merge it
   # auto   → merged automatically (validation and the fit check still apply)
-  weekly_posts: review          # lessons, concepts and tips (one PR a week)
+  weekly_posts: review          # lessons, concepts, cheat sheets and tips (PR on Mon and Thu)
   trend_posts: review           # trend posts (PR around 10:15 AM; merge before 7:30 PM)
 
 generation:
   model: claude-opus-5-5
   days_ahead: 10                # weekly run writes everything missing in the next 10 days
-  posts_per_claude_run: 6       # big batches are split so a usage-limit stop never loses work
+  posts_per_claude_run: 7       # big batches are split so a usage-limit stop never loses work
 
 instagram:
   # unified   → "API setup with Unified login" (all new Meta apps): never-expiring system-user
