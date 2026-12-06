@@ -1,0 +1,33 @@
+{
+  "slot": "2026-12-22-0830",
+  "kind": "lesson",
+  "series_label": "HTML 6/6",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · This week in tech",
+  "title": "*Semantic* HTML",
+  "subtitle": "Tags that say what content is, so screen readers and Google understand your page.",
+  "points": [
+    "`<header>`, `<nav>`, `<main>`, `<footer>` name the parts of every page",
+    "`<article>` makes sense on its own (a blog post). `<section>` is one part of a page",
+    "`<meta name=\"description\">` in `<head>` is the summary search engines may show"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<header>\n  <nav><a href=\"/blog\">Blog</a></nav>\n</header>\n<main>\n  <article>\n    <h1>My first hackathon</h1>\n    <p>48 hours, 3 friends, 1 app.</p>\n  </article>\n</main>\n<footer>© 2026 Asha</footer>"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Screen reader users can jump straight to `<main>` or `<nav>`. With only `<div>` tags, there are no shortcuts."
+  },
+  "caption": "HTML 6/6 🐞 Semantic HTML and accessibility\n\nA <div> says nothing. A <nav> says \"this is the menu\". That difference matters to screen readers, search engines and the next developer.\n\n🔹 <header> → top of the page (logo, menu)\n🔹 <nav> → main navigation links\n🔹 <main> → the main content, once per page\n🔹 <article> → stands on its own (post, product card)\n🔹 <section> → one part of a page, usually with a heading\n🔹 <footer> → bottom info (copyright, contact)\n🔹 alt on images + <label> on inputs → accessible by default\n\nThat's the HTML series done! 🎉\n\nYour task: take a page you built earlier and replace your divs with semantic tags.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, the week's biggest tech news",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#webaccessibility",
+    "#codingforbeginners"
+  ],
+  "alt_text": "HTML 6 of 6: Semantic HTML. Points: header, nav, main and footer name the parts of every page; article makes sense on its own like a blog post while section is one part of a page; the meta description tag in the head is the summary search engines may show. Code shows a header containing a nav with a Blog link, a main element with an article titled My first hackathon and a paragraph, and a footer reading copyright 2026 Asha. Tip: screen reader users can jump straight to main or nav, but a page made only of divs gives them no shortcuts."
+}

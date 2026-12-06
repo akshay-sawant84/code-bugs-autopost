@@ -20,9 +20,9 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **138 
 | Sat 19 Dec | 19:30 | Html 5/6 | Lesson | Forms & inputs | &lt;form action method&gt;, input types, &lt;label for&gt;, required & validation | 📝 |
 | Sun 20 Dec | 11:30 | Claude Tip 1 | Claude tip | Use XML tags to structure long prompts for Claude |  | 📝 |
 | Sun 20 Dec | 19:30 | Python 4/23 | Lesson | Lists & tuples | indexing & slicing, append / extend, sort vs sorted, tuple unpacking | 📝 |
-| Mon 21 Dec | 08:30 | Web 2/3 | Concept | HTTP methods & status codes | GET / POST / PUT / PATCH / DELETE, 2xx 3xx 4xx 5xx, headers & body |  |
-| Mon 21 Dec | 19:30 | Python 5/23 | Lesson | Dictionaries & sets | get() with default, items() loop, set operations, remove duplicates |  |
-| Tue 22 Dec | 08:30 | Html 6/6 | Lesson | Semantic HTML & accessibility | header / nav / main / footer, section vs article, alt text & labels, meta tags for SEO |  |
+| Mon 21 Dec | 08:30 | Web 2/3 | Concept | HTTP methods & status codes | GET / POST / PUT / PATCH / DELETE, 2xx 3xx 4xx 5xx, headers & body | 📝 |
+| Mon 21 Dec | 19:30 | Python 5/23 | Lesson | Dictionaries & sets | get() with default, items() loop, set operations, remove duplicates | 📝 |
+| Tue 22 Dec | 08:30 | Html 6/6 | Lesson | Semantic HTML & accessibility | header / nav / main / footer, section vs article, alt text & labels, meta tags for SEO | 📝 |
 | Tue 22 Dec | 19:30 | Tech News · 22 Dec | Trends | This week in tech |  | 📡 |
 | Wed 23 Dec | 08:30 | Web 3/3 | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render |  |
 | Wed 23 Dec | 19:30 | Python 6/23 | Concept | Mutable vs immutable | what can change in place, the default argument trap, None as default |  |
