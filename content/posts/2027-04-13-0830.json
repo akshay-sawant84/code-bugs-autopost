@@ -1,0 +1,34 @@
+{
+  "slot": "2027-04-13-0830",
+  "title": "Variables & data *types*",
+  "subtitle": "A variable is a name for a value. Python works out the type for you.",
+  "points": [
+    "4 basic types: `int`, `float`, `str` and `bool`",
+    "`type(x)` tells you what kind of value `x` holds",
+    "Name things in snake_case: `total_price`, not `TotalPrice`"
+  ],
+  "code": {
+    "lang": "python",
+    "file": "main.py",
+    "snippet": "name = \"Asha\"        # str\nage = 21             # int\ncgpa = 8.7           # float\nis_placed = False    # bool\n\nprint(type(cgpa))    # <class 'float'>\nage = age + 1\nprint(name, age)     # Asha 22\n\nprint(\"5\" + \"5\")     # 55\nprint(5 + 5)         # 10"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`input()` always gives you a string. Convert it first: `age = int(input(\"Age? \"))`"
+  },
+  "caption": "Python 2/48 🐍 Variables and data types\n\nA variable is just a label stuck on a value. Change the value, the label stays.\n\n🔹 str → text in quotes: \"Asha\"\n🔹 int → whole numbers: 21\n🔹 float → decimals: 8.7\n🔹 bool → True or False (capital T and F!)\n\nLook at the last two lines: \"5\" + \"5\" joins text (55), while 5 + 5 adds numbers (10). The type changes what + does.\n\nYour task: make variables for your own name, age and favourite number, and print their types.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Numbers & math",
+  "hashtags": [
+    "#python",
+    "#learnpython",
+    "#learntocode",
+    "#codingforbeginners",
+    "#pythonprogramming"
+  ],
+  "alt_text": "Python 2 of 48: Variables and data types. Points: four basic types int, float, str and bool; type tells you what kind of value a variable holds; use snake_case names. Code assigns name Asha as str, age 21 as int, cgpa 8.7 as float and is_placed False as bool, prints the type of cgpa as class float, increases age to 22, and shows that the string 5 plus 5 gives 55 while the number 5 plus 5 gives 10. Common mistake: input always returns a string, so convert with int.",
+  "kind": "lesson",
+  "series_label": "PYTHON 2/48",
+  "track": "Python",
+  "accent": "#ffd43b",
+  "next_up": "Later today · Numbers & math",
+  "level": "beginner"
+}

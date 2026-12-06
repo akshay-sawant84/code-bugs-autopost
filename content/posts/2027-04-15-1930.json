@@ -1,0 +1,34 @@
+{
+  "slot": "2027-04-15-1930",
+  "title": "Lists & *tuples*",
+  "subtitle": "Lists hold values in order and can change. Tuples can't change.",
+  "points": [
+    "Indexes start at 0, and `-1` means the last item",
+    "Slicing `[1:3]` stops just before index 3",
+    "`.sort()` changes the list. `sorted()` gives you a new one"
+  ],
+  "code": {
+    "lang": "python",
+    "file": "main.py",
+    "snippet": "scores = [72, 95, 88]\nscores.append(64)\nprint(scores[0], scores[-1])  # 72 64\nprint(scores[1:3])  # [95, 88]\n\ntop = sorted(scores, reverse=True)\nprint(top)  # [95, 88, 72, 64]\n\npoint = (12.97, 77.59)  # a tuple\nlat, lng = point        # unpacking\nprint(lat)  # 12.97"
+  },
+  "tip": {
+    "label": "Did you know",
+    "text": "`(12.97, 77.59)` is roughly Bengaluru's latitude and longitude. Fixed pairs like this are perfect tuples."
+  },
+  "caption": "Python 9/48 🐍 Lists and tuples\n\nLists are Python's most-used data structure. Learn these and you can handle most beginner problems.\n\n🔹 [72, 95, 88] → a list: ordered, changeable\n🔹 scores[0] → first item, scores[-1] → last item\n🔹 scores[1:3] → a slice (stops BEFORE index 3)\n🔹 .append() → add to the end\n🔹 sorted() → new sorted list, .sort() → sorts in place\n🔹 (12.97, 77.59) → a tuple: like a list, but it can't change\n\nYour task: make a list of 5 marks, print the highest and lowest, and the average.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, List methods cheat sheet",
+  "hashtags": [
+    "#python",
+    "#learnpython",
+    "#learntocode",
+    "#pythonprogramming",
+    "#codingforbeginners"
+  ],
+  "alt_text": "Python 9 of 48: Lists and tuples. Points: indexes start at 0 and -1 is the last item; slicing 1 to 3 stops before index 3; sort changes the list while sorted returns a new one. Code appends 64 to a list of scores, prints the first and last items 72 and 64, the slice 95 and 88, a reverse-sorted copy, then unpacks the tuple 12.97, 77.59 into lat and lng. Tip: those numbers are roughly Bengaluru's coordinates, and fixed pairs like this suit tuples.",
+  "kind": "lesson",
+  "series_label": "PYTHON 9/48",
+  "track": "Python",
+  "accent": "#ffd43b",
+  "next_up": "Tomorrow · List methods cheat sheet",
+  "level": "beginner"
+}
