@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-11-1300",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "HTML 13/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Trending for developers this week",
+  "title": "Block vs inline: why *width* is ignored",
+  "subtitle": "Block elements are paragraphs in a notebook. Inline elements are words in a sentence.",
+  "points": [
+    "**Block** (`<div>`, `<p>`, `<h1>`): own line, full width",
+    "**Inline** (`<span>`, `<a>`): flows with text, ignores width/height",
+    "`inline-block`: stays in the line, but can be sized"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<style>\n  span { width: 300px; }   /* ❌ ignored */\n  a { display: inline-block;\n      width: 120px; }      /* ✅ works */\n</style>\n<div>Block: own line, full width</div>\n<p>Inline sits <span>inside the line</span>\n  next to <a href=\"/scores\">a link</a>.</p>"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Block vs inline? Block starts a new line and takes full width. Inline flows with text and ignores width and height."
+  },
+  "caption": "HTML 13/28 🐞 \"Why won't width work on my span?\"\n\nBecause <span> is inline. Every element has a default display type, and it decides how it sits on the page.\n\n🔹 Block: <div> <p> <h1>–<h6> <ul> <section> → own line, full width\n🔹 Inline: <span> <a> <strong> <em> <code> → inside the text, only as wide as its content\n🔹 inline-block → in the line, but you can size it (buttons, badges, tags)\n🔹 <div> = a box to group things. <span> = a hook to style a few words.\n🔹 Don't put a block like <div> inside a <p>: the browser closes the <p> early and your layout breaks\n\nYour task: show a cricket score like \"Ravi 87*\" where only 87* is orange and in a small rounded badge. Which display do you need?\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "hashtags": [
+    "#html",
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 13 of 28, intermediate concept: Block vs inline, why width is ignored. Points: block elements like div, p, h1 and ul start a new line, take full width and accept width and height; inline elements like span, a and strong flow with text and ignore width and height; display inline-block stays in the line but respects width, height and padding. Code shows CSS where width on a span is ignored but works on a link set to inline-block, then a full-width div and a paragraph with an inline span and link. Interview tip: block starts a new line and takes full width, inline flows with text and ignores width and height."
+}

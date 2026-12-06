@@ -1,0 +1,46 @@
+{
+  "slot": "2026-12-14-1930",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "HTML 20/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tomorrow · Accessibility essentials",
+  "title": "What happens when you type a *URL*",
+  "subtitle": "The classic interview question, in 4 steps.",
+  "items": [
+    {
+      "tag": "1 · DNS",
+      "headline": "The domain name becomes an IP address",
+      "why": "Browser cache, OS, then a DNS resolver. Cached answers are faster."
+    },
+    {
+      "tag": "2 · TCP + TLS",
+      "headline": "Open a connection, then encrypt it",
+      "why": "TCP handshake, then TLS checks the certificate: the 🔒 in https."
+    },
+    {
+      "tag": "3 · HTTP",
+      "headline": "GET / → 200 OK + the HTML",
+      "why": "The browser spots CSS, JS and images in it and requests them too."
+    },
+    {
+      "tag": "4 · Render",
+      "headline": "HTML → DOM, CSS → CSSOM → pixels",
+      "why": "Render tree → layout (sizes, positions) → paint."
+    }
+  ],
+  "tip": {
+    "label": "Interview tip",
+    "text": "Name all 4 stages first, then go deep on the one you know best."
+  },
+  "caption": "HTML 20/28 🐞 What happens when you type a URL\n\nYou type a website name, press Enter, and a second later there's a page. Here's that second, step by step:\n\n1️⃣ DNS → turns the name into an IP address\n2️⃣ TCP + TLS → connect to that server, then agree on encryption (https)\n3️⃣ HTTP → ask for the page, get HTML back, then fetch its CSS, JS and images\n4️⃣ Render → build the DOM and CSSOM, work out the layout, paint pixels\n\nGood to know: HTTP/3 swaps TCP for QUIC, which sets up the connection and encryption together. The steps stay the same idea.\n\nYour task: explain these 4 steps out loud in 60 seconds, like it's an interview.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Accessibility essentials",
+  "hashtags": [
+    "#webdevelopment",
+    "#howtheinternetworks",
+    "#learntocode",
+    "#codinginterview",
+    "#computerscience"
+  ],
+  "alt_text": "HTML 20 of 28, intermediate concept: What happens when you type a URL. Four numbered cards: 1, DNS, the domain name becomes an IP address via the browser cache, OS and a DNS resolver; 2, TCP and TLS, open a connection with a TCP handshake, then TLS checks the certificate for https; 3, HTTP, GET slash returns 200 OK and the HTML, and the browser requests CSS, JS and images too; 4, Render, HTML becomes the DOM and CSS the CSSOM, then render tree, layout and paint. Interview tip: name all 4 stages first, then go deep on one."
+}

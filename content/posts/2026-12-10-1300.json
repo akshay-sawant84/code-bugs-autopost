@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-10-1300",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "HTML 10/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Select, textarea, fieldset & buttons",
+  "title": "Form *validation* without JavaScript",
+  "subtitle": "Block empty or wrong values with a few attributes. The browser shows the error.",
+  "points": [
+    "`required` blocks submit while the field is empty",
+    "`minlength` / `maxlength` limit text length; `min` / `max` / `step` limit numbers and dates",
+    "`pattern` is a regex the **whole** value must match"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "register.html",
+    "snippet": "<form action=\"/register\" method=\"post\">\n  <label>Name <input name=\"name\" required\n    minlength=\"2\" maxlength=\"40\"></label>\n  <label>Age <input name=\"age\" type=\"number\"\n    min=\"18\" max=\"60\"></label>\n  <label>PIN <input name=\"pin\" required\n    pattern=\"\\d{6}\" title=\"6 digits\"></label>\n  <button>Register</button>\n</form>"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Anyone can skip browser checks. Always validate again on the server."
+  },
+  "caption": "HTML 10/28 🐞 Validation without writing JavaScript\n\nTry to submit this form with an empty name and the browser stops you and shows a message. Zero JS.\n\n1️⃣ required → can't be empty\n2️⃣ minlength=\"2\" maxlength=\"40\" → text length limits\n3️⃣ min=\"18\" max=\"60\" → number (or date) range; step=\"5\" allows only 18, 23, 28…\n4️⃣ pattern=\"\\d{6}\" → a regex: here, exactly 6 digits, like a PIN code\n5️⃣ title=\"6 digits\" → added to the error message so users know what's wrong\n\nYour task: add an email field that's required, and a username with pattern=\"[a-z0-9_]{3,15}\". Try to break it.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Select, textarea, fieldset & buttons",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#htmlforms"
+  ],
+  "alt_text": "HTML 10 of 28, beginner lesson: Form validation without JavaScript. Points: required blocks submit while a field is empty; minlength and maxlength limit text length, min, max and step limit numbers and dates; pattern is a regex the whole value must match, and title explains it in the error. Code shows a register form with a required name of 2 to 40 characters, an age number between 18 and 60, a required PIN that must be 6 digits, and a Register button. Good to know: browser checks help users but are not security, so validate again on the server."
+}

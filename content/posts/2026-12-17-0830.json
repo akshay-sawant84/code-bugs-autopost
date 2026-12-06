@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-17-0830",
+  "title": "*Links* & images",
+  "subtitle": "The two tags that turned plain documents into the web.",
+  "points": [
+    "`href` is where a link goes: another site, your own page, or a `#section`",
+    "`target=\"_blank\"` opens the link in a new tab. Use it for external sites",
+    "`alt` describes an image for screen readers, and shows if it fails to load"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<a href=\"https://developer.mozilla.org\"\n   target=\"_blank\">Learn on MDN</a>\n\n<a href=\"about.html\">About me</a>\n<a href=\"#contact\">Jump to contact</a>\n\n<img src=\"images/cat.jpg\"\n     alt=\"Orange cat asleep on a keyboard\"\n     width=\"400\">"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Write alt text as if you're describing the image over the phone. Purely decorative? Use `alt=\"\"`."
+  },
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#accessibility",
+    "#100daysofcode"
+  ],
+  "alt_text": "HTML 3 of 6: Links and images. Points: href sets where a link goes, including other sites, your own pages or a section; target blank opens a new tab; alt describes an image for screen readers. Code shows three anchor tags (external MDN link opening in a new tab, about.html, and #contact) and an img tag with src, alt and width. Tip: write alt text as if describing the image over the phone.",
+  "caption": "HTML 3/6 🐞 Links and images\n\nA web page without links is just a document. Today you learn the two tags that make the web a web.\n\n🔗 <a href=\"...\"> → a link\n  • https://... → another website\n  • about.html → a page in your own project (relative path)\n  • a # followed by an id → jumps to that section of the page\n\n🖼️ <img src=\"...\" alt=\"...\"> → an image\n  • src → where the image file is\n  • alt → what the image shows (important for accessibility and SEO)\n  • img has no closing tag\n\nTry it: add a photo of your desk to your first page, with a good alt text.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow morning, lists and tables",
+  "kind": "lesson",
+  "series_label": "HTML 26/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Web Components: custom elements, template & slot",
+  "level": "advanced"
+}
