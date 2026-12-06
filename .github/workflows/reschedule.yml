@@ -47,5 +47,10 @@ jobs:
       - name: Summary
         if: always()
         run: |
-          echo "### Upcoming posts" >> "$GITHUB_STEP_SUMMARY"
-          python scripts/plan.py next --days 14 | python -c 'import json,sys; [print(f"- {s[\"slot_id\"]} · {s[\"series_label\"]} · {s[\"title\"]}") for s in json.load(sys.stdin)]' >> "$GITHUB_STEP_SUMMARY"
+          python scripts/plan.py next --days 14 > /tmp/upcoming.json
+          python - >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          import json
+          print("### Upcoming posts")
+          for s in json.load(open("/tmp/upcoming.json")):
+              print(f"- {s['slot_id']} · {s['series_label']} · {s['title']}")
+          EOF

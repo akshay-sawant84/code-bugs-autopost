@@ -241,7 +241,9 @@ def due_slot(cfg: dict, now: datetime | None = None) -> tuple[str | None, list[s
         if not post_path(sid).exists():
             notes.append(f"{label}: not written")
             if 0 <= late < ALERT_WINDOW_MIN:
-                hint = ("Merge today's trend PR" if slot.kind == "trend"
+                hint = ("Merge today's trend PR (if there's none, open today's 'Trend post' run: "
+                        "Claude may have found no solid news, and then this slot is simply skipped)"
+                        if slot.kind == "trend"
                         else "Merge the open posts PR, or run the 'Generate posts' workflow")
                 alerts.append(f"{label} should go out at {at:%H:%M} but doesn't exist on main. {hint}.")
             continue

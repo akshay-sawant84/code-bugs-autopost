@@ -58,8 +58,17 @@ jobs:
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(ls:*)"
 
       - name: Check and render
+        id: check
         if: steps.plan.outputs.slot != ''
         run: |
+          if [ ! -f "content/posts/${{ steps.plan.outputs.slot }}.json" ]; then
+            echo "::warning::Claude didn't write a trend post today (not enough solid, well-sourced news). This slot is skipped."
+            echo "### No trend post today" >> "$GITHUB_STEP_SUMMARY"
+            echo "Claude couldn't find 3 well-sourced stories, so nothing will be posted at this slot." >> "$GITHUB_STEP_SUMMARY"
+            echo "written=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "written=true" >> "$GITHUB_OUTPUT"
           python scripts/validate.py --fix "${{ steps.plan.outputs.slot }}"
           python scripts/render.py "${{ steps.plan.outputs.slot }}"
           python scripts/pr_body.py "posts/trend-${{ steps.plan.outputs.slot }}" --kinds trend > /tmp/pr.md
@@ -67,7 +76,7 @@ jobs:
 
       - name: Open the PR
         id: pr
-        if: steps.plan.outputs.slot != ''
+        if: steps.check.outputs.written == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: posts/trend-${{ steps.plan.outputs.slot }}
