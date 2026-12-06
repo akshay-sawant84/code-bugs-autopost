@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-13-1930",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "HTML 17/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tomorrow · Audio, video & iframes",
+  "title": "Section vs article vs *div*",
+  "subtitle": "Like a newspaper: an article is a story you can cut out, a section is the Sports page.",
+  "points": [
+    "Makes sense shared on its own (post, product card, comment)? → `<article>`",
+    "A themed group of content with its own heading? → `<section>`",
+    "Just a box for styling or layout, no meaning? → `<div>`"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<main>\n  <section>\n    <h2>Campus sports</h2>\n    <article>\n      <h3>Asha's team wins the cup</h3>\n      <p>Final score: 162/4 in 18 overs.</p>\n    </article>\n  </section>\n  <div class=\"ad-banner\">Chai: 2 for ₹20</div>\n</main>"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Can an `<article>` hold `<section>`s, and a section hold articles? Yes, both. Nest by meaning, not by a fixed rule."
+  },
+  "caption": "HTML 17/28 🐞 Section vs article vs div\n\nWrapping everything in <div>? Or swapped every div for <section>? Both miss the point. Ask one question per box:\n\n1️⃣ Could it be shared on its own and still make sense? → <article> (blog post, tweet, product card, comment)\n2️⃣ Is it a themed chunk with a heading? → <section> (\"Campus sports\", \"Pricing\", \"FAQ\")\n3️⃣ Is it only there for CSS or layout? → <div>\n\nScreen readers and search engines use this to understand your page. A div tells them nothing, and that's fine when there's nothing to tell.\n\nYour task: open your last project, find 3 divs and decide if each should stay a div.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Audio, video & iframes",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#semantichtml"
+  ],
+  "alt_text": "HTML 17 of 28, intermediate concept: Section vs article vs div. Subtitle compares them to a newspaper: an article is a story you can cut out, a section is the Sports page. Points: use article if it makes sense shared on its own, section for a themed group with a heading, div for a styling box with no meaning. Code shows a main element with a section headed Campus sports that holds an article about Asha's team winning the cup, followed by a div with class ad-banner for a chai stall offer. Interview tip: articles can hold sections and sections can hold articles; nest by meaning."
+}

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-15-0830",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "HTML 21/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · ARIA: roles & attributes",
+  "title": "Accessibility *essentials*",
+  "subtitle": "Screen readers, keyboards, bright sunlight on a phone: build pages everyone can use.",
+  "points": [
+    "`alt` says what the image tells you. Decorative images get `alt=\"\"`",
+    "Every input needs a `<label>`. A placeholder disappears and isn't a label",
+    "Tab order follows your HTML order. Avoid `tabindex` above 0"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<!-- ❌ tells a screen reader nothing -->\n<img src=\"sales.png\" alt=\"image\">\n<!-- ✅ says what the chart shows -->\n<img src=\"sales.png\"\n  alt=\"Sales doubled from January to June\">\n<img src=\"divider.png\" alt=\"\">\n\n<label for=\"phone\">Phone number</label>\n<input id=\"phone\" type=\"tel\">\n\n<button type=\"submit\">Pay ₹499</button>"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`outline: none` hides where keyboard users are on the page. Restyle focus with `:focus-visible` instead."
+  },
+  "caption": "HTML 21/28 🐞 Accessibility essentials\n\nIf someone can't see your page or can't use a mouse, can they still order the chai? These 5 habits cover most of it.\n\n🔹 Alt text → describe what the image means, not \"image of\". Decorative? alt=\"\"\n🔹 Labels → <label for> linked to the input's id. Clicking the label focuses the input too\n🔹 Keyboard → real <button> and <a> tags work with Tab and Enter for free\n🔹 Focus order → follows the HTML order, so write HTML in the order people read\n🔹 Contrast → at least 4.5:1 for normal text, 3:1 for large text (WCAG AA)\n\nYour task: unplug your mouse and try to use your own project with only Tab, Enter and Space.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, ARIA: roles & attributes",
+  "hashtags": [
+    "#html",
+    "#webaccessibility",
+    "#webdevelopment",
+    "#learntocode",
+    "#a11y"
+  ],
+  "alt_text": "HTML 21 of 28, advanced lesson: Accessibility essentials. Points: alt says what the image tells you and decorative images get an empty alt; every input needs a label because a placeholder disappears; tab order follows HTML order, so avoid tabindex above 0. Code shows a wrong image with alt image, a correct image with alt Sales doubled from January to June, a decorative divider with an empty alt, a label for a phone number input with type tel, and a submit button saying Pay 499 rupees. Common mistake: outline none hides keyboard focus; restyle it with focus-visible instead."
+}

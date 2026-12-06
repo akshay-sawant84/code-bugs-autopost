@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-14-1300",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "HTML 19/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · What happens when you type a URL",
+  "title": "Meta tags & *SEO* basics",
+  "subtitle": "A few lines in `<head>` decide how your page looks on Google and in WhatsApp link previews.",
+  "points": [
+    "`<title>` + `description` are what Google often shows in search results",
+    "`canonical` names the original URL when copies exist (`?utm=`, `?ref=`)",
+    "`og:` tags build the preview card on WhatsApp, LinkedIn and X"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<head>\n  <title>Masala Chai | Asha's Kitchen</title>\n  <meta name=\"description\"\n    content=\"Ginger chai in 10 minutes.\">\n  <link rel=\"canonical\"\n    href=\"https://ashaskitchen.in/chai\">\n  <meta property=\"og:title\"\n    content=\"Masala Chai\">\n  <meta property=\"og:image\"\n    content=\"https://ashaskitchen.in/og.jpg\">\n  <link rel=\"icon\" href=\"/favicon.ico\">\n</head>"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "A leftover `<meta name=\"robots\" content=\"noindex\">` from testing keeps your page out of Google."
+  },
+  "caption": "HTML 19/28 🐞 Meta tags & SEO basics\n\nShared your project link and got a blank, ugly preview? These tags fix that.\n\n🔹 <title> → the tab text and the blue link on Google. Keep it short and unique per page\n🔹 description → the summary under it (Google can rewrite it, but a good one helps)\n🔹 canonical → \"this is the real URL\", so copies with ?utm= don't compete\n🔹 og:title, og:image → the WhatsApp/LinkedIn card. Use a full https:// image URL\n🔹 robots noindex → hides a page from search (login, thank-you pages)\n🔹 rel=\"icon\" → the favicon in the browser tab\n\nGood to know: Google ignores the old keywords meta tag.\n\nYour task: add these tags to your portfolio, deploy it, and paste the link in a chat to see the preview.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, What happens when you type a URL",
+  "hashtags": [
+    "#html",
+    "#seo",
+    "#webdevelopment",
+    "#learntocode",
+    "#100daysofcode"
+  ],
+  "alt_text": "HTML 19 of 28, intermediate lesson: Meta tags and SEO basics. Points: title and description are what Google often shows in results; canonical names the original URL when copies with utm or ref parameters exist; og tags build the link preview card on WhatsApp, LinkedIn and X. Code shows a head element with a title Masala Chai, Asha's Kitchen, a meta description, a canonical link, og:title and og:image meta tags with a full image URL, and a favicon link. Common mistake: a leftover robots noindex meta tag from testing keeps your page out of Google."
+}

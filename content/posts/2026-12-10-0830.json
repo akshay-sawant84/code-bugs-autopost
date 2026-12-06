@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-10-0830",
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "HTML 9/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Form validation without JavaScript",
+  "title": "Input types *cheat sheet*",
+  "subtitle": "One `<input>` tag, many jobs. Pick one with `type=\"…\"`.",
+  "table": [
+    [
+      "`text`",
+      "The default: one line of any text"
+    ],
+    [
+      "`email`",
+      "Checks the format; phones show the @ keyboard"
+    ],
+    [
+      "`password`",
+      "Hides what you type"
+    ],
+    [
+      "`number` / `range`",
+      "Number box / slider; both take min, max, step"
+    ],
+    [
+      "`date` / `time`",
+      "Native pickers (`datetime-local` = both)"
+    ],
+    [
+      "`checkbox` / `radio`",
+      "Tick many / pick one (radios share a name)"
+    ],
+    [
+      "`file`",
+      "File picker; `accept` limits the file types"
+    ],
+    [
+      "`tel` / `url` / `color`",
+      "Phone keypad / URL check / colour picker"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`type=\"number\"` for phone numbers. Use `type=\"tel\"`, and `inputmode=\"numeric\"` for OTPs."
+  },
+  "caption": "HTML 9/28 🐞 Input types cheat sheet\n\nChange one word, type=\"...\", and the browser gives you a date picker, a slider or a number keypad for free.\n\n🔹 email / url → format checks, no JavaScript\n🔹 password → hidden as dots\n🔹 number / range → min, max and step limit the values\n🔹 date / time / datetime-local → native pickers on every phone\n🔹 checkbox → many choices, radio → one choice (same name = one group)\n🔹 file → accept=\"image/*\" or accept=\".pdf\" filters the picker\n🔹 tel → phone keypad on mobile\n\nYour task: build a mini \"Book a cricket net\" form: name, phone (tel), date, time slot (radio) and a \"Need a bat?\" checkbox.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Form validation without JavaScript",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#htmlforms"
+  ],
+  "alt_text": "HTML 9 of 28, beginner cheat sheet: Input types, picked with the type attribute. Rows: text is the default single line; email checks the format and shows the @ keyboard; password hides what you type; number and range give a number box or slider with min, max and step; date and time give native pickers, datetime-local gives both; checkbox lets you tick many, radio lets you pick one when they share a name; file opens a file picker and accept limits file types; tel, url and color give a phone keypad, URL check and colour picker. Common mistake: using type number for phone numbers; use type tel, and inputmode numeric for OTPs."
+}

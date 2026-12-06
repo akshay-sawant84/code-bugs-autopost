@@ -1,0 +1,54 @@
+{
+  "slot": "2026-12-13-0830",
+  "kind": "cheatsheet",
+  "level": "intermediate",
+  "series_label": "HTML 16/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Use XML tags to structure long prompts for Claude",
+  "title": "Semantic text & *media* cheat sheet",
+  "subtitle": "Built-in tags for captions, dates, FAQs and popups. Less JavaScript, better meaning.",
+  "table": [
+    [
+      "`<figure>`",
+      "Self-contained image, chart or code example"
+    ],
+    [
+      "`<figcaption>`",
+      "Caption for its figure (first or last child)"
+    ],
+    [
+      "`<details>` `<summary>`",
+      "Click-to-expand box, like an FAQ. No JavaScript"
+    ],
+    [
+      "`<time datetime>`",
+      "Machine-readable date, e.g. 2026-12-13. Text can say \"Sunday\""
+    ],
+    [
+      "`<dialog>`",
+      "A popup box, hidden until you open it"
+    ],
+    [
+      "`dialog.showModal()`",
+      "Opens it as a modal: backdrop, and Esc closes it"
+    ],
+    [
+      "`method=\"dialog\"`",
+      "On a form inside it: submitting closes the dialog"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`<address>` isn't for any address in your text. It's only contact info for the author of the page or article."
+  },
+  "caption": "HTML 16/28 🐞 Semantic text & media cheat sheet\n\nBefore you reach for a JavaScript library, check if HTML already has a tag for it. These five often do the job alone.\n\n🔹 <figure> works for images, charts, code and quotes. Add <figcaption> as its first or last child\n🔹 <details> + <summary> = an accordion with keyboard support built in. Add open to start it expanded\n🔹 <time> keeps the date readable for humans and machines: \"Sunday\" on screen, 2026-12-13 in datetime\n🔹 <dialog> + showModal() gives you a modal with a backdrop, and Esc closes it\n🔹 <address> = contact details of the author, not every address on the page\n\nYour task: build a 3-question FAQ for your college fest page using only <details> and <summary>.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, XML tags for Claude prompts",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper",
+    "#semantichtml"
+  ],
+  "alt_text": "HTML 16 of 28, intermediate cheat sheet: Semantic text and media tags. Rows: figure holds a self-contained image, chart or code example; figcaption is its caption, first or last child; details with summary makes a click-to-expand box like an FAQ with no JavaScript; time with a datetime attribute gives a machine-readable date like 2026-12-13 while the visible text can say Sunday; dialog is a popup box hidden until opened; dialog.showModal() opens it as a modal with a backdrop and Esc closes it; method dialog on a form inside it closes the dialog when submitted. Common mistake: address is only for the author's contact info, not any address in your text."
+}

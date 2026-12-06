@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-14-0830",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "HTML 18/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Meta tags & SEO basics",
+  "title": "Audio, video & *iframes*",
+  "subtitle": "Play media and embed other sites with plain HTML.",
+  "points": [
+    "`controls` adds play/pause to `<video>` and `<audio>`. Sound autoplay is blocked",
+    "List several `<source>`s: the browser plays the first format it supports",
+    "`<track>` adds captions from a `.vtt` file. Every `<iframe>` needs a `title`"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<video controls poster=\"thumb.jpg\">\n  <source src=\"clip.webm\" type=\"video/webm\">\n  <source src=\"clip.mp4\" type=\"video/mp4\">\n  <track kind=\"captions\" src=\"clip.vtt\"\n    srclang=\"en\" label=\"English\" default>\n</video>\n\n<iframe src=\"https://scores.example.com/live\"\n  title=\"Live cricket score\" loading=\"lazy\"\n  sandbox=\"allow-scripts\"></iframe>"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "`sandbox` blocks scripts, forms and popups in an iframe. Allow only what it needs."
+  },
+  "caption": "HTML 18/28 🐞 Audio, video & iframes\n\nYour project needs a video, a podcast or a live score widget? HTML handles all three.\n\n🔹 <video controls> → the browser draws the player. poster = the image before it plays\n🔹 Two <source> tags → WebM for browsers that support it, MP4 as the safe fallback\n🔹 <track kind=\"captions\"> → subtitles from a .vtt file. Many people watch with the sound off\n🔹 <audio controls> → same idea for sound\n🔹 <iframe> → a whole other page inside yours. Give it a title, loading=\"lazy\" and a sandbox\n\nGood to know: some sites refuse to be shown in an iframe. If yours stays blank, check the console.\n\nYour task: add a 10-second clip to your portfolio with controls and a poster image.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Meta tags & SEO basics",
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 18 of 28, intermediate lesson: Audio, video and iframes. Points: controls adds play and pause to video and audio, and autoplay with sound is blocked; list several source tags and the browser plays the first format it supports; track adds captions from a vtt file and every iframe needs a title. Code shows a video with controls and a poster, WebM and MP4 sources and an English captions track, and an iframe for a live cricket score with a title, lazy loading and sandbox allow-scripts. Pro tip: sandbox blocks scripts, forms and popups; add back only what is needed."
+}

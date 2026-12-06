@@ -8,50 +8,50 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 |---|---|---|---|---|---|---|---|
 | Mon 07 Dec | 08:30 | Html 1/28 | Beginner | Lesson | What is HTML + your first page | &lt;!DOCTYPE html&gt;, html / head / body, tags & attributes, opening & closing tags | 📝 |
 | Mon 07 Dec | 13:00 | Html 2/28 | Beginner | Concept | How the web works | client & server, DNS = the internet's phonebook, request → response | 📝 |
-| Mon 07 Dec | 19:30 | Html 3/28 | Beginner | Lesson | Document structure & the &lt;head&gt; | &lt;meta charset&gt;, viewport meta, &lt;title&gt;, lang attribute, linking CSS & JS |  |
+| Mon 07 Dec | 19:30 | Html 3/28 | Beginner | Lesson | Document structure & the &lt;head&gt; | &lt;meta charset&gt;, viewport meta, &lt;title&gt;, lang attribute, linking CSS & JS | 📝 |
 | Tue 08 Dec | 08:30 | Html 4/28 | Beginner | Lesson | Headings & text | h1–h6 hierarchy, &lt;p&gt;, &lt;strong&gt; vs &lt;b&gt;, &lt;em&gt;, &lt;br&gt; and &lt;hr&gt; | 📝 |
-| Tue 08 Dec | 13:00 | Html 5/28 | Beginner | Cheat sheet | Text formatting tags cheat sheet | &lt;strong&gt; &lt;em&gt; &lt;mark&gt; &lt;small&gt;, &lt;sub&gt; &lt;sup&gt;, &lt;code&gt; &lt;pre&gt; &lt;kbd&gt;, &lt;blockquote&gt; &lt;q&gt; &lt;cite&gt;, &lt;abbr&gt; &lt;del&gt; &lt;ins&gt; |  |
+| Tue 08 Dec | 13:00 | Html 5/28 | Beginner | Cheat sheet | Text formatting tags cheat sheet | &lt;strong&gt; &lt;em&gt; &lt;mark&gt; &lt;small&gt;, &lt;sub&gt; &lt;sup&gt;, &lt;code&gt; &lt;pre&gt; &lt;kbd&gt;, &lt;blockquote&gt; &lt;q&gt; &lt;cite&gt;, &lt;abbr&gt; &lt;del&gt; &lt;ins&gt; | 📝 |
 | Tue 08 Dec | 19:30 | Tech News · 08 Dec |  | Trends | This week in tech |  | 📡 |
 | Wed 09 Dec | 08:30 | Html 6/28 | Beginner | Lesson | Links & images | &lt;a href&gt;, target=_blank, mailto: & tel:, &lt;img src alt&gt;, relative vs absolute paths | 📝 |
 | Wed 09 Dec | 13:00 | Html 7/28 | Beginner | Lesson | Lists & tables | &lt;ul&gt; &lt;ol&gt; &lt;li&gt;, nested lists, &lt;table&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;, thead / tbody / caption, colspan & rowspan | 📝 |
 | Wed 09 Dec | 19:30 | Html 8/28 | Beginner | Lesson | Forms & inputs | &lt;form action method&gt;, &lt;input&gt;, &lt;label for&gt;, name attribute, &lt;button type&gt; | 📝 |
-| Thu 10 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url |  |
-| Thu 10 Dec | 13:00 | Html 10/28 | Beginner | Lesson | Form validation without JavaScript | required, minlength / maxlength, min / max / step, pattern, built-in error messages |  |
-| Thu 10 Dec | 19:30 | Html 11/28 | Beginner | Lesson | Select, textarea, fieldset & buttons | &lt;select&gt; & &lt;option&gt;, &lt;textarea&gt;, &lt;fieldset&gt; & &lt;legend&gt;, &lt;datalist&gt;, submit vs reset vs button |  |
+| Thu 10 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url | 📝 |
+| Thu 10 Dec | 13:00 | Html 10/28 | Beginner | Lesson | Form validation without JavaScript | required, minlength / maxlength, min / max / step, pattern, built-in error messages | 📝 |
+| Thu 10 Dec | 19:30 | Html 11/28 | Beginner | Lesson | Select, textarea, fieldset & buttons | &lt;select&gt; & &lt;option&gt;, &lt;textarea&gt;, &lt;fieldset&gt; & &lt;legend&gt;, &lt;datalist&gt;, submit vs reset vs button | 📝 |
 | Fri 11 Dec | 08:30 | Html 12/28 | Intermediate | Concept | HTTP methods & status codes | GET / POST / PUT / PATCH / DELETE, 2xx 3xx 4xx 5xx, headers & body, how forms send data | 📝 |
-| Fri 11 Dec | 13:00 | Html 13/28 | Intermediate | Concept | Block vs inline elements: div vs span | block elements, inline elements, inline-block, when to use div vs span |  |
+| Fri 11 Dec | 13:00 | Html 13/28 | Intermediate | Concept | Block vs inline elements: div vs span | block elements, inline elements, inline-block, when to use div vs span | 📝 |
 | Fri 11 Dec | 19:30 | Dev Trends · 11 Dec |  | Trends | Trending for developers this week |  | 📡 |
 | Sat 12 Dec | 08:30 | Html 14/28 | Intermediate | Lesson | Semantic HTML & accessibility | what semantic means, why screen readers & Google care, landmarks, div soup vs semantic | 📝 |
 | Sat 12 Dec | 13:00 | Ai Tip 1 |  | AI tip | The 4-part prompt formula (role, context, task, format) |  | 📝 |
-| Sat 12 Dec | 19:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page |  |
-| Sun 13 Dec | 08:30 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; |  |
+| Sat 12 Dec | 19:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page | 📝 |
+| Sun 13 Dec | 08:30 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; | 📝 |
 | Sun 13 Dec | 13:00 | Claude Tip 1 |  | Claude tip | Use XML tags to structure long prompts for Claude |  | 📝 |
-| Sun 13 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide |  |
-| Mon 14 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely |  |
-| Mon 14 Dec | 13:00 | Html 19/28 | Intermediate | Lesson | Meta tags & SEO basics | &lt;title&gt; & description, canonical, robots, Open Graph & Twitter cards, favicons |  |
-| Mon 14 Dec | 19:30 | Html 20/28 | Intermediate | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render |  |
-| Tue 15 Dec | 08:30 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast |  |
-| Tue 15 Dec | 13:00 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions |  |
+| Sun 13 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide | 📝 |
+| Mon 14 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely | 📝 |
+| Mon 14 Dec | 13:00 | Html 19/28 | Intermediate | Lesson | Meta tags & SEO basics | &lt;title&gt; & description, canonical, robots, Open Graph & Twitter cards, favicons | 📝 |
+| Mon 14 Dec | 19:30 | Html 20/28 | Intermediate | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render | 📝 |
+| Tue 15 Dec | 08:30 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast | 📝 |
+| Tue 15 Dec | 13:00 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | 📝 |
 | Tue 15 Dec | 19:30 | Tech News · 15 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 16 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift |  |
+| Wed 16 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | 📝 |
 | Wed 16 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use |  |
-| Wed 16 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority |  |
-| Thu 17 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to |  |
+| Wed 16 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | 📝 |
+| Thu 17 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | 📝 |
 | Thu 17 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM |  |
-| Thu 17 Dec | 19:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse |  |
-| Fri 18 Dec | 08:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors |  |
+| Thu 17 Dec | 19:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse | 📝 |
+| Fri 18 Dec | 08:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors | 📝 |
 | Fri 18 Dec | 13:00 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before |  |
 | Fri 18 Dec | 19:30 | Dev Trends · 18 Dec |  | Trends | Trending for developers this week |  | 📡 |
 | Sat 19 Dec | 08:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients |  |
 | Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  |  |
-| Sat 19 Dec | 19:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? |  |
+| Sat 19 Dec | 19:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | 📝 |
 | Sun 20 Dec | 08:30 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse |  |
 | Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  |  |
-| Sun 20 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border |  |
-| Mon 21 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts |  |
+| Sun 20 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | 📝 |
+| Mon 21 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | 📝 |
 | Mon 21 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile |  |
-| Mon 21 Dec | 19:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important |  |
-| Tue 22 Dec | 08:30 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert |  |
+| Mon 21 Dec | 19:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important | 📝 |
+| Tue 22 Dec | 08:30 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | 📝 |
 | Tue 22 Dec | 13:00 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky |  |
 | Tue 22 Dec | 19:30 | Tech News · 22 Dec |  | Trends | This week in tech |  | 📡 |
 | Wed 23 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs |  |

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-15-1300",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "HTML 22/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · This week in tech",
+  "title": "ARIA: roles & *attributes*",
+  "subtitle": "ARIA adds meaning for screen readers. It changes nothing visually.",
+  "points": [
+    "**First rule**: use a native tag (`<button>`, `<nav>`) before adding any ARIA",
+    "`aria-label` names icon-only buttons. `aria-labelledby` reuses visible text by id",
+    "`aria-expanded` says open/closed. `aria-hidden=\"true\"` hides decoration"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<!-- ❌ div pretending to be a button -->\n<div role=\"button\" onclick=\"show()\">Menu</div>\n<!-- ✅ native button + its state -->\n<button aria-expanded=\"false\"\n  aria-controls=\"menu\">Menu</button>\n<ul id=\"menu\" hidden><li>Orders</li></ul>\n<button aria-label=\"Close\">✕</button>\n<!-- JS adds \"Saved\" here, it's read aloud -->\n<p role=\"status\" id=\"msg\"></p>"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "A live region like `role=\"status\"` must be on the page before its text changes, or nothing gets announced."
+  },
+  "caption": "HTML 22/28 🐞 ARIA: roles & attributes\n\nNo ARIA is better than bad ARIA. It only changes what screen readers announce, never how things work.\n\n1️⃣ First rule: a real <button> is focusable and works with Enter and Space for free. A div with role=\"button\" needs all of that built by hand\n2️⃣ aria-label → names a button that only shows an icon (✕, 🔍)\n3️⃣ aria-labelledby → \"my name is the text in that element\"\n4️⃣ aria-expanded → your JS must flip it to \"true\" when the menu opens\n5️⃣ role=\"status\" → a polite live region: new text gets read out, like \"Saved\" or \"3 results\"\n\nCommon mistake: aria-hidden=\"true\" on something focusable. Keyboard users land on it, screen readers say nothing.\n\nYour task: tab through your project with only the keyboard. Can you reach and use everything?\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, This week in tech",
+  "hashtags": [
+    "#html",
+    "#webaccessibility",
+    "#webdevelopment",
+    "#learntocode",
+    "#a11y"
+  ],
+  "alt_text": "HTML 22 of 28, advanced lesson: ARIA roles and attributes. Points: the first rule is to use a native tag like button or nav before adding ARIA; aria-label names icon-only buttons and aria-labelledby reuses visible text by id; aria-expanded says open or closed and aria-hidden true hides decoration. Code shows a wrong div with role button, then a correct native button with aria-expanded false controlling a hidden menu list, an icon button labeled Close with aria-label, and an empty paragraph with role status where JavaScript writes Saved so it is read aloud. Pro tip: a live region must be on the page before its text changes."
+}
