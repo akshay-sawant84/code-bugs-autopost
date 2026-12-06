@@ -1,0 +1,33 @@
+{
+  "slot": "2026-12-21-1930",
+  "kind": "lesson",
+  "series_label": "PYTHON 5/23",
+  "track": "Python",
+  "accent": "#ffd43b",
+  "next_up": "Tomorrow · Semantic HTML & accessibility",
+  "title": "*Dictionaries* & sets",
+  "subtitle": "Dicts look things up by name. Sets keep only unique values.",
+  "points": [
+    "`d[key]` crashes on a missing key. `d.get(key, 0)` returns 0 instead",
+    "`.items()` gives you each key and value together in a loop",
+    "`set(list)` drops duplicates. `&` finds common values, `|` combines"
+  ],
+  "code": {
+    "lang": "python",
+    "file": "main.py",
+    "snippet": "prices = {\"chai\": 20, \"samosa\": 15}\nprices[\"vada pav\"] = 25\nprint(prices.get(\"coffee\", 0))  # 0\n\nfor item, price in prices.items():\n    print(item, price)  # chai 20 ...\n\nskills = [\"python\", \"sql\", \"python\", \"git\"]\nunique = set(skills)\nprint(len(unique))  # 3\nprint(unique & {\"sql\", \"java\"})  # {'sql'}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`{}` is an empty dict, not an empty set. For an empty set, write `set()`."
+  },
+  "caption": "Python 5/23 🐍 Dictionaries and sets\n\nA list asks \"which position?\". A dict asks \"which name?\". That's why dicts are everywhere: JSON, APIs, configs.\n\n🔹 {\"chai\": 20} → a dict: key → value\n🔹 prices[\"vada pav\"] = 25 → add or update a key\n🔹 prices.get(\"coffee\", 0) → safe lookup with a default (no KeyError)\n🔹 for item, price in prices.items() → loop over pairs\n🔹 set(skills) → unique values only, duplicates gone\n🔹 a & b → common values, a | b → all values, a - b → in a but not b\n\nYour task: count how many times each word appears in a sentence using a dict and .get().\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow morning, semantic HTML and accessibility",
+  "hashtags": [
+    "#python",
+    "#learnpython",
+    "#learntocode",
+    "#pythonprogramming",
+    "#100daysofcode"
+  ],
+  "alt_text": "Python 5 of 23: Dictionaries and sets. Points: indexing a dict with a missing key crashes, while get with a default returns the default; items gives key and value together in a loop; set removes duplicates, ampersand finds common values and the pipe combines sets. Code creates a prices dict with chai 20 and samosa 15, adds vada pav 25, prints 0 for the missing key coffee using get, loops over the items printing each name and price, then turns a skills list with python twice into a set of 3 unique skills and intersects it with sql and java to get sql. Common mistake: empty curly braces make an empty dict, use set() for an empty set."
+}
