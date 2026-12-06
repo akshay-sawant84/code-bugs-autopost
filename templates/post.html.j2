@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Inter"; font-weight: 400; src: url("{{ fonts }}/inter-latin-400-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("{{ fonts }}/inter-latin-500-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: url("{{ fonts }}/inter-latin-600-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("{{ fonts }}/inter-latin-700-normal.woff2"); }
+@font-face { font-family: "Grotesk"; font-weight: 600; src: url("{{ fonts }}/space-grotesk-latin-600-normal.woff2"); }
+@font-face { font-family: "Grotesk"; font-weight: 700; src: url("{{ fonts }}/space-grotesk-latin-700-normal.woff2"); }
+@font-face { font-family: "Mono"; font-weight: 400; src: url("{{ fonts }}/jetbrains-mono-latin-400-normal.woff2"); }
+@font-face { font-family: "Mono"; font-weight: 500; src: url("{{ fonts }}/jetbrains-mono-latin-500-normal.woff2"); }
+@font-face { font-family: "Mono"; font-weight: 600; src: url("{{ fonts }}/jetbrains-mono-latin-600-normal.woff2"); }
+@font-face { font-family: "Mono"; font-weight: 700; src: url("{{ fonts }}/jetbrains-mono-latin-700-normal.woff2"); }
+
+:root { --fit: 1; --accent: {{ accent }}; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
+/* no programming ligatures: beginners must see the real characters (</, =>, !==) */
+code, pre, .badge, .pill, .tag, .ln, .n, .fname, .label, .k { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+
+/* ── themes ───────────────────────────────────────────── */
+.theme-dark {
+  --bg: #060b2b; --text: #eaf2ff; --muted: #93a6d6; --faint: rgba(147,166,214,.55);
+  --card: rgba(14, 24, 74, .62); --card-border: rgba(125, 211, 252, .16);
+  --chip-bg: rgba(56, 189, 248, .13); --chip-text: #8be3ff;
+  --line: rgba(125, 211, 252, .14);
+  --hl: linear-gradient(92deg, #67e8f9 0%, #22d3ee 35%, #60a5fa 100%);
+  --dots: rgba(150, 170, 255, .09);
+  background:
+    radial-gradient(900px 600px at 100% -5%, rgba(34, 211, 238, .16), transparent 60%),
+    radial-gradient(800px 700px at -10% 110%, rgba(79, 70, 229, .20), transparent 60%),
+    linear-gradient(165deg, #060b2b 0%, #081039 60%, #070c30 100%);
+}
+.theme-light {
+  --bg: #f5f7fd; --text: #0b1437; --muted: #4b5785; --faint: rgba(75,87,133,.6);
+  --card: #ffffff; --card-border: #e1e7f6;
+  --chip-bg: rgba(37, 99, 235, .08); --chip-text: #1d4ed8;
+  --line: #e1e7f6;
+  --hl: linear-gradient(92deg, #0891b2 0%, #2563eb 100%);
+  --dots: rgba(15, 23, 80, .055);
+  background:
+    radial-gradient(900px 600px at 100% -5%, rgba(34, 211, 238, .12), transparent 60%),
+    radial-gradient(800px 700px at -10% 110%, rgba(99, 102, 241, .10), transparent 60%),
+    #f5f7fd;
+}
+
+.post { position: relative; width: 1080px; height: 1350px; color: var(--text);
+  padding: 60px 76px 50px; display: flex; flex-direction: column; overflow: hidden; }
+.post::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(var(--dots) 1.3px, transparent 1.5px);
+  background-size: 30px 30px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 38%, transparent 70%, #000 100%); }
+.post > * { position: relative; }
+
+/* ── header ───────────────────────────────────────────── */
+.top { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.brand img { width: 60px; height: 60px; border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--card-border), 0 0 24px rgba(34,211,238,.25); }
+.brand .handle { font-family: "Grotesk"; font-weight: 600; font-size: 28px; letter-spacing: -.01em; }
+.badge { display: flex; align-items: center; gap: 12px; padding: 12px 22px 12px 18px; border-radius: 999px;
+  font-family: "Mono"; font-weight: 700; font-size: 23px; letter-spacing: .06em; text-transform: uppercase;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 55%, transparent); }
+.badge .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 14px var(--accent); }
+.theme-dark .badge { color: var(--accent); }
+.theme-light .badge { color: var(--text); }
+.badges { display: flex; align-items: center; gap: 12px; }
+.pill { font-family: "Mono"; font-weight: 700; font-size: 21px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 13px 18px; border-radius: 999px; background: var(--hl); color: #04102e; }
+
+/* items: news cards / comparisons */
+.items { display: flex; flex-direction: column; gap: calc(16px * var(--fit)); }
+.item { border-radius: 20px; padding: calc(20px * var(--fit)) 26px calc(22px * var(--fit));
+  background: var(--card); border: 1.5px solid var(--card-border); }
+.theme-light .item { box-shadow: 0 8px 24px rgba(15, 23, 80, .05); }
+.item .tag { display: inline-block; font-family: "Mono"; font-weight: 700; font-size: calc(18px * var(--fit));
+  letter-spacing: .1em; text-transform: uppercase; padding: 5px 12px; border-radius: 8px; margin-bottom: calc(10px * var(--fit));
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.theme-light .item .tag { color: color-mix(in srgb, var(--accent) 55%, #0b1437); }
+.item .h { font-family: "Grotesk"; font-weight: 700; font-size: calc(31px * var(--fit)); line-height: 1.2; letter-spacing: -.01em; }
+.item .w { margin-top: calc(8px * var(--fit)); font-size: calc(24px * var(--fit)); line-height: 1.4; color: var(--muted); font-weight: 500; }
+
+/* ── content ──────────────────────────────────────────── */
+.content { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
+  padding-top: calc(44px * var(--fit)); gap: calc(30px * var(--fit)); }
+.title { font-family: "Grotesk"; font-weight: 700; font-size: calc(72px * var(--fit));
+  line-height: 1.04; letter-spacing: -.025em; }
+.title .hl { background: var(--hl); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.subtitle { font-size: calc(30px * var(--fit)); font-weight: 500; line-height: 1.38; color: var(--muted);
+  margin-top: calc(-14px * var(--fit)); }
+
+.points { list-style: none; display: flex; flex-direction: column; gap: calc(16px * var(--fit)); }
+.points li { display: flex; gap: 20px; align-items: flex-start;
+  font-size: calc(29px * var(--fit)); line-height: 1.4; font-weight: 500; }
+.points .n { flex: 0 0 auto; font-family: "Mono"; font-weight: 700; font-size: calc(20px * var(--fit));
+  color: var(--accent); width: calc(46px * var(--fit)); height: calc(40px * var(--fit)); border-radius: 10px;
+  display: grid; place-items: center; margin-top: calc(1px * var(--fit));
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.theme-light .points .n { color: color-mix(in srgb, var(--accent) 60%, #0b1437); }
+
+code.inl { font-family: "Mono"; font-weight: 600; font-size: .84em; padding: .08em .38em; border-radius: 8px;
+  background: var(--chip-bg); color: var(--chip-text); white-space: nowrap; }
+b { font-weight: 700; }
+
+/* code card: always dark, like a real editor */
+.code-card { border-radius: 24px; overflow: hidden; flex: 0 0 auto;
+  background: #050a26; border: 1.5px solid rgba(125, 211, 252, .18);
+  box-shadow: 0 20px 50px rgba(2, 6, 30, .35), inset 0 1px 0 rgba(255,255,255,.04); }
+.theme-light .code-card { box-shadow: 0 20px 44px rgba(11, 20, 55, .22); }
+.code-head { display: flex; align-items: center; gap: 22px; height: calc(54px * var(--fit)); padding: 0 26px;
+  background: rgba(255,255,255,.035); border-bottom: 1px solid rgba(125, 211, 252, .12); }
+.code-head .dots { display: flex; gap: 10px; }
+.code-head .dots i { width: 14px; height: 14px; border-radius: 50%; display: block; }
+.code-head .dots i:nth-child(1) { background: #ff5f57; } .code-head .dots i:nth-child(2) { background: #febc2e; }
+.code-head .dots i:nth-child(3) { background: #28c840; }
+.code-head .fname { font-family: "Mono"; font-size: calc(20px * var(--fit)); color: #8796c4; font-weight: 500; }
+.code-body { display: flex; padding: calc(24px * var(--fit)) 30px calc(26px * var(--fit)) 22px; }
+.code-body .ln { font-family: "Mono"; font-size: calc(24px * var(--fit)); line-height: 1.62; color: #3b4a80;
+  text-align: right; padding-right: 22px; user-select: none; min-width: 52px; }
+.code-body pre { font-family: "Mono"; font-weight: 500; font-size: calc(24px * var(--fit)); line-height: 1.62;
+  color: #d6deeb; white-space: pre; overflow: hidden; flex: 1; min-width: 0; tab-size: 2; }
+.code-body.wrap pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.code-body.wrap { padding-left: 32px; }
+{{ pygments_css }}
+
+/* tip box */
+.tip { display: flex; gap: 20px; align-items: flex-start; border-radius: 20px; padding: calc(22px * var(--fit)) 28px;
+  background: color-mix(in srgb, var(--accent) 9%, var(--card));
+  border: 1.5px solid color-mix(in srgb, var(--accent) 38%, transparent); }
+.tip svg { flex: 0 0 auto; width: calc(38px * var(--fit)); height: calc(38px * var(--fit)); color: var(--accent); margin-top: 2px; }
+.theme-light .tip svg { color: color-mix(in srgb, var(--accent) 70%, #0b1437); }
+.tip .label { font-family: "Mono"; font-weight: 700; font-size: calc(19px * var(--fit)); letter-spacing: .1em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.theme-light .tip .label { color: color-mix(in srgb, var(--accent) 60%, #0b1437); }
+.tip .text { font-size: calc(26px * var(--fit)); line-height: 1.42; font-weight: 500; }
+
+/* ── footer ───────────────────────────────────────────── */
+.foot { display: flex; align-items: center; justify-content: space-between; gap: 28px;
+  border-top: 1.5px solid var(--line); padding-top: 24px; margin-top: 24px; height: 74px; }
+.save { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 23px; white-space: nowrap; }
+.save svg { width: 28px; height: 28px; color: var(--accent); }
+.next { display: flex; align-items: center; gap: 12px; min-width: 0; font-size: 22px; color: var(--muted); }
+.next .k { font-family: "Mono"; font-weight: 700; font-size: 18px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--faint); white-space: nowrap; }
+.next .v { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; color: var(--text); }
+</style>
+</head>
+<body>
+<div class="post theme-{{ theme }}">
+  <header class="top">
+    <div class="brand"><img src="{{ avatar }}" alt=""><span class="handle">{{ handle }}</span></div>
+    <div class="badges">{% if is_concept %}<span class="pill">Concept</span>{% endif %}<div class="badge"><span class="dot"></span>{{ series_label }}</div></div>
+  </header>
+
+  <main class="content" id="content">
+    <h1 class="title">{{ title_html }}</h1>
+    {% if subtitle_html %}<p class="subtitle">{{ subtitle_html }}</p>{% endif %}
+
+    {% if points_html %}
+    <ul class="points">
+      {% for p in points_html %}<li><span class="n">{{ "%02d" % loop.index }}</span><span>{{ p }}</span></li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if items %}
+    <div class="items">
+      {% for it in items %}<div class="item"><span class="tag">{{ it.tag }}</span><div class="h">{{ it.headline }}</div><div class="w">{{ it.why }}</div></div>{% endfor %}
+    </div>
+    {% endif %}
+
+    {% if code_html %}
+    <div class="code-card">
+      <div class="code-head"><span class="dots"><i></i><i></i><i></i></span><span class="fname">{{ code_file }}</span></div>
+      <div class="code-body{% if code_wrap %} wrap{% endif %}">
+        {% if not code_wrap %}<div class="ln">{% for i in range(code_lines) %}{{ i + 1 }}<br>{% endfor %}</div>{% endif %}
+        <pre class="hlc" id="code">{{ code_html }}</pre>
+      </div>
+    </div>
+    {% endif %}
+
+    {% if tip_html %}
+    <div class="tip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg>
+      <div><div class="label">{{ tip_label }}</div><div class="text">{{ tip_html }}</div></div>
+    </div>
+    {% endif %}
+  </main>
+
+  <footer class="foot">
+    <div class="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>{{ cta }}</div>
+    {% if next_up %}<div class="next"><span class="k">Next</span><span class="v">{{ next_up }}</span></div>{% endif %}
+  </footer>
+</div>
+</body>
+</html>

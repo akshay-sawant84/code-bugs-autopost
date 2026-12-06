@@ -1,0 +1,47 @@
+{
+  "slot": "sample-trend",
+  "kind": "trend",
+  "series_label": "TECH NEWS · 04 DEC",
+  "track": "Tech News",
+  "accent": "#34d399",
+  "next_up": "Tomorrow · Headings & text",
+  "title": "This week in *tech*",
+  "subtitle": "3 things worth knowing from the week of 30 Nov – 4 Dec.",
+  "items": [
+    {
+      "tag": "Security",
+      "headline": "Unpatched Next.js apps hit: 50,000+ credentials stolen",
+      "why": "The React2Keys campaign used React2Shell. Patch frameworks fast and rotate leaked keys."
+    },
+    {
+      "tag": "AI",
+      "headline": "Nvidia unveils Kyber Galaxy, an AI supercomputer for orbit",
+      "why": "Designed with SpaceX, first launch planned for 2027. AI compute is heading to space."
+    },
+    {
+      "tag": "Crypto",
+      "headline": "NSA urges a faster move to post-quantum encryption",
+      "why": "Officials say there's no immediate threat, but NIST's post-quantum standards are becoming the norm."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Run `npm audit` on your projects this week and update anything it flags."
+  },
+  "caption": "Tech news 📡 This week in tech\n\n🔐 Attackers stole 50,000+ credentials from unpatched Next.js apps (the React2Keys campaign)\n🛰️ Nvidia and SpaceX are building an AI supercomputer meant to run in orbit, launching in 2027\n🔑 The NSA wants national security systems on post-quantum encryption sooner\n\nThe lesson for learners: keeping dependencies updated is a real security skill, not busywork.\n\nSources: TechRepublic (Daily Tech Insider, 4 Dec)\n\n💾 Save this for later\n👉 Follow @code_bugs: two tech roundups every week",
+  "hashtags": [
+    "#technews",
+    "#cybersecurity",
+    "#nextjs",
+    "#ai",
+    "#learntocode"
+  ],
+  "alt_text": "Tech news for the week of 30 November to 4 December. Three cards: Security, unpatched Next.js apps were hit and more than 50,000 credentials stolen in the React2Keys campaign; AI, Nvidia unveiled Kyber Galaxy, an AI supercomputer for orbit designed with SpaceX and planned to launch in 2027; Crypto, the NSA urges a faster move to post-quantum encryption. Tip: run npm audit on your projects and update anything flagged.",
+  "sources": [
+    {
+      "name": "TechRepublic: This Week in Tech",
+      "url": "https://www.techrepublic.com/article/this-week-in-tech-ai-heads-to-orbit-and-the-nsa-pushes-for-quantum-safe-encryption/",
+      "date": "2026-12-04"
+    }
+  ]
+}

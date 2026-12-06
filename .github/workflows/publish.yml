@@ -1,0 +1,80 @@
+name: Publish to Instagram
+
+# Runs every 20 minutes around each posting slot. publish.py decides what's due
+# (config.yaml → schedule.slots). If you change slot times, run
+# `python scripts/check_schedule.py`: it prints the cron line to put here.
+# Current windows (UTC): 03:00–08:59 and 14:00–16:59 = 08:30–14:29 and 19:30–22:29 IST.
+on:
+  schedule:
+    - cron: "3,23,43 3-8,14-16 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Publish this slot now, e.g. 2026-12-14-0830. Leave empty for whatever is due."
+        required: false
+      dry_run:
+        description: "Dry run: check everything, post nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Is a post due?
+        id: due
+        run: |
+          if [ -n "${{ inputs.slot }}" ]; then
+            echo "slot=${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
+            echo "render=true" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/publish.py due
+          fi
+
+      - name: Re-render (post was edited after its image)
+        if: steps.due.outputs.slot != '' && steps.due.outputs.render == 'true'
+        run: |
+          python -m playwright install --with-deps chromium
+          python scripts/render.py "${{ steps.due.outputs.slot }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/images
+          git diff --cached --quiet || { git commit -m "Render ${{ steps.due.outputs.slot }}"; git pull --rebase; git push; }
+
+      - name: Publish
+        if: steps.due.outputs.slot != ''
+        run: |
+          export IMAGE_SHA=$(git rev-parse HEAD)
+          python scripts/publish.py publish "${{ steps.due.outputs.slot }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Save the ledger
+        if: always() && steps.due.outputs.slot != '' && !inputs.dry_run
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/published.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Published ${{ steps.due.outputs.slot }}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

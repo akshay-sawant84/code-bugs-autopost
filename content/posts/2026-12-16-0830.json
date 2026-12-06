@@ -1,0 +1,33 @@
+{
+  "slot": "2026-12-16-0830",
+  "title": "Headings, paragraphs & *text*",
+  "subtitle": "Structure your words so both readers and Google understand them.",
+  "points": [
+    "One `<h1>` per page, then `<h2>` to `<h6>` in order. Don't skip levels",
+    "`<p>` is for paragraphs. The browser adds the spacing for you",
+    "`<strong>` and `<em>` add meaning. `<b>` and `<i>` only change looks"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<h1>My Blog</h1>\n<h2>Why I'm learning to code</h2>\n<p>\n  I want to build <strong>real apps</strong>,\n  not just <em>watch tutorials</em>.\n</p>\n<h3>Week 1 goals</h3>\n<p>Learn HTML.<br>Build one page.</p>\n<hr>"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Picking a heading because of its size. Choose the level by meaning, then change the size with CSS."
+  },
+  "hashtags": [
+    "#html",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontend",
+    "#100daysofcode"
+  ],
+  "alt_text": "HTML 2 of 6: Headings, paragraphs and text. Points: use one h1 per page and h2 to h6 in order; p is for paragraphs; strong and em add meaning while b and i only change looks. Code shows a blog page with h1, h2, a paragraph using strong and em, an h3, a paragraph with a br tag, and an hr. Common mistake: choosing a heading by its size instead of its meaning.",
+  "caption": "HTML 2/6 🐞 Headings, paragraphs and text\n\nHeadings aren't just \"big text\". They're the outline of your page. Screen readers use them to jump around, and Google uses them to understand what your page is about.\n\n🔹 h1 → the main title (one per page)\n🔹 h2 to h6 → sections and sub-sections, in order\n🔹 p → a paragraph\n🔹 strong / em → important or stressed text (adds meaning)\n🔹 br → line break, hr → a divider line\n\nQuick check: would your headings make sense as a table of contents? If yes, you nailed it.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow morning, links and images",
+  "kind": "lesson",
+  "series_label": "HTML 2/6",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Variables & data types"
+}

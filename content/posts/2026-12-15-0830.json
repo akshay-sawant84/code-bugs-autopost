@@ -1,0 +1,40 @@
+{
+  "slot": "2026-12-15-0830",
+  "title": "How the *web* works",
+  "subtitle": "What happens in the second after you open a website.",
+  "items": [
+    {
+      "tag": "1 · DNS",
+      "headline": "Your browser looks up the site's IP address",
+      "why": "Like finding a phone number from a contact name. DNS is the internet's phonebook."
+    },
+    {
+      "tag": "2 · Request",
+      "headline": "It sends an HTTP request to that server",
+      "why": "\"GET / please.\" The server is just a computer that's always online, waiting for requests."
+    },
+    {
+      "tag": "3 · Response",
+      "headline": "The server replies with HTML, CSS and JS",
+      "why": "Plus a status code like `200 OK` or `404`. Your browser turns that code into the page."
+    }
+  ],
+  "tip": {
+    "label": "Try it now",
+    "text": "Press F12 → Network tab → reload any site. Every row is one request and its response."
+  },
+  "caption": "Web 1/3 🌐 How the web works (in 3 steps)\n\nYou type a website name and a page appears. Here's what happens in between:\n\n1️⃣ DNS → turns the name (google.com) into an IP address (a number computers use)\n2️⃣ Request → your browser asks that server for the page using HTTP\n3️⃣ Response → the server sends back HTML, CSS and JavaScript, and your browser draws the page\n\nClient = your browser. Server = the computer that answers. That's the whole web.\n\nYour task: on a laptop, open any website, press F12, open the Network tab and reload. Count the requests.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, this week's tech news",
+  "hashtags": [
+    "#webdevelopment",
+    "#howtheinternetworks",
+    "#learntocode",
+    "#computerscience",
+    "#codingforbeginners"
+  ],
+  "alt_text": "Web 1 of 3, concept: How the web works. Three numbered cards: 1, DNS, your browser looks up the site's IP address, like finding a phone number from a contact name; 2, Request, it sends an HTTP request to the server; 3, Response, the server replies with HTML, CSS and JavaScript plus a status code like 200 OK or 404, and the browser turns it into the page. Tip: open the DevTools Network tab and reload to see every request.",
+  "kind": "concept",
+  "series_label": "WEB 1/3",
+  "track": "Web",
+  "accent": "#38bdf8",
+  "next_up": "Tonight · This week in tech"
+}

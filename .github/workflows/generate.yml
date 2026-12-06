@@ -1,0 +1,159 @@
+name: Generate posts (Claude)
+
+# Thursdays: Claude writes every missing lesson, concept and tip for the next 10 days and opens
+# (or updates) one PR with previews. Sundays: catch-up run, only acts if something is missing.
+# Big batches are split into several Claude runs so hitting a usage limit never loses finished posts.
+# config.yaml → approval.weekly_posts: auto merges the PR automatically.
+on:
+  schedule:
+    - cron: "41 4 * * 4"          # Thursday 10:11 IST
+    - cron: "41 4 * * 0"          # Sunday 10:11 IST (catch-up)
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days ahead to fill"
+        default: "10"
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+env:
+  DAYS: ${{ inputs.days || (github.event.schedule == '41 4 * * 0' && '5' || '10') }}
+  BRANCH: posts/next
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Keep posts from the open PR (so they aren't written twice)
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout FETCH_HEAD -- content/posts content/images 2>/dev/null || true
+            git reset -q
+          fi
+
+      - name: What's missing?
+        id: plan
+        run: |
+          python scripts/plan.py next --days "$DAYS" --missing --kinds weekly > /tmp/slots.json
+          echo "count=$(python -c 'import json; print(len(json.load(open("/tmp/slots.json"))))')" >> "$GITHUB_OUTPUT"
+          echo "limit=$(python -c 'import sys; sys.path.insert(0,"scripts"); from common import load_config; print(load_config()["generation"]["posts_per_claude_run"])')" >> "$GITHUB_OUTPUT"
+          echo "model=$(python -c 'import sys; sys.path.insert(0,"scripts"); from common import load_config; print(load_config()["generation"]["model"])')" >> "$GITHUB_OUTPUT"
+          cat /tmp/slots.json | python -c 'import json,sys; [print(s["slot_id"], s["series_label"], "·", s["title"]) for s in json.load(sys.stdin)]'
+
+      # ── up to 3 Claude runs, each writes at most `posts_per_claude_run` posts ──
+      - name: Claude writes posts (run 1)
+        if: steps.plan.outputs.count != '0'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in .claude/commands/generate-posts.md exactly.
+            DAYS = ${{ env.DAYS }}. LIMIT = ${{ steps.plan.outputs.limit }} (write at most this many posts in this run).
+          claude_args: >-
+            --model ${{ steps.plan.outputs.model }}
+            --max-turns 150
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(node:*),Bash(ls:*),Bash(mkdir:*),Bash(rm /tmp/*)"
+
+      - name: Still missing?
+        id: plan2
+        if: steps.plan.outputs.count != '0'
+        run: echo "count=$(python scripts/plan.py next --days "$DAYS" --missing --kinds weekly | python -c 'import json,sys; print(len(json.load(sys.stdin)))')" >> "$GITHUB_OUTPUT"
+
+      - name: Claude writes posts (run 2)
+        if: steps.plan2.outputs.count && steps.plan2.outputs.count != '0'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in .claude/commands/generate-posts.md exactly.
+            DAYS = ${{ env.DAYS }}. LIMIT = ${{ steps.plan.outputs.limit }} (write at most this many posts in this run).
+          claude_args: >-
+            --model ${{ steps.plan.outputs.model }}
+            --max-turns 150
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(node:*),Bash(ls:*),Bash(mkdir:*),Bash(rm /tmp/*)"
+
+      - name: Still missing?
+        id: plan3
+        if: steps.plan2.outputs.count && steps.plan2.outputs.count != '0'
+        run: echo "count=$(python scripts/plan.py next --days "$DAYS" --missing --kinds weekly | python -c 'import json,sys; print(len(json.load(sys.stdin)))')" >> "$GITHUB_OUTPUT"
+
+      - name: Claude writes posts (run 3)
+        if: steps.plan3.outputs.count && steps.plan3.outputs.count != '0'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in .claude/commands/generate-posts.md exactly.
+            DAYS = ${{ env.DAYS }}. LIMIT = ${{ steps.plan.outputs.limit }} (write at most this many posts in this run).
+          claude_args: >-
+            --model ${{ steps.plan.outputs.model }}
+            --max-turns 150
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(node:*),Bash(ls:*),Bash(mkdir:*),Bash(rm /tmp/*)"
+
+      - name: Final check and render
+        id: final
+        if: steps.plan.outputs.count != '0'
+        run: |
+          python scripts/validate.py --upcoming --fix --drop-invalid || true
+          python scripts/render.py --upcoming || true
+          python scripts/validate.py --upcoming --require-images --drop-invalid
+          python scripts/plan.py calendar
+          left=$(python scripts/plan.py next --days "$DAYS" --missing --kinds weekly | python -c 'import json,sys; print(len(json.load(sys.stdin)))')
+          python scripts/pr_body.py "$BRANCH" > /tmp/pr.md
+          if [ "$left" != "0" ]; then
+            printf "\n> ⚠️ %s post(s) in the next %s days still aren't written (usage limit or failed checks). The next run fills them in.\n" "$left" "$DAYS" >> /tmp/pr.md
+          fi
+          echo "cc @${{ github.repository_owner }}" >> /tmp/pr.md
+
+      - name: Open or update the PR
+        id: pr
+        if: steps.plan.outputs.count != '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: ${{ env.BRANCH }}
+          title: "📝 Next posts, written by Claude"
+          body-path: /tmp/pr.md
+          commit-message: "Add upcoming posts"
+          add-paths: |
+            content/posts/*.json
+            content/images/*.jpg
+            CALENDAR.md
+          delete-branch: true
+
+      - name: Auto-approve (approval.weekly_posts = auto)
+        if: steps.pr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "$(python scripts/approval.py weekly_posts)" = "auto" ]; then
+            gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --delete-branch
+          fi

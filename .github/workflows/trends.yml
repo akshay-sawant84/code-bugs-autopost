@@ -1,0 +1,89 @@
+name: Trend post (Claude, same day)
+
+# Trend posts need fresh news, so they're researched and written on the morning of the post.
+# Runs daily at 10:11 IST and only acts on days with a trend slot (config.yaml → slots, type: trends).
+# config.yaml → approval.trend_posts: review = PR you merge before the post time; auto = merged now.
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+concurrency:
+  group: trends
+  cancel-in-progress: false
+
+jobs:
+  trend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Is there a trend post today?
+        id: plan
+        run: |
+          python scripts/plan.py next --days 1 --missing --kinds trend > /tmp/slots.json
+          echo "slot=$(python -c 'import json; s=json.load(open("/tmp/slots.json")); print(s[0]["slot_id"] if s else "")')" >> "$GITHUB_OUTPUT"
+          echo "model=$(python -c 'import sys; sys.path.insert(0,"scripts"); from common import load_config; print(load_config()["generation"]["model"])')" >> "$GITHUB_OUTPUT"
+          cat /tmp/slots.json
+
+      - name: Install browser
+        if: steps.plan.outputs.slot != ''
+        run: python -m playwright install --with-deps chromium
+
+      - name: Claude researches and writes it
+        if: steps.plan.outputs.slot != ''
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in .claude/commands/write-trend-post.md exactly.
+            SLOT = ${{ steps.plan.outputs.slot }}.
+          claude_args: >-
+            --model ${{ steps.plan.outputs.model }}
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(ls:*)"
+
+      - name: Check and render
+        if: steps.plan.outputs.slot != ''
+        run: |
+          python scripts/validate.py --fix "${{ steps.plan.outputs.slot }}"
+          python scripts/render.py "${{ steps.plan.outputs.slot }}"
+          python scripts/pr_body.py "posts/trend-${{ steps.plan.outputs.slot }}" --kinds trend > /tmp/pr.md
+          echo "cc @${{ github.repository_owner }}" >> /tmp/pr.md
+
+      - name: Open the PR
+        id: pr
+        if: steps.plan.outputs.slot != ''
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: posts/trend-${{ steps.plan.outputs.slot }}
+          title: "📡 Trend post for ${{ steps.plan.outputs.slot }}"
+          body-path: /tmp/pr.md
+          commit-message: "Add trend post ${{ steps.plan.outputs.slot }}"
+          add-paths: |
+            content/posts/${{ steps.plan.outputs.slot }}.json
+            content/images/${{ steps.plan.outputs.slot }}.jpg
+          delete-branch: true
+
+      - name: Auto-approve (approval.trend_posts = auto)
+        if: steps.pr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "$(python scripts/approval.py trend_posts)" = "auto" ]; then
+            gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --delete-branch
+          fi

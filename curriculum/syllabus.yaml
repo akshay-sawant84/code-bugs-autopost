@@ -1,0 +1,245 @@
+# ──────────────────────────────────────────────────────────────
+# What gets taught, in order. Two streams run side by side (see config.yaml slots):
+#   web    → mornings, Mon–Sat:  HTML → CSS → JavaScript → Git → Node.js → DevOps / System Design
+#   python → evenings, Mon/Wed/Thu/Sun: Python → Databases → PostgreSQL → FastAPI
+# type: lesson (how to use something) | concept (why/how it works: debounce, closures, ACID…)
+# Add, remove or reorder freely. Numbers like "JAVASCRIPT 12/34" update automatically.
+# When a stream runs out, its slots continue with the other stream. When both run out,
+# trend posts and weekend tips keep going. Add a Phase 2 (React, TypeScript, DSA…) any time.
+# ──────────────────────────────────────────────────────────────
+
+tracks:
+  "HTML": { color: "#ff7a45", lang: html, file: "index.html" }
+  "Web": { color: "#38bdf8", lang: text, file: "notes.txt" }
+  "CSS": { color: "#3da9fc", lang: css, file: "styles.css" }
+  "JavaScript": { color: "#f7df1e", lang: javascript, file: "app.js" }
+  "Git": { color: "#f05133", lang: bash, file: "terminal" }
+  "Node.js": { color: "#5fbf4e", lang: javascript, file: "server.js" }
+  "DevOps": { color: "#2496ed", lang: dockerfile, file: "Dockerfile" }
+  "System Design": { color: "#c084fc", lang: text, file: "notes.txt" }
+  "Python": { color: "#ffd43b", lang: python, file: "main.py" }
+  "Databases": { color: "#a78bfa", lang: sql, file: "query.sql" }
+  "PostgreSQL": { color: "#6ea8fe", lang: sql, file: "query.sql" }
+  "FastAPI": { color: "#16b8a6", lang: python, file: "main.py" }
+  "AI Tools": { color: "#ff5fa2", lang: text, file: "prompt.txt" }
+  "Claude": { color: "#e0875f", lang: text, file: "prompt.txt" }
+  "Tech News": { color: "#34d399", lang: text, file: "notes.txt" }
+  "Dev Trends": { color: "#fbbf24", lang: text, file: "notes.txt" }
+
+streams:
+  web:
+    # ── HTML ──
+    - { track: "HTML", type: lesson, title: "What is HTML + your first page", subtopics: ["<!DOCTYPE html>", "html / head / body", "tags & attributes"] }
+    # ── Web ──
+    - { track: "Web", type: concept, title: "How the web works", subtopics: ["client & server", "DNS = the internet's phonebook", "request → response"] }
+    # ── HTML ──
+    - { track: "HTML", type: lesson, title: "Headings & text", subtopics: ["h1–h6 hierarchy", "<p>", "<strong> vs <b>", "<em>"] }
+    - { track: "HTML", type: lesson, title: "Links & images", subtopics: ["<a href>", "target=_blank", "<img src alt>", "relative vs absolute paths"] }
+    - { track: "HTML", type: lesson, title: "Lists & tables", subtopics: ["<ul> <ol> <li>", "<table> <tr> <th> <td>", "thead / tbody"] }
+    - { track: "HTML", type: lesson, title: "Forms & inputs", subtopics: ["<form action method>", "input types", "<label for>", "required & validation"] }
+    # ── Web ──
+    - { track: "Web", type: concept, title: "HTTP methods & status codes", subtopics: ["GET / POST / PUT / PATCH / DELETE", "2xx 3xx 4xx 5xx", "headers & body"] }
+    # ── HTML ──
+    - { track: "HTML", type: lesson, title: "Semantic HTML & accessibility", subtopics: ["header / nav / main / footer", "section vs article", "alt text & labels", "meta tags for SEO"] }
+    # ── Web ──
+    - { track: "Web", type: concept, title: "What happens when you type a URL", subtopics: ["DNS lookup", "TCP + TLS handshake", "HTTP request", "DOM, CSSOM & render"] }
+    # ── CSS ──
+    - { track: "CSS", type: lesson, title: "Adding CSS & selectors", subtopics: ["external stylesheet", "class / id / element", "descendant & child", "grouping"] }
+    - { track: "CSS", type: concept, title: "Specificity & the cascade", subtopics: ["specificity score", "source order", "inheritance", "why to avoid !important"] }
+    - { track: "CSS", type: concept, title: "The box model", subtopics: ["content / padding / border / margin", "box-sizing: border-box", "margin collapse"] }
+    - { track: "CSS", type: lesson, title: "Units: px, rem, em, %, vw", subtopics: ["absolute vs relative", "rem for font sizes", "vw/vh", "clamp()"] }
+    - { track: "CSS", type: lesson, title: "Display & position", subtopics: ["block / inline / inline-block", "relative & absolute", "fixed & sticky"] }
+    - { track: "CSS", type: concept, title: "z-index & stacking context", subtopics: ["why z-index 9999 fails", "what creates a stacking context", "fixing overlap bugs"] }
+    - { track: "CSS", type: lesson, title: "Flexbox", subtopics: ["justify-content", "align-items", "gap & flex-wrap", "center anything"] }
+    - { track: "CSS", type: lesson, title: "CSS Grid", subtopics: ["grid-template-columns", "fr unit", "repeat() & minmax()", "auto-fit cards"] }
+    - { track: "CSS", type: concept, title: "Flexbox vs Grid: when to use which", subtopics: ["1D vs 2D", "content-first vs layout-first", "using both together"] }
+    - { track: "CSS", type: lesson, title: "Responsive design & media queries", subtopics: ["mobile-first", "@media (min-width)", "fluid images", "viewport meta"] }
+    - { track: "CSS", type: lesson, title: "Transitions & animations", subtopics: ["transition", "transform", "@keyframes", "prefers-reduced-motion"] }
+    - { track: "CSS", type: lesson, title: "CSS variables & dark mode", subtopics: ["--custom-properties", "var() with fallback", "prefers-color-scheme"] }
+    # ── JavaScript ──
+    - { track: "JavaScript", type: lesson, title: "What is JavaScript & where it runs", subtopics: ["browser vs Node", "<script defer>", "console.log & DevTools"] }
+    - { track: "JavaScript", type: lesson, title: "let, const & var", subtopics: ["block scope", "reassign vs mutate", "why var is avoided"] }
+    - { track: "JavaScript", type: concept, title: "Hoisting & the temporal dead zone", subtopics: ["function hoisting", "var hoists as undefined", "let/const TDZ error"] }
+    - { track: "JavaScript", type: lesson, title: "Data types & typeof", subtopics: ["7 primitives + object", "null vs undefined", "typeof quirks"] }
+    - { track: "JavaScript", type: concept, title: "Primitive vs reference types", subtopics: ["copy by value", "copy by reference", "why [] === [] is false"] }
+    - { track: "JavaScript", type: concept, title: "== vs === and type coercion", subtopics: ["truthy & falsy", "implicit coercion", "always use ==="] }
+    - { track: "JavaScript", type: lesson, title: "Conditionals & loops", subtopics: ["if / else & ternary", "switch", "for, while, for...of"] }
+    - { track: "JavaScript", type: lesson, title: "Functions & arrow functions", subtopics: ["declaration vs expression", "default params", "arrow syntax"] }
+    - { track: "JavaScript", type: concept, title: "Scope & closures", subtopics: ["lexical scope", "functions remember their scope", "counter / private state example"] }
+    - { track: "JavaScript", type: concept, title: "The this keyword", subtopics: ["depends on how a function is called", "arrow functions & this", "call / apply / bind"] }
+    - { track: "JavaScript", type: lesson, title: "Array methods: map, filter, reduce", subtopics: ["map transforms", "filter selects", "reduce accumulates", "find & some"] }
+    - { track: "JavaScript", type: lesson, title: "Objects & JSON", subtopics: ["keys & values", "dot vs bracket", "JSON.stringify / parse"] }
+    - { track: "JavaScript", type: lesson, title: "Destructuring, spread & rest", subtopics: ["array & object destructuring", "...spread", "...rest params"] }
+    - { track: "JavaScript", type: concept, title: "Shallow vs deep copy", subtopics: ["spread is shallow", "nested objects are shared", "structuredClone()"] }
+    - { track: "JavaScript", type: lesson, title: "Optional chaining & nullish coalescing", subtopics: ["?.", "??", "?? vs ||"] }
+    - { track: "JavaScript", type: concept, title: "Prototypes & classes", subtopics: ["prototype chain", "class is syntax sugar", "extends & super"] }
+    - { track: "JavaScript", type: lesson, title: "The DOM: select & update elements", subtopics: ["querySelector", "textContent vs innerHTML", "classList"] }
+    - { track: "JavaScript", type: lesson, title: "Events & addEventListener", subtopics: ["click / input / submit", "event object", "preventDefault"] }
+    - { track: "JavaScript", type: concept, title: "Event bubbling & delegation", subtopics: ["bubbling vs capturing", "stopPropagation", "one listener for many items"] }
+    - { track: "JavaScript", type: concept, title: "XSS: why innerHTML can be dangerous", subtopics: ["injecting user input", "textContent is safe", "sanitizing"] }
+    - { track: "JavaScript", type: concept, title: "Debouncing", subtopics: ["wait until the user stops", "search-as-you-type", "write a debounce()"] }
+    - { track: "JavaScript", type: concept, title: "Throttling", subtopics: ["at most once per interval", "scroll & resize", "debounce vs throttle"] }
+    - { track: "JavaScript", type: concept, title: "Cookies vs localStorage vs sessionStorage", subtopics: ["lifetime", "size limits", "sent to server or not", "security"] }
+    - { track: "JavaScript", type: concept, title: "Sync vs async & the event loop", subtopics: ["single thread", "call stack", "task queue", "why setTimeout(0) waits"] }
+    - { track: "JavaScript", type: concept, title: "Microtasks vs macrotasks", subtopics: ["promises before timers", "predict the output", "queueMicrotask"] }
+    - { track: "JavaScript", type: lesson, title: "Promises", subtopics: ["pending / fulfilled / rejected", "then & catch", "creating a promise"] }
+    - { track: "JavaScript", type: lesson, title: "async / await & error handling", subtopics: ["async functions", "await", "try / catch / finally"] }
+    - { track: "JavaScript", type: concept, title: "Promise.all vs allSettled vs race vs any", subtopics: ["parallel requests", "fail fast vs collect all", "timeouts with race"] }
+    - { track: "JavaScript", type: lesson, title: "fetch & calling APIs", subtopics: ["GET & POST", "res.ok", "res.json()", "loading & error states"] }
+    - { track: "JavaScript", type: concept, title: "CORS explained", subtopics: ["same-origin policy", "preflight requests", "fixing it on the server"] }
+    - { track: "JavaScript", type: lesson, title: "ES modules", subtopics: ["export / import", "default vs named", "type=module"] }
+    - { track: "JavaScript", type: concept, title: "Higher-order functions & currying", subtopics: ["functions as values", "returning functions", "curry example"] }
+    - { track: "JavaScript", type: concept, title: "Memoization", subtopics: ["cache function results", "when it helps", "memoize()"] }
+    - { track: "JavaScript", type: concept, title: "Pure functions & immutability", subtopics: ["no side effects", "same input same output", "why React cares"] }
+    # ── Git ──
+    - { track: "Git", type: lesson, title: "Terminal basics every dev needs", subtopics: ["pwd / ls / cd", "mkdir & touch", "tab completion"] }
+    - { track: "Git", type: lesson, title: "Git basics: init, add, commit", subtopics: ["working dir → staging → repo", "status & log", "good commit messages"] }
+    - { track: "Git", type: lesson, title: "Branches & merging", subtopics: ["git switch -c", "merge", "resolving conflicts"] }
+    - { track: "Git", type: lesson, title: "GitHub: push, pull & pull requests", subtopics: ["remote", "push / pull", "PR workflow", ".gitignore"] }
+    - { track: "Git", type: concept, title: "Merge vs rebase", subtopics: ["merge commit", "linear history", "never rebase shared branches"] }
+    # ── Node.js ──
+    - { track: "Node.js", type: lesson, title: "What is Node.js", subtopics: ["JS outside the browser", "V8", "run a file"] }
+    - { track: "Node.js", type: concept, title: "How Node handles thousands of requests", subtopics: ["non-blocking I/O", "event loop", "don't block the thread"] }
+    - { track: "Node.js", type: lesson, title: "npm, package.json & semver", subtopics: ["dependencies vs devDependencies", "scripts", "^ vs ~", "lock file"] }
+    - { track: "Node.js", type: lesson, title: "Modules: CommonJS vs ESM", subtopics: ["require vs import", "type: module", "which to use"] }
+    - { track: "Node.js", type: lesson, title: "Files with fs & path", subtopics: ["fs/promises", "path.join", "reading JSON"] }
+    - { track: "Node.js", type: lesson, title: "Express basics: routes", subtopics: ["app.get / post", "route params", "query strings", "res.json"] }
+    - { track: "Node.js", type: concept, title: "Middleware explained", subtopics: ["request pipeline", "next()", "express.json()", "order matters"] }
+    - { track: "Node.js", type: concept, title: "REST API design", subtopics: ["resources & nouns", "HTTP verbs", "status codes", "versioning"] }
+    - { track: "Node.js", type: lesson, title: "Build a CRUD REST API", subtopics: ["GET / POST / PUT / DELETE", "IDs", "404s"] }
+    - { track: "Node.js", type: lesson, title: "Validation & error handling", subtopics: ["validate input", "error middleware", "consistent error JSON"] }
+    - { track: "Node.js", type: lesson, title: "Environment variables & secrets", subtopics: ["process.env", ".env & --env-file", "never commit secrets"] }
+    - { track: "Node.js", type: concept, title: "Authentication vs authorization", subtopics: ["who you are vs what you can do", "401 vs 403", "roles"] }
+    - { track: "Node.js", type: concept, title: "Sessions vs JWT", subtopics: ["server state vs token", "cookies", "pros & cons", "logout"] }
+    - { track: "Node.js", type: lesson, title: "Password hashing & JWT login", subtopics: ["bcrypt", "sign & verify", "auth middleware"] }
+    - { track: "Node.js", type: concept, title: "HTTPS & TLS in simple words", subtopics: ["encryption", "certificates", "why http:// is unsafe"] }
+    - { track: "Node.js", type: lesson, title: "Deploying a Node app", subtopics: ["PORT from env", "start script", "logs", "process managers"] }
+    # ── DevOps ──
+    - { track: "DevOps", type: concept, title: "Docker: containers vs VMs", subtopics: ["image vs container", "why it fixes 'works on my machine'", "layers"] }
+    - { track: "DevOps", type: lesson, title: "A Dockerfile for your app", subtopics: ["FROM / COPY / RUN / CMD", ".dockerignore", "build & run"] }
+    - { track: "DevOps", type: lesson, title: "docker compose: app + Postgres", subtopics: ["services", "volumes", "env vars", "networking"] }
+    - { track: "DevOps", type: concept, title: "CI/CD explained", subtopics: ["continuous integration", "automated tests", "deploy on merge", "GitHub Actions"] }
+    # ── System Design ──
+    - { track: "System Design", type: concept, title: "Caching", subtopics: ["browser cache", "CDN", "Redis", "cache invalidation"] }
+    - { track: "System Design", type: concept, title: "Rate limiting", subtopics: ["why APIs need it", "fixed window vs token bucket", "429 Too Many Requests"] }
+    - { track: "System Design", type: concept, title: "Load balancing & scaling", subtopics: ["vertical vs horizontal", "load balancer", "stateless servers"] }
+    - { track: "System Design", type: concept, title: "WebSockets vs polling vs SSE", subtopics: ["real-time updates", "trade-offs", "when to use each"] }
+  python:
+    # ── Python ──
+    - { track: "Python", type: lesson, title: "Your first Python program", subtopics: ["install & run", "print()", "the REPL", "indentation matters"] }
+    - { track: "Python", type: lesson, title: "Variables & data types", subtopics: ["int / float / str / bool", "type()", "dynamic typing", "snake_case"] }
+    - { track: "Python", type: lesson, title: "Strings & f-strings", subtopics: ["f-strings", "slicing", "common methods", "formatting numbers"] }
+    - { track: "Python", type: lesson, title: "Lists & tuples", subtopics: ["indexing & slicing", "append / extend", "sort vs sorted", "tuple unpacking"] }
+    - { track: "Python", type: lesson, title: "Dictionaries & sets", subtopics: ["get() with default", "items() loop", "set operations", "remove duplicates"] }
+    - { track: "Python", type: concept, title: "Mutable vs immutable", subtopics: ["what can change in place", "the default argument trap", "None as default"] }
+    - { track: "Python", type: lesson, title: "Conditionals & match", subtopics: ["if / elif / else", "truthiness", "match statement"] }
+    - { track: "Python", type: lesson, title: "Loops: for, while, enumerate, zip", subtopics: ["range", "enumerate", "zip", "break / continue / else"] }
+    - { track: "Python", type: lesson, title: "Functions, *args & **kwargs", subtopics: ["def & return", "default & keyword args", "*args / **kwargs"] }
+    - { track: "Python", type: concept, title: "Scope & the LEGB rule", subtopics: ["local / enclosing / global / built-in", "global & nonlocal", "closures"] }
+    - { track: "Python", type: lesson, title: "Comprehensions", subtopics: ["list comprehension", "with a condition", "dict & set comprehensions"] }
+    - { track: "Python", type: lesson, title: "Modules, pip & virtual environments", subtopics: ["import", "if __name__ == '__main__'", "venv", "uv"] }
+    - { track: "Python", type: lesson, title: "Files with pathlib, JSON & CSV", subtopics: ["with open()", "pathlib.Path", "json", "csv"] }
+    - { track: "Python", type: lesson, title: "Exceptions", subtopics: ["try / except / else / finally", "raise", "custom exceptions"] }
+    - { track: "Python", type: lesson, title: "Classes & OOP", subtopics: ["__init__ & self", "methods", "inheritance"] }
+    - { track: "Python", type: concept, title: "Dunder (magic) methods", subtopics: ["__str__ vs __repr__", "__eq__", "__len__", "operator overloading"] }
+    - { track: "Python", type: lesson, title: "Dataclasses & type hints", subtopics: ["@dataclass", "type annotations", "list[str] & X | None"] }
+    - { track: "Python", type: concept, title: "is vs ==", subtopics: ["identity vs equality", "is None", "small int caching trap"] }
+    - { track: "Python", type: concept, title: "Iterators & generators", subtopics: ["iter / next", "yield", "lazy evaluation", "memory savings"] }
+    - { track: "Python", type: concept, title: "Decorators", subtopics: ["functions wrapping functions", "@syntax", "a timing decorator", "functools.wraps"] }
+    - { track: "Python", type: concept, title: "Context managers", subtopics: ["with statement", "__enter__ / __exit__", "contextlib"] }
+    - { track: "Python", type: concept, title: "The GIL: threads vs processes vs asyncio", subtopics: ["I/O-bound vs CPU-bound", "threading", "multiprocessing", "free-threaded Python"] }
+    - { track: "Python", type: lesson, title: "async / await with asyncio", subtopics: ["async def", "await", "asyncio.gather", "asyncio.run"] }
+    # ── Databases ──
+    - { track: "Databases", type: concept, title: "What is a database? SQL vs NoSQL", subtopics: ["tables vs documents", "when to use which", "popular options"] }
+    - { track: "Databases", type: concept, title: "Primary keys, foreign keys & relationships", subtopics: ["one-to-many", "many-to-many", "join tables"] }
+    - { track: "Databases", type: concept, title: "Normalization in plain words", subtopics: ["duplicate data problems", "1NF / 2NF / 3NF", "when to denormalize"] }
+    - { track: "Databases", type: concept, title: "Indexes: why queries get fast", subtopics: ["book-index analogy", "B-tree", "write cost"] }
+    - { track: "Databases", type: concept, title: "Transactions & ACID", subtopics: ["atomicity", "consistency", "isolation", "durability"] }
+    - { track: "Databases", type: concept, title: "SQL injection & parameterized queries", subtopics: ["how the attack works", "never build SQL with f-strings", "placeholders"] }
+    # ── PostgreSQL ──
+    - { track: "PostgreSQL", type: lesson, title: "Getting started: psql & your first database", subtopics: ["install / Docker", "psql", "\\l \\dt \\d"] }
+    - { track: "PostgreSQL", type: lesson, title: "CREATE TABLE & data types", subtopics: ["integer / text / boolean / timestamptz", "identity columns", "NOT NULL & DEFAULT"] }
+    - { track: "PostgreSQL", type: lesson, title: "INSERT, UPDATE, DELETE & RETURNING", subtopics: ["insert rows", "RETURNING", "always use WHERE"] }
+    - { track: "PostgreSQL", type: lesson, title: "SELECT, WHERE, ORDER BY, LIMIT", subtopics: ["filtering", "ILIKE", "IN & BETWEEN", "sorting"] }
+    - { track: "PostgreSQL", type: lesson, title: "GROUP BY & HAVING", subtopics: ["COUNT / SUM / AVG", "GROUP BY", "HAVING vs WHERE"] }
+    - { track: "PostgreSQL", type: lesson, title: "JOINs: inner vs left", subtopics: ["INNER JOIN", "LEFT JOIN", "missing rows trap"] }
+    - { track: "PostgreSQL", type: lesson, title: "Constraints", subtopics: ["PRIMARY KEY", "UNIQUE", "CHECK", "FOREIGN KEY ON DELETE"] }
+    - { track: "PostgreSQL", type: lesson, title: "Indexes & EXPLAIN ANALYZE", subtopics: ["CREATE INDEX", "reading a query plan", "seq scan vs index scan"] }
+    - { track: "PostgreSQL", type: lesson, title: "Transactions in practice", subtopics: ["BEGIN / COMMIT / ROLLBACK", "bank transfer example", "isolation levels"] }
+    - { track: "PostgreSQL", type: concept, title: "Window functions", subtopics: ["OVER()", "ROW_NUMBER / RANK", "running totals"] }
+    - { track: "PostgreSQL", type: concept, title: "Pagination: OFFSET vs keyset", subtopics: ["why OFFSET gets slow", "keyset with WHERE id >", "cursors in APIs"] }
+    - { track: "PostgreSQL", type: lesson, title: "JSONB", subtopics: ["store JSON", "-> vs ->>", "GIN index"] }
+    # ── FastAPI ──
+    - { track: "FastAPI", type: lesson, title: "Hello FastAPI", subtopics: ["install", "first route", "fastapi dev", "auto docs at /docs"] }
+    - { track: "FastAPI", type: lesson, title: "Path & query parameters", subtopics: ["path params", "query params", "type conversion", "optional params"] }
+    - { track: "FastAPI", type: lesson, title: "Request bodies with Pydantic", subtopics: ["BaseModel", "validation for free", "Field()"] }
+    - { track: "FastAPI", type: lesson, title: "Response models & HTTPException", subtopics: ["response_model", "status codes", "hiding fields"] }
+    - { track: "FastAPI", type: concept, title: "Dependency injection", subtopics: ["Depends()", "shared logic", "yield dependencies"] }
+    - { track: "FastAPI", type: lesson, title: "Build a CRUD API", subtopics: ["GET / POST / PUT / DELETE", "IDs", "404s"] }
+    - { track: "FastAPI", type: lesson, title: "Connect a database with SQLModel", subtopics: ["engine & session", "session dependency", "create & query"] }
+    # ── Databases ──
+    - { track: "Databases", type: concept, title: "The N+1 query problem", subtopics: ["one query per row", "spotting it in logs", "joins & eager loading"] }
+    # ── FastAPI ──
+    - { track: "FastAPI", type: concept, title: "Sync vs async endpoints", subtopics: ["def vs async def", "blocking calls", "when async helps"] }
+    - { track: "FastAPI", type: lesson, title: "Auth with OAuth2 & JWT", subtopics: ["OAuth2PasswordBearer", "hash passwords", "protected routes"] }
+    - { track: "FastAPI", type: lesson, title: "Middleware, CORS & background tasks", subtopics: ["CORSMiddleware", "custom middleware", "BackgroundTasks"] }
+    - { track: "FastAPI", type: lesson, title: "Testing with pytest & TestClient", subtopics: ["TestClient", "fixtures", "dependency overrides"] }
+    - { track: "FastAPI", type: lesson, title: "Project structure & deploying with Docker", subtopics: ["APIRouter", "settings", "Dockerfile", "uvicorn workers"] }
+
+# Weekend tips, used in order (they start over at the end). Claude checks each one
+# against current docs before writing it.
+ai_tools:
+  - "The 4-part prompt formula (role, context, task, format)"
+  - "Paste the full error + code when asking AI to debug"
+  - "Ask AI to explain code line by line before changing it"
+  - "Never paste API keys or secrets into AI tools"
+  - "Check AI-suggested packages exist before installing them"
+  - "Use AI to write unit tests for your function"
+  - "Ask for 3 options + trade-offs instead of one answer"
+  - "Generate a regex with AI, then test it on real samples"
+  - "Turn a database schema into SQL queries with AI"
+  - "Use AI as a rubber duck to talk through a bug"
+  - "Ask AI to review your code with a checklist"
+  - "Learn faster by asking AI to quiz you"
+  - "Convert code between languages with AI (and what to check)"
+  - "Write clear commit messages and PR descriptions with AI"
+  - "Generate a README for your project with AI"
+  - "Screenshot to HTML/CSS with AI, then clean it up"
+  - "What is a context window (and why long chats drift)"
+  - "What temperature does in AI models"
+  - "What RAG is, in plain words"
+  - "What embeddings are, in plain words"
+  - "What MCP (Model Context Protocol) is"
+  - "AI agents vs chatbots: what is the difference"
+  - "Running a local LLM with Ollama"
+  - "Prompt injection: the security risk every AI app has"
+  - "AI in your terminal: coding agents explained"
+  - "When NOT to trust AI output"
+
+claude:
+  - "Use XML tags to structure long prompts for Claude"
+  - "Give Claude examples (few-shot) for consistent output"
+  - "Tell Claude WHY, not just WHAT, to get better answers"
+  - "Say what to do instead of what not to do"
+  - "Put long documents first and your question last"
+  - "Ask Claude to ask you questions before it starts"
+  - "Projects keep context across chats"
+  - "Artifacts: get runnable pages and tools, not just text"
+  - "Ask Claude to critique and improve its own answer"
+  - "Edit your prompt instead of arguing in follow-ups"
+  - "Claude Code in 60 seconds"
+  - "CLAUDE.md gives Claude Code project memory"
+  - "Plan mode in Claude Code"
+  - "Custom slash commands in Claude Code"
+  - "Let Claude Code write and run your tests"
+  - "Headless mode: claude -p for scripts and automation"
+  - "Claude Code in GitHub Actions"
+  - "Hooks in Claude Code"
+  - "Subagents in Claude Code"
+  - "Skills: teach Claude your workflow once"
+  - "Connectors and MCP servers with Claude"
+  - "Use extended thinking for hard problems"
+  - "Ask Claude to cite sources from your uploaded files"
+  - "Use Claude to review a pull request"
+  - "Turn messy notes into a clean doc with Claude"
+  - "Prompting Claude for code: specify versions and constraints"

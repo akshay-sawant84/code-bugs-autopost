@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-19-1130",
+  "title": "The 4-part *prompt* formula",
+  "subtitle": "Vague prompt, vague answer. Give the AI these 4 things instead.",
+  "points": [
+    "**Role**: who should the AI act as?",
+    "**Context**: your situation, your stack, what you've already tried",
+    "**Task**: one clear thing you want done",
+    "**Format**: how the answer should look, and how long"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "Role: You're a patient JavaScript mentor.\nContext: I'm a beginner building a todo app in plain JS. My items disappear when I refresh the page.\nTask: Explain why, then show the smallest fix using localStorage.\nFormat: 2-line explanation, then commented code. Under 150 words."
+  },
+  "tip": {
+    "label": "Try it",
+    "text": "Ask \"fix my todo app\", then send the prompt above. Same AI, a far better answer."
+  },
+  "hashtags": [
+    "#promptengineering",
+    "#aitools",
+    "#learntocode",
+    "#programming",
+    "#artificialintelligence"
+  ],
+  "alt_text": "AI Tip 1: The 4-part prompt formula. Give the AI a role, context about your situation and stack, one clear task, and the format you want. An example prompt asks a JavaScript mentor to explain why todo items vanish on refresh in a beginner's plain JS app and to show the smallest localStorage fix in under 150 words. Tip: compare it with a vague prompt like fix my todo app.",
+  "caption": "AI Tip 1 🤖 The 4-part prompt formula\n\nMost \"AI is useless\" moments are really \"my prompt was 5 words\" moments. Before you hit enter, check that you've given it these 4 things:\n\n1️⃣ Role → who should it be? (mentor, code reviewer, interviewer)\n2️⃣ Context → what are you building, with what, and what went wrong\n3️⃣ Task → one clear ask\n4️⃣ Format → bullet points? code only? word limit?\n\nIt works with any AI chat tool: Claude, ChatGPT, Gemini, Copilot.\n\nSave the template and use it on your next bug.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, HTML forms",
+  "kind": "ai_tip",
+  "series_label": "AI TIP 1",
+  "track": "AI Tools",
+  "accent": "#ff5fa2",
+  "next_up": "Tonight · Forms & inputs"
+}

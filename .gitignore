@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+templates/.render.html
+.DS_Store
+.env

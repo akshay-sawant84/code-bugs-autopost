@@ -1,0 +1,34 @@
+name: Refresh Instagram token
+
+# Only for config.yaml → instagram.login: instagram (older apps, 60-day tokens). With the default
+# Unified login the token never expires and this workflow does nothing.
+# Needs a secret GH_PAT_SECRETS: a fine-grained token for this repo with "Secrets: read and write".
+on:
+  schedule:
+    - cron: "23 3 1,15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests PyYAML
+      - name: Refresh
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/refresh_token.py --out /tmp/token
+      - name: Save the new token
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_SECRETS }}
+        run: |
+          [ -s /tmp/token ] || { echo "Nothing to save."; exit 0; }
+          gh secret set IG_ACCESS_TOKEN --repo "${{ github.repository }}" < /tmp/token
+          rm -f /tmp/token
+          echo "✓ IG_ACCESS_TOKEN updated"
