@@ -2,45 +2,33 @@
   "slot": "2026-12-14-1930",
   "kind": "concept",
   "level": "intermediate",
-  "series_label": "HTML 20/28",
+  "series_label": "HTML 17/28",
   "track": "HTML",
   "accent": "#ff7a45",
-  "next_up": "Tomorrow · Accessibility essentials",
-  "title": "What happens when you type a *URL*",
-  "subtitle": "The classic interview question, in 4 steps.",
-  "items": [
-    {
-      "tag": "1 · DNS",
-      "headline": "The domain name becomes an IP address",
-      "why": "Browser cache, OS, then a DNS resolver. Cached answers are faster."
-    },
-    {
-      "tag": "2 · TCP + TLS",
-      "headline": "Open a connection, then encrypt it",
-      "why": "TCP handshake, then TLS checks the certificate: the 🔒 in https."
-    },
-    {
-      "tag": "3 · HTTP",
-      "headline": "GET / → 200 OK + the HTML",
-      "why": "The browser spots CSS, JS and images in it and requests them too."
-    },
-    {
-      "tag": "4 · Render",
-      "headline": "HTML → DOM, CSS → CSSOM → pixels",
-      "why": "Render tree → layout (sizes, positions) → paint."
-    }
+  "next_up": "Tomorrow · Audio, video & iframes",
+  "title": "Section vs article vs *div*",
+  "subtitle": "Like a newspaper: an article is a story you can cut out, a section is the Sports page.",
+  "points": [
+    "Makes sense shared on its own (post, product card, comment)? → `<article>`",
+    "A themed group of content with its own heading? → `<section>`",
+    "Just a box for styling or layout, no meaning? → `<div>`"
   ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<main>\n  <section>\n    <h2>Campus sports</h2>\n    <article>\n      <h3>Asha's team wins the cup</h3>\n      <p>Final score: 162/4 in 18 overs.</p>\n    </article>\n  </section>\n  <div class=\"ad-banner\">Chai: 2 for ₹20</div>\n</main>"
+  },
   "tip": {
     "label": "Interview tip",
-    "text": "Name all 4 stages first, then go deep on the one you know best."
+    "text": "Can an `<article>` hold `<section>`s, and a section hold articles? Yes, both. Nest by meaning, not by a fixed rule."
   },
-  "caption": "HTML 20/28 🐞 What happens when you type a URL\n\nYou type a website name, press Enter, and a second later there's a page. Here's that second, step by step:\n\n1️⃣ DNS → turns the name into an IP address\n2️⃣ TCP + TLS → connect to that server, then agree on encryption (https)\n3️⃣ HTTP → ask for the page, get HTML back, then fetch its CSS, JS and images\n4️⃣ Render → build the DOM and CSSOM, work out the layout, paint pixels\n\nGood to know: HTTP/3 swaps TCP for QUIC, which sets up the connection and encryption together. The steps stay the same idea.\n\nYour task: explain these 4 steps out loud in 60 seconds, like it's an interview.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Accessibility essentials",
+  "caption": "HTML 17/28 🐞 Section vs article vs div\n\nWrapping everything in <div>? Or swapped every div for <section>? Both miss the point. Ask one question per box:\n\n1️⃣ Could it be shared on its own and still make sense? → <article> (blog post, tweet, product card, comment)\n2️⃣ Is it a themed chunk with a heading? → <section> (\"Campus sports\", \"Pricing\", \"FAQ\")\n3️⃣ Is it only there for CSS or layout? → <div>\n\nScreen readers and search engines use this to understand your page. A div tells them nothing, and that's fine when there's nothing to tell.\n\nYour task: open your last project, find 3 divs and decide if each should stay a div.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Audio, video & iframes",
   "hashtags": [
+    "#html",
     "#webdevelopment",
-    "#howtheinternetworks",
     "#learntocode",
-    "#codinginterview",
-    "#computerscience"
+    "#codingforbeginners",
+    "#semantichtml"
   ],
-  "alt_text": "HTML 20 of 28, intermediate concept: What happens when you type a URL. Four numbered cards: 1, DNS, the domain name becomes an IP address via the browser cache, OS and a DNS resolver; 2, TCP and TLS, open a connection with a TCP handshake, then TLS checks the certificate for https; 3, HTTP, GET slash returns 200 OK and the HTML, and the browser requests CSS, JS and images too; 4, Render, HTML becomes the DOM and CSS the CSSOM, then render tree, layout and paint. Interview tip: name all 4 stages first, then go deep on one."
+  "alt_text": "HTML 17 of 28, intermediate concept: Section vs article vs div. Subtitle compares them to a newspaper: an article is a story you can cut out, a section is the Sports page. Points: use article if it makes sense shared on its own, section for a themed group with a heading, div for a styling box with no meaning. Code shows a main element with a section headed Campus sports that holds an article about Asha's team winning the cup, followed by a div with class ad-banner for a chai stall offer. Interview tip: articles can hold sections and sections can hold articles; nest by meaning."
 }

@@ -70,12 +70,17 @@ class FakeInstagram:
 
 from datetime import timedelta
 
-START = common.as_date(common.load_config()["schedule"]["start_date"])   # a Monday
+START = common.as_date(common.load_config()["schedule"]["start_date"])
 
 
 def day(n: int) -> str:
     """Date n days after the start date, YYYY-MM-DD."""
     return (START + timedelta(days=n)).isoformat()
+
+
+def first_trend():
+    """The first trend slot in the calendar (its weekday depends on start_date)."""
+    return next(c for c in common.build_calendar(until=START + timedelta(days=7)) if c.kind == "trend")
 
 
 class Base(unittest.TestCase):
@@ -99,16 +104,15 @@ class Base(unittest.TestCase):
 class PlannerTests(unittest.TestCase):
     def test_week_one(self):
         cal = common.build_calendar()
-        first = [(c.slot_id, c.series_label) for c in cal[:21]]
-        self.assertEqual(first[0], (f"{day(0)}-0830", "HTML 1/28"))
-        self.assertEqual(first[1], (f"{day(0)}-1300", "HTML 2/28"))     # one sequence, 3 a day
-        self.assertEqual(first[2], (f"{day(0)}-1930", "HTML 3/28"))
-        self.assertEqual(first[5][0], f"{day(1)}-1930")
-        self.assertTrue(first[5][1].startswith("TECH NEWS · "))
+        self.assertEqual((cal[0].slot_id, cal[0].series_label), (f"{day(0)}-0830", "HTML 1/28"))
+        learning = [c.series_label for c in cal if c.kind in common.LEARNING_KINDS][:3]
+        self.assertEqual(learning, ["HTML 1/28", "HTML 2/28", "HTML 3/28"])   # one sequence
+        trend = first_trend()
+        self.assertTrue(trend.slot_id.endswith("-1930"))
+        self.assertRegex(trend.series_label, r"^(TECH NEWS|DEV TRENDS) · ")
         self.assertEqual(sum(1 for c in cal if c.date < day(7)), 21)   # 21 posts a week
 
         self.assertEqual(cal[0].next_up, "Later today · How the web works")
-        self.assertEqual(cal[1].next_up, "Tonight · Document structure & the <head>")
         self.assertTrue(all(c.level for c in cal if c.kind in common.LEARNING_KINDS))
 
     def test_every_learning_item_scheduled_once_in_order(self):
@@ -169,8 +173,8 @@ class ValidatorTests(Base):
 
     def test_trend_needs_recent_sources(self):
         sample = json.loads((common.ROOT / "samples" / "trend-example.json").read_text())
-        sid = f"{day(1)}-1930"
-        slot = common.slot_for(sid)
+        slot = first_trend()
+        sid = slot.slot_id
         for f in validate.SYNC_FIELDS:
             sample[f] = validate.slot_value(slot, f)
         errs = " | ".join(validate.check(sid, sample, slot))
@@ -179,6 +183,63 @@ class ValidatorTests(Base):
         self.assertEqual(validate.check(sid, sample, slot), [])
         sample["sources"][0]["date"] = day(-25)
         self.assertIn("older than", " | ".join(validate.check(sid, sample, slot)))
+
+
+class MisplacedPostTests(Base):
+    """A post whose label names another topic must never be relabelled into the slot it sits in."""
+
+    def _first_learning_post(self):
+        cal = common.calendar_index()
+        for f in sorted((self.tmp / "posts").glob("*.json")):
+            slot = cal.get(f.stem)
+            if slot and slot.kind in common.LEARNING_KINDS and slot.total:
+                return f.stem, json.loads(f.read_text()), slot
+        self.skipTest("no learning post on disk")
+
+    def test_other_topic_is_misplaced(self):
+        sid, post, slot = self._first_learning_post()
+        self.assertIsNone(validate.misplaced(post, slot))
+        post["series_label"] = f"{slot.track.upper()} {slot.number + 5}/{slot.total}"
+        self.assertIn("wrong slot", validate.misplaced(post, slot))
+
+    def test_only_total_changed_is_not_misplaced(self):
+        sid, post, slot = self._first_learning_post()
+        post["series_label"] = f"{slot.track.upper()} {slot.number}/{slot.total + 3}"
+        self.assertIsNone(validate.misplaced(post, slot))
+
+    def test_tip_in_a_lesson_slot_is_misplaced(self):
+        sid, post, slot = self._first_learning_post()
+        post.update(kind="ai_tip", series_label="AI TIP 1")
+        self.assertIsNotNone(validate.misplaced(post, slot))
+
+    def test_fix_does_not_relabel_a_misplaced_post(self):
+        import io, contextlib
+        sid, post, slot = self._first_learning_post()
+        wrong = f"{slot.track.upper()} {slot.number + 5}/{slot.total}"
+        post["series_label"] = wrong
+        (self.tmp / "posts" / f"{sid}.json").write_text(json.dumps(post))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), mock.patch.object(sys, "argv", ["validate.py", "--fix", sid]):
+            with self.assertRaises(SystemExit):
+                validate.main()
+        self.assertIn("misplaced", out.getvalue())
+        self.assertEqual(json.loads((self.tmp / "posts" / f"{sid}.json").read_text())["series_label"], wrong)
+
+
+class ExternalCronTests(unittest.TestCase):
+    def test_every_slot_gets_a_publish_call_right_after_it(self):
+        import setup_external_cron as sec
+        cfg = common.load_config()
+        jobs = sec.desired_jobs(cfg, "me/repo", "t")
+        fires = {(h, m) for j in jobs if "/publish.yml/" in j["url"]
+                 for h in j["schedule"]["hours"] for m in j["schedule"]["minutes"]}
+        for s in cfg["schedule"]["slots"]:
+            hh, mm = map(int, s["time"].split(":"))
+            t = hh * 60 + mm + 1
+            self.assertIn((t // 60 % 24, t % 60), fires, s["time"])
+        self.assertTrue(all(j["requestMethod"] == 1 and json.loads(j["extendedData"]["body"]) == {"ref": "main"}
+                            for j in jobs))
+        self.assertEqual(len({j["title"] for j in jobs}), len(jobs))
 
 
 class CodeRuleTests(Base):
@@ -282,9 +343,10 @@ class PublishTests(Base):
         cfg = common.load_config()
         z = common.tz(cfg)
         at = lambda t: datetime.fromisoformat(t).replace(tzinfo=z)
-        # trend slot on 15 Dec 19:30 isn't written: alert in the first 20 minutes only
-        self.assertTrue(publish.due_slot(cfg, at(f"{day(1)} 19:33"))[2])
-        self.assertFalse(publish.due_slot(cfg, at(f"{day(1)} 19:53"))[2])
+        # the first trend slot (19:30) isn't written: alert in the first 20 minutes only
+        tday = first_trend().date
+        self.assertTrue(publish.due_slot(cfg, at(f"{tday} 19:33"))[2])
+        self.assertFalse(publish.due_slot(cfg, at(f"{tday} 19:53"))[2])
         # a written post that never went out: alert once, right after max_delay
         self.assertTrue(publish.due_slot(cfg, at(f"{day(0)} 11:03"))[2])
         self.assertFalse(publish.due_slot(cfg, at(f"{day(0)} 11:23"))[2])

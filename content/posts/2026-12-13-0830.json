@@ -1,54 +1,34 @@
 {
   "slot": "2026-12-13-0830",
-  "kind": "cheatsheet",
+  "kind": "concept",
   "level": "intermediate",
-  "series_label": "HTML 16/28",
+  "series_label": "HTML 13/28",
   "track": "HTML",
   "accent": "#ff7a45",
   "next_up": "Later today · Use XML tags to structure long prompts for Claude",
-  "title": "Semantic text & *media* cheat sheet",
-  "subtitle": "Built-in tags for captions, dates, FAQs and popups. Less JavaScript, better meaning.",
-  "table": [
-    [
-      "`<figure>`",
-      "Self-contained image, chart or code example"
-    ],
-    [
-      "`<figcaption>`",
-      "Caption for its figure (first or last child)"
-    ],
-    [
-      "`<details>` `<summary>`",
-      "Click-to-expand box, like an FAQ. No JavaScript"
-    ],
-    [
-      "`<time datetime>`",
-      "Machine-readable date, e.g. 2026-12-13. Text can say \"Sunday\""
-    ],
-    [
-      "`<dialog>`",
-      "A popup box, hidden until you open it"
-    ],
-    [
-      "`dialog.showModal()`",
-      "Opens it as a modal: backdrop, and Esc closes it"
-    ],
-    [
-      "`method=\"dialog\"`",
-      "On a form inside it: submitting closes the dialog"
-    ]
+  "title": "Block vs inline: why *width* is ignored",
+  "subtitle": "Block elements are paragraphs in a notebook. Inline elements are words in a sentence.",
+  "points": [
+    "**Block** (`<div>`, `<p>`, `<h1>`): own line, full width",
+    "**Inline** (`<span>`, `<a>`): flows with text, ignores width/height",
+    "`inline-block`: stays in the line, but can be sized"
   ],
-  "tip": {
-    "label": "Common mistake",
-    "text": "`<address>` isn't for any address in your text. It's only contact info for the author of the page or article."
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<style>\n  span { width: 300px; }   /* ❌ ignored */\n  a { display: inline-block;\n      width: 120px; }      /* ✅ works */\n</style>\n<div>Block: own line, full width</div>\n<p>Inline sits <span>inside the line</span>\n  next to <a href=\"/scores\">a link</a>.</p>"
   },
-  "caption": "HTML 16/28 🐞 Semantic text & media cheat sheet\n\nBefore you reach for a JavaScript library, check if HTML already has a tag for it. These five often do the job alone.\n\n🔹 <figure> works for images, charts, code and quotes. Add <figcaption> as its first or last child\n🔹 <details> + <summary> = an accordion with keyboard support built in. Add open to start it expanded\n🔹 <time> keeps the date readable for humans and machines: \"Sunday\" on screen, 2026-12-13 in datetime\n🔹 <dialog> + showModal() gives you a modal with a backdrop, and Esc closes it\n🔹 <address> = contact details of the author, not every address on the page\n\nYour task: build a 3-question FAQ for your college fest page using only <details> and <summary>.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, XML tags for Claude prompts",
+  "tip": {
+    "label": "Interview tip",
+    "text": "Block vs inline? Block starts a new line and takes full width. Inline flows with text and ignores width and height."
+  },
+  "caption": "HTML 13/28 🐞 \"Why won't width work on my span?\"\n\nBecause <span> is inline. Every element has a default display type, and it decides how it sits on the page.\n\n🔹 Block: <div> <p> <h1>–<h6> <ul> <section> → own line, full width\n🔹 Inline: <span> <a> <strong> <em> <code> → inside the text, only as wide as its content\n🔹 inline-block → in the line, but you can size it (buttons, badges, tags)\n🔹 <div> = a box to group things. <span> = a hook to style a few words.\n🔹 Don't put a block like <div> inside a <p>: the browser closes the <p> early and your layout breaks\n\nYour task: show a cricket score like \"Ravi 87*\" where only 87* is orange and in a small rounded badge. Which display do you need?\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Use XML tags to structure long prompts for Claude",
   "hashtags": [
     "#html",
+    "#css",
     "#webdevelopment",
     "#learntocode",
-    "#frontenddeveloper",
-    "#semantichtml"
+    "#frontenddeveloper"
   ],
-  "alt_text": "HTML 16 of 28, intermediate cheat sheet: Semantic text and media tags. Rows: figure holds a self-contained image, chart or code example; figcaption is its caption, first or last child; details with summary makes a click-to-expand box like an FAQ with no JavaScript; time with a datetime attribute gives a machine-readable date like 2026-12-13 while the visible text can say Sunday; dialog is a popup box hidden until opened; dialog.showModal() opens it as a modal with a backdrop and Esc closes it; method dialog on a form inside it closes the dialog when submitted. Common mistake: address is only for the author's contact info, not any address in your text."
+  "alt_text": "HTML 13 of 28, intermediate concept: Block vs inline, why width is ignored. Points: block elements like div, p, h1 and ul start a new line, take full width and accept width and height; inline elements like span, a and strong flow with text and ignore width and height; display inline-block stays in the line but respects width, height and padding. Code shows CSS where width on a span is ignored but works on a link set to inline-block, then a full-width div and a paragraph with an inline span and link. Interview tip: block starts a new line and takes full width, inline flows with text and ignores width and height."
 }

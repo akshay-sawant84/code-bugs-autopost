@@ -114,6 +114,28 @@ so there's nothing to renew.
 - `trend_posts: review` → a PR around 10:15 on Tue and Fri; merge it before 19:30 or that post is skipped.
   News is where mistakes are most likely, so keep `review` here unless you're comfortable.
 
+### 4b. On-time triggers (required, 5 minutes)
+GitHub's own `schedule:` is best-effort: runs are often late, sometimes by hours, and sometimes
+dropped. On 7 Dec 2026 the first scheduled publish run came 9.5 hours late, so every post that day
+was skipped. An external cron (cron-job.org, free) now starts the workflows on the minute through
+GitHub's `workflow_dispatch` API. GitHub's schedule stays in the workflows as a backup, and
+duplicate runs are harmless (a post never goes out twice).
+
+1. GitHub → Settings → Developer settings → **Fine-grained personal access tokens** → Generate new token.
+   Repository access: **only this repo**. Permissions: **Actions → Read and write**. Nothing else.
+   Pick the longest expiry you're comfortable with and set a reminder to renew it.
+2. Sign up at **cron-job.org** → Settings → **API** → create an API key.
+3. In the project folder:
+   ```bash
+   export GH_DISPATCH_TOKEN=github_pat_...   # step 1
+   export CRONJOB_API_KEY=...                # step 2
+   python scripts/setup_external_cron.py --check   # tests both keys, shows the plan
+   python scripts/setup_external_cron.py           # creates the jobs
+   ```
+   It creates: publish at every slot time +1, +21 and +41 min; the trend post on trend days at
+   10:11; generate posts Mon and Thu at 10:11 (all in `schedule.timezone`). Run it again after
+   changing slot times. cron-job.org emails you if GitHub rejects a call (e.g. the token expired).
+
 ### 5. Go
 - Week 1 (14–20 Dec) is already written, tested and rendered. Look through `content/images/`.
 - Actions → **Generate posts (Claude)** → Run workflow, to write the next days now.
@@ -132,7 +154,7 @@ so there's nothing to renew.
 | Skip a post | Add `"skip": true` to it, or close the trend PR |
 | Different time for one post | Add `"publish_time": "09:00"` to it |
 | Post something right now | Actions → Publish to Instagram → Run workflow → enter the slot id |
-| Change slot times/days | Edit `schedule.slots`, then run `python scripts/check_schedule.py` |
+| Change slot times/days | Edit `schedule.slots`, then run `python scripts/check_schedule.py` and `python scripts/setup_external_cron.py` |
 | Fewer posts a week | Delete a line from `schedule.slots` (the path just takes longer) |
 | Add topics | Add items to `curriculum/syllabus.yaml` (counters like 12/34 update) |
 | Write posts on your machine | Open the repo in Claude Code → `/generate-posts 10 6` or `/write-trend-post` |

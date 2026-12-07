@@ -1,34 +1,58 @@
 {
   "slot": "2026-12-09-1930",
-  "title": "HTML *forms*",
-  "subtitle": "Logins, sign-ups, search boxes: every input on the web starts here.",
-  "points": [
-    "`<label for>` + a matching `id` makes the label clickable and screen-reader friendly",
-    "`type` changes the keyboard and the checks: `email`, `password`, `number`, `date`",
-    "`required` and `minlength` block bad submits, no JavaScript needed"
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "HTML 5/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tomorrow · Links & images",
+  "title": "Text formatting *cheat sheet*",
+  "subtitle": "Tags that give words meaning, not just looks.",
+  "table": [
+    [
+      "`<strong>` / `<em>`",
+      "Important (bold) / stressed (italic) text"
+    ],
+    [
+      "`<mark>`",
+      "Highlighted text, like a marker pen"
+    ],
+    [
+      "`<code>`",
+      "Inline code in a monospace font"
+    ],
+    [
+      "`<kbd>Ctrl</kbd>`",
+      "A key the user should press"
+    ],
+    [
+      "`<pre>`",
+      "Keeps spaces and line breaks as typed"
+    ],
+    [
+      "`<sub>` / `<sup>`",
+      "H₂O / x²: below / above the line"
+    ],
+    [
+      "`<blockquote>` / `<q>`",
+      "Long quote block / short quote in a sentence"
+    ],
+    [
+      "`<del>` / `<ins>`",
+      "Removed (struck through) / added text"
+    ]
   ],
-  "code": {
-    "lang": "html",
-    "file": "index.html",
-    "snippet": "<form action=\"/signup\" method=\"post\">\n  <label for=\"email\">Email</label>\n  <input id=\"email\" name=\"email\"\n         type=\"email\" required>\n\n  <label for=\"pass\">Password</label>\n  <input id=\"pass\" name=\"password\"\n         type=\"password\" minlength=\"8\">\n\n  <button type=\"submit\">Sign up</button>\n</form>"
-  },
   "tip": {
-    "label": "Pro tip",
-    "text": "`name` is what the server receives. An input without a `name` is never sent."
+    "label": "Common mistake",
+    "text": "Using `<strong>` just to make text bold. Tags are for meaning. For bold looks only, use CSS `font-weight`."
   },
-  "caption": "HTML 8/28 🐞 Forms\n\nEvery login page, sign-up and search box you've used is an HTML form.\n\n🔹 <form action method> → where the data goes, and how (GET or POST)\n🔹 <label for=\"email\"> + <input id=\"email\"> → linked: tap the label, the input gets focus\n🔹 type=\"email\" → phones show the @ keyboard and the browser checks the format\n🔹 required / minlength → built-in validation\n🔹 name → the label the server sees for each value (no name = not sent)\n\nYour task: add a \"Confirm password\" field and a date-of-birth field with type=\"date\".\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Input types cheat sheet",
+  "caption": "HTML 5/28 🐞 Text formatting cheat sheet\n\nBold, italic, highlighted, code, quotes: HTML has a tag for each, and each one means something.\n\n🔹 <strong> and <em> → important and stressed words (screen readers can announce them)\n🔹 <mark> → highlight, like a marker on your notes\n🔹 <code>, <kbd>, <pre> → code, keyboard keys, and text that keeps its spacing\n🔹 <sub> and <sup> → H₂O and x²\n🔹 <blockquote>, <q>, <cite> → quotes and the title of the work you're quoting\n🔹 <abbr title=\"HyperText Markup Language\">HTML</abbr> → full form on hover\n🔹 <small> → fine print like \"T&C apply\"\n\nYour task: write a sale banner with an old price in <del>, a new price in <ins> and \"Ends tonight\" in <mark>.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Links & images",
   "hashtags": [
     "#html",
     "#webdevelopment",
     "#learntocode",
-    "#frontend",
-    "#codingforbeginners"
+    "#codingforbeginners",
+    "#cheatsheet"
   ],
-  "alt_text": "HTML 8 of 28: Forms. Points: label for with a matching id makes the label clickable and accessible; type changes the keyboard and checks, such as email, password, number and date; required and minlength block bad submits without JavaScript. Code shows a sign-up form posting to /signup with a required email input, a password input with minlength 8, and a Sign up button. Pro tip: an input without a name attribute is never sent to the server.",
-  "kind": "lesson",
-  "series_label": "HTML 8/28",
-  "track": "HTML",
-  "accent": "#ff7a45",
-  "next_up": "Tomorrow · Input types cheat sheet",
-  "level": "beginner"
+  "alt_text": "HTML 5 of 28, beginner cheat sheet: Text formatting. Table rows: strong and em for important bold and stressed italic text; mark for highlighted text; code for inline code in monospace; kbd for a key the user should press; pre keeps spaces and line breaks; sub and sup for text below and above the line, like H2O and x squared; blockquote for a long quote block and q for a short quote in a sentence; del and ins for removed and added text. Common mistake: using strong just to make text bold; use CSS font-weight for looks."
 }

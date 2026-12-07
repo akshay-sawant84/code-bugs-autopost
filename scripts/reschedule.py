@@ -90,6 +90,7 @@ def main():
     titles = [s.title for s in learning]
     by_title = {s.title: s for s in learning if titles.count(s.title) == 1}   # unique titles only
     by_tip = {(s.kind, s.number): s for s in cal if s.kind in ("ai_tip", "claude_tip")}
+    by_label = {s.series_label.upper(): s for s in learning}   # labels of the current calendar
 
     plan, problems = [], []
     for sid in all_post_ids():
@@ -109,6 +110,8 @@ def main():
             if parsed and parsed[0] in ("AI TIP", "CLAUDE TIP"):
                 kind = "ai_tip" if parsed[0] == "AI TIP" else "claude_tip"
                 target = by_tip.get((kind, parsed[1]))
+            elif parsed and label.strip().upper() in by_label:
+                target = by_label[label.strip().upper()]   # e.g. after a start_date change
             elif parsed:
                 hit = legacy_title(parsed[0], parsed[1], parsed[2])
                 if hit:

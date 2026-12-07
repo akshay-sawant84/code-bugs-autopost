@@ -35,7 +35,13 @@ jobs:
         id: plan
         run: |
           python scripts/plan.py next --days 1 --missing --kinds trend > /tmp/slots.json
-          echo "slot=$(python -c 'import json; s=json.load(open("/tmp/slots.json")); print(s[0]["slot_id"] if s else "")')" >> "$GITHUB_OUTPUT"
+          slot=$(python -c 'import json; s=json.load(open("/tmp/slots.json")); print(s[0]["slot_id"] if s else "")')
+          # Two triggers (external cron + GitHub's backup schedule): write it only once.
+          if [ -n "$slot" ] && git ls-remote --exit-code --heads origin "posts/trend-$slot" >/dev/null; then
+            echo "Today's trend post is already written (branch posts/trend-$slot): merge its PR."
+            slot=""
+          fi
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
           echo "model=$(python -c 'import sys; sys.path.insert(0,"scripts"); from common import load_config; print(load_config()["generation"]["model"])')" >> "$GITHUB_OUTPUT"
           cat /tmp/slots.json
 

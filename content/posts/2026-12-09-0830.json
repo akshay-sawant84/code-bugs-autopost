@@ -1,34 +1,34 @@
 {
   "slot": "2026-12-09-0830",
-  "title": "*Links* & images",
-  "subtitle": "The two tags that turned plain documents into the web.",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "HTML 3/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Headings & text",
+  "title": "Inside the *<head>*: the page's ID card",
+  "subtitle": "Invisible on the page, but it controls how it loads and looks.",
   "points": [
-    "`href` is where a link goes: another site, your own page, or a `#section`",
-    "`target=\"_blank\"` opens the link in a new tab. Use it for external sites",
-    "`alt` describes an image for screen readers, and shows if it fails to load"
+    "`charset=\"UTF-8\"` makes ₹, é and emoji display correctly",
+    "The **viewport** meta makes your page fit phone screens",
+    "`<title>` is the tab text and the Google result title"
   ],
   "code": {
     "lang": "html",
     "file": "index.html",
-    "snippet": "<a href=\"https://developer.mozilla.org\"\n   target=\"_blank\">Learn on MDN</a>\n\n<a href=\"about.html\">About me</a>\n<a href=\"#contact\">Jump to contact</a>\n\n<img src=\"images/cat.jpg\"\n     alt=\"Orange cat asleep on a keyboard\"\n     width=\"400\">"
+    "snippet": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\n      \"width=device-width, initial-scale=1\">\n    <title>Asha | Portfolio</title>\n    <link rel=\"stylesheet\" href=\"style.css\">\n    <script src=\"app.js\" defer></script>\n  </head>\n  <body>Hi, I'm Asha</body>\n</html>"
   },
   "tip": {
-    "label": "Pro tip",
-    "text": "Write alt text as if you're describing the image over the phone. Purely decorative? Use `alt=\"\"`."
+    "label": "Common mistake",
+    "text": "A `<script>` in `<head>` without `defer` runs before the page exists."
   },
+  "caption": "HTML 3/28 🐞 The <head>: invisible, but it runs the show\n\nEverything inside <head> is information ABOUT your page. Users never see it on screen, but browsers and Google read every line.\n\n🔹 <html lang=\"en\"> → tells screen readers and translators the page language\n🔹 <meta charset=\"UTF-8\"> → ₹, emoji and Hindi text show up correctly\n🔹 viewport meta → your page fits phone screens (skip it and mobile users see a tiny desktop page)\n🔹 <title> → the text in the browser tab and the blue link on Google\n🔹 <link rel=\"stylesheet\"> → loads your CSS\n🔹 <script defer> → loads your JavaScript after the HTML is ready\n\nYour task: open your index.html from the first lesson and add the viewport meta and a CSS link. Then open the page on your phone.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Headings & text",
   "hashtags": [
     "#html",
     "#webdevelopment",
     "#learntocode",
-    "#accessibility",
-    "#100daysofcode"
+    "#codingforbeginners",
+    "#htmlcss"
   ],
-  "alt_text": "HTML 6 of 28: Links and images. Points: href sets where a link goes, including other sites, your own pages or a section; target blank opens a new tab; alt describes an image for screen readers. Code shows three anchor tags (external MDN link opening in a new tab, about.html, and #contact) and an img tag with src, alt and width. Tip: write alt text as if describing the image over the phone.",
-  "caption": "HTML 6/28 🐞 Links and images\n\nA web page without links is just a document. Today you learn the two tags that make the web a web.\n\n🔗 <a href=\"...\"> → a link\n  • https://... → another website\n  • about.html → a page in your own project (relative path)\n  • a # followed by an id → jumps to that section of the page\n\n🖼️ <img src=\"...\" alt=\"...\"> → an image\n  • src → where the image file is\n  • alt → what the image shows (important for accessibility and SEO)\n  • img has no closing tag\n\nTry it: add a photo of your desk to your first page, with a good alt text.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Lists & tables",
-  "kind": "lesson",
-  "series_label": "HTML 6/28",
-  "track": "HTML",
-  "accent": "#ff7a45",
-  "next_up": "Later today · Lists & tables",
-  "level": "beginner"
+  "alt_text": "HTML 3 of 28, beginner lesson: Inside the head, the page's ID card. Points: meta charset UTF-8 makes rupee signs, accents and emoji display correctly; the viewport meta makes the page fit a phone screen; the title is the tab text and the Google result title. Code shows a full HTML page whose head has meta charset, a viewport meta, a title Asha | Portfolio, a link to style.css and a script app.js with defer. Common mistake: a script in the head without defer runs before the page exists."
 }

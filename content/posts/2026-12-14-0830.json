@@ -1,34 +1,58 @@
 {
   "slot": "2026-12-14-0830",
-  "kind": "lesson",
+  "kind": "cheatsheet",
   "level": "intermediate",
-  "series_label": "HTML 18/28",
+  "series_label": "HTML 15/28",
   "track": "HTML",
   "accent": "#ff7a45",
-  "next_up": "Later today · Meta tags & SEO basics",
-  "title": "Audio, video & *iframes*",
-  "subtitle": "Play media and embed other sites with plain HTML.",
-  "points": [
-    "`controls` adds play/pause to `<video>` and `<audio>`. Sound autoplay is blocked",
-    "List several `<source>`s: the browser plays the first format it supports",
-    "`<track>` adds captions from a `.vtt` file. Every `<iframe>` needs a `title`"
+  "next_up": "Later today · Semantic text & media tags cheat sheet",
+  "title": "Semantic *layout* cheat sheet",
+  "subtitle": "Pick the tag by what the content is, not how it looks.",
+  "table": [
+    [
+      "`<header>`",
+      "Intro of a page or section: logo, title"
+    ],
+    [
+      "`<nav>`",
+      "Major navigation links"
+    ],
+    [
+      "`<main>`",
+      "Content unique to this page; one visible per page"
+    ],
+    [
+      "`<article>`",
+      "Stands alone: blog post, product card, comment"
+    ],
+    [
+      "`<section>`",
+      "A themed part of the page, with a heading"
+    ],
+    [
+      "`<aside>`",
+      "Extra, related: sidebar, related posts"
+    ],
+    [
+      "`<footer>`",
+      "End of a page or section: copyright, contact"
+    ],
+    [
+      "`<div>`",
+      "No meaning. Use only when nothing above fits"
+    ]
   ],
-  "code": {
-    "lang": "html",
-    "file": "index.html",
-    "snippet": "<video controls poster=\"thumb.jpg\">\n  <source src=\"clip.webm\" type=\"video/webm\">\n  <source src=\"clip.mp4\" type=\"video/mp4\">\n  <track kind=\"captions\" src=\"clip.vtt\"\n    srclang=\"en\" label=\"English\" default>\n</video>\n\n<iframe src=\"https://scores.example.com/live\"\n  title=\"Live cricket score\" loading=\"lazy\"\n  sandbox=\"allow-scripts\"></iframe>"
-  },
   "tip": {
-    "label": "Pro tip",
-    "text": "`sandbox` blocks scripts, forms and popups in an iframe. Allow only what it needs."
+    "label": "Interview tip",
+    "text": "`<article>` vs `<section>`? An article makes sense on its own if shared elsewhere. A section is one chapter of something bigger."
   },
-  "caption": "HTML 18/28 🐞 Audio, video & iframes\n\nYour project needs a video, a podcast or a live score widget? HTML handles all three.\n\n🔹 <video controls> → the browser draws the player. poster = the image before it plays\n🔹 Two <source> tags → WebM for browsers that support it, MP4 as the safe fallback\n🔹 <track kind=\"captions\"> → subtitles from a .vtt file. Many people watch with the sound off\n🔹 <audio controls> → same idea for sound\n🔹 <iframe> → a whole other page inside yours. Give it a title, loading=\"lazy\" and a sandbox\n\nGood to know: some sites refuse to be shown in an iframe. If yours stays blank, check the console.\n\nYour task: add a 10-second clip to your portfolio with controls and a poster image.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Meta tags & SEO basics",
+  "caption": "HTML 15/28 🐞 Semantic layout cheat sheet\n\nSemantic tags tell browsers what each part of a page is. Here's the full set on one screen, plus the rules people get wrong.\n\n🔹 One visible <main> per page, and it isn't inside <header>, <footer>, <nav>, <aside> or <article>\n🔹 <header> and <footer> can be used per section or article too, not only once per page\n🔹 <nav> is for major menus. A few links in the footer don't need it\n🔹 <section> without a heading? It's probably a <div>\n🔹 <article> test: would it make sense shared on its own? Then it's an article\n\nYour task: sketch a news site home page on paper and label each box with one of these 8 tags.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Semantic text & media tags cheat sheet",
   "hashtags": [
     "#html",
     "#webdevelopment",
     "#learntocode",
-    "#codingforbeginners",
-    "#frontenddeveloper"
+    "#webaccessibility",
+    "#semantichtml"
   ],
-  "alt_text": "HTML 18 of 28, intermediate lesson: Audio, video and iframes. Points: controls adds play and pause to video and audio, and autoplay with sound is blocked; list several source tags and the browser plays the first format it supports; track adds captions from a vtt file and every iframe needs a title. Code shows a video with controls and a poster, WebM and MP4 sources and an English captions track, and an iframe for a live cricket score with a title, lazy loading and sandbox allow-scripts. Pro tip: sandbox blocks scripts, forms and popups; add back only what is needed."
+  "alt_text": "HTML 15 of 28, intermediate cheat sheet: Semantic layout tags. Rows: header is the intro of a page or section; nav holds major navigation links; main is the content unique to the page, only one visible; article stands alone, like a blog post or product card; section is a themed part with its own heading; aside is related extra content like a sidebar; footer ends a page or section with copyright and contact; div has no meaning and is used only when nothing else fits. Interview tip: an article makes sense on its own, a section is a chapter of something bigger."
 }

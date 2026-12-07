@@ -1,10 +1,10 @@
 {
-  "slot": "2027-04-16-1300",
+  "slot": "2027-04-18-0830",
   "kind": "lesson",
   "series_label": "PYTHON 11/48",
   "track": "Python",
   "accent": "#ffd43b",
-  "next_up": "Tonight · Trending for developers this week",
+  "next_up": "Later today · Subagents in Claude Code",
   "title": "*Dictionaries* & sets",
   "subtitle": "Dicts look things up by name. Sets keep only unique values.",
   "points": [
@@ -21,7 +21,7 @@
     "label": "Common mistake",
     "text": "`{}` is an empty dict, not an empty set. For an empty set, write `set()`."
   },
-  "caption": "Python 11/48 🐍 Dictionaries and sets\n\nA list asks \"which position?\". A dict asks \"which name?\". That's why dicts are everywhere: JSON, APIs, configs.\n\n🔹 {\"chai\": 20} → a dict: key → value\n🔹 prices[\"vada pav\"] = 25 → add or update a key\n🔹 prices.get(\"coffee\", 0) → safe lookup with a default (no KeyError)\n🔹 for item, price in prices.items() → loop over pairs\n🔹 set(skills) → unique values only, duplicates gone\n🔹 a & b → common values, a | b → all values, a - b → in a but not b\n\nYour task: count how many times each word appears in a sentence using a dict and .get().\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "caption": "Python 11/48 🐍 Dictionaries and sets\n\nA list asks \"which position?\". A dict asks \"which name?\". That's why dicts are everywhere: JSON, APIs, configs.\n\n🔹 {\"chai\": 20} → a dict: key → value\n🔹 prices[\"vada pav\"] = 25 → add or update a key\n🔹 prices.get(\"coffee\", 0) → safe lookup with a default (no KeyError)\n🔹 for item, price in prices.items() → loop over pairs\n🔹 set(skills) → unique values only, duplicates gone\n🔹 a & b → common values, a | b → all values, a - b → in a but not b\n\nYour task: count how many times each word appears in a sentence using a dict and .get().\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Subagents in Claude Code",
   "hashtags": [
     "#python",
     "#learnpython",

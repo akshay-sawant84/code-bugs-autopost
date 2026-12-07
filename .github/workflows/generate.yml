@@ -46,13 +46,26 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
+      # Only from an OPEN PR, only posts main doesn't have, and only posts that still match their
+      # slot. (A leftover branch from a merged PR holds posts at their pre-reschedule slots;
+      # restoring those put lessons under the wrong labels.)
       - name: Keep posts from the open PR (so they aren't written twice)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
-            git fetch origin "$BRANCH"
-            git checkout FETCH_HEAD -- content/posts content/images 2>/dev/null || true
-            git reset -q
-          fi
+          open=$(gh pr list --head "$BRANCH" --state open --json number -q 'length')
+          if [ "$open" = "0" ]; then echo "No open PR from $BRANCH: nothing to keep."; exit 0; fi
+          git fetch origin "$BRANCH"
+          today=$(python -c 'import sys; sys.path.insert(0,"scripts"); from common import load_config, today_local; print(today_local(load_config()))')
+          for f in $(git diff --name-only --diff-filter=A HEAD FETCH_HEAD -- content/posts); do
+            sid=$(basename "$f" .json)
+            [[ "${sid:0:10}" < "$today" ]] && continue
+            git checkout FETCH_HEAD -- "$f"
+            git checkout FETCH_HEAD -- "content/images/$sid.jpg" 2>/dev/null || true
+            echo "kept $sid from the open PR"
+          done
+          git reset -q
+          python scripts/validate.py --upcoming --fix --drop-invalid || true
 
       - name: What's missing?
         id: plan

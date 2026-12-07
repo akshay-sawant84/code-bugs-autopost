@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-17-1300",
+  "kind": "concept",
+  "level": "advanced",
+  "series_label": "HTML 24/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Resource hints for faster pages",
+  "title": "Script loading: *async* vs defer",
+  "subtitle": "A plain `<script>` is a chef who stops cooking to go shopping. `defer` and `async` shop while cooking goes on.",
+  "points": [
+    "`defer`: downloads in parallel, runs after the HTML is parsed, in document order",
+    "`async`: runs the moment it arrives, in any order. Fine for analytics",
+    "`type=\"module\"` is deferred by default. Your usual pick: `defer` or modules"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<!-- ❌ HTML parsing stops until it runs -->\n<script src=\"app.js\"></script>\n<!-- ✅ runs after parsing, in this order -->\n<script src=\"vendor.js\" defer></script>\n<script src=\"app.js\" defer></script>\n<!-- runs as soon as it loads, any order -->\n<script src=\"analytics.js\" async></script>\n<!-- modules are deferred by default -->\n<script type=\"module\" src=\"main.js\"></script>"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Both download in parallel. `defer` waits for parsing and keeps order; `async` runs ASAP, in any order."
+  },
+  "caption": "HTML 24/28 🐞 Script loading: async vs defer\n\nPage stuck blank on slow 4G? A plain script tag may be the reason.\n\n🔹 Plain script → the browser stops reading HTML, downloads the file, runs it, then carries on\n🔹 defer → downloads alongside the HTML, runs after parsing (before DOMContentLoaded), in order. Safe for code that uses the DOM\n🔹 async → downloads alongside, runs as soon as it arrives. Order not guaranteed, so only for independent scripts like analytics\n🔹 type=\"module\" → deferred automatically, no attribute needed\n\nGotcha: defer and async do nothing on an inline script (one without src).\n\nYour task: open DevTools → Network on your project, set throttling to Slow 4G, and compare a plain script with a deferred one.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Resource hints for faster pages",
+  "hashtags": [
+    "#html",
+    "#javascript",
+    "#webperformance",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 24 of 28, advanced concept: Script loading, async vs defer. Subtitle compares a plain script to a chef who stops cooking to go shopping, while defer and async shop as cooking goes on. Points: defer downloads in parallel and runs after the HTML is parsed, in document order; async runs the moment it arrives, in any order, fine for analytics; type module is deferred by default, so the usual pick is defer or modules. Code shows a wrong plain script that stops HTML parsing, then vendor.js and app.js with defer running in order, analytics.js with async running as soon as it loads, and main.js as a module, deferred by default. Interview tip: both download in parallel; defer waits for parsing and keeps order, async runs as soon as possible in any order."
+}
