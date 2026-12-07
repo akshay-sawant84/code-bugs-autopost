@@ -9,7 +9,7 @@ brand:
 
 schedule:
   timezone: Asia/Kolkata
-  start_date: 2026-12-07        # first post goes out on this date
+  start_date: 2026-12-08        # first post goes out on this date
   max_delay_minutes: 150        # if publishing runs this late, skip the post instead of posting it late
   skip_dates: []                # e.g. [2026-12-25], no posts at all on these dates
 

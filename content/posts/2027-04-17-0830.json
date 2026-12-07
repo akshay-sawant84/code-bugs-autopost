@@ -1,5 +1,5 @@
 {
-  "slot": "2027-04-15-1930",
+  "slot": "2027-04-17-0830",
   "title": "Lists & *tuples*",
   "subtitle": "Lists hold values in order and can change. Tuples can't change.",
   "points": [
@@ -16,7 +16,7 @@
     "label": "Did you know",
     "text": "`(12.97, 77.59)` is roughly Bengaluru's latitude and longitude. Fixed pairs like this are perfect tuples."
   },
-  "caption": "Python 9/48 🐍 Lists and tuples\n\nLists are Python's most-used data structure. Learn these and you can handle most beginner problems.\n\n🔹 [72, 95, 88] → a list: ordered, changeable\n🔹 scores[0] → first item, scores[-1] → last item\n🔹 scores[1:3] → a slice (stops BEFORE index 3)\n🔹 .append() → add to the end\n🔹 sorted() → new sorted list, .sort() → sorts in place\n🔹 (12.97, 77.59) → a tuple: like a list, but it can't change\n\nYour task: make a list of 5 marks, print the highest and lowest, and the average.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, List methods cheat sheet",
+  "caption": "Python 9/48 🐍 Lists and tuples\n\nLists are Python's most-used data structure. Learn these and you can handle most beginner problems.\n\n🔹 [72, 95, 88] → a list: ordered, changeable\n🔹 scores[0] → first item, scores[-1] → last item\n🔹 scores[1:3] → a slice (stops BEFORE index 3)\n🔹 .append() → add to the end\n🔹 sorted() → new sorted list, .sort() → sorts in place\n🔹 (12.97, 77.59) → a tuple: like a list, but it can't change\n\nYour task: make a list of 5 marks, print the highest and lowest, and the average.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, What RAG is, in plain words",
   "hashtags": [
     "#python",
     "#learnpython",
@@ -29,6 +29,6 @@
   "series_label": "PYTHON 9/48",
   "track": "Python",
   "accent": "#ffd43b",
-  "next_up": "Tomorrow · List methods cheat sheet",
+  "next_up": "Later today · What RAG is, in plain words",
   "level": "beginner"
 }

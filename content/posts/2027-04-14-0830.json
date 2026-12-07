@@ -1,34 +1,34 @@
 {
   "slot": "2027-04-14-0830",
-  "title": "Strings & *f-strings*",
-  "subtitle": "The cleanest way to mix text and values in Python.",
+  "title": "Your first *Python* program",
+  "subtitle": "Python reads almost like English. That's why so many people learn it first.",
   "points": [
-    "Put `f` before the quotes, then any variable or expression inside `{}`",
-    "`{price:.2f}` rounds to 2 decimals, `{views:,}` adds commas",
-    "Methods like `.upper()` return a new string. The original never changes"
+    "`print()` shows output. Text goes in quotes: `\"hi\"` or `'hi'`",
+    "`input()` reads what the user types, and always returns text",
+    "Indentation isn't style in Python: it decides which lines belong together"
   ],
   "code": {
     "lang": "python",
     "file": "main.py",
-    "snippet": "name = \"ravi kumar\"\nprice = 1499.5\nviews = 1250000\n\nprint(f\"Hi {name.title()}!\")\n# Hi Ravi Kumar!\nprint(f\"Total: Rs. {price:.2f}\")\n# Total: Rs. 1499.50\nprint(f\"{views:,} views\")\n# 1,250,000 views\nprint(name[:4].upper())\n# RAVI"
+    "snippet": "name = input(\"What's your name? \")\nprint(\"Hi\", name, \"- welcome to Python!\")\n\nyear = 2026\nprint(\"Next year is\", year + 1)\n\nif len(name) > 5:\n    print(\"That's a long name!\")\nprint(\"Done\")"
   },
   "tip": {
-    "label": "Pro tip",
-    "text": "Debugging? `print(f\"{price=}\")` prints `price=1499.5`: the name and the value together."
+    "label": "Try it now",
+    "text": "Save it as `main.py` and run `python main.py` (`python3` on Mac/Linux). On Windows, tick \"Add to PATH\" when installing."
   },
-  "caption": "Python 4/48 🐍 Strings and f-strings\n\nStop doing \"Hi \" + name + \"!\" — f-strings are easier to read and harder to get wrong.\n\n🔹 f\"Hi {name}\" → drops the value right into the text\n🔹 {price:.2f} → 2 decimal places (great for money)\n🔹 {views:,} → 1,250,000 instead of 1250000\n🔹 name[:4] → slicing: the first 4 characters\n🔹 .title() .upper() .strip() → return NEW strings, the original stays the same\n\nYour task: print your name in capitals and your phone bill rounded to 2 decimals using one f-string.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, String methods cheat sheet",
+  "caption": "Python 1/48 🐍 Your first Python program\n\n🔹 print() → shows something on screen\n🔹 input() → asks the user a question (the answer is always text)\n🔹 Indentation → the 4 spaces under if are how Python knows what's inside it. Get it wrong and you get an IndentationError.\n\nYour task: run this, type your name, then change the 5 to 3 and see what happens.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Variables & data types",
   "hashtags": [
     "#python",
     "#learnpython",
     "#learntocode",
-    "#pythontips",
-    "#codingforbeginners"
+    "#codingforbeginners",
+    "#pythonprogramming"
   ],
-  "alt_text": "Python 4 of 48: Strings and f-strings. Points: put f before the quotes and any expression inside curly braces; price colon .2f rounds to 2 decimals and views colon comma adds thousands separators; string methods return a new string. Code prints Hi Ravi Kumar using title, Total Rs. 1499.50, 1,250,000 views, and RAVI from slicing the first four letters and upper-casing them. Pro tip: an f-string with price equals prints the name and value together for debugging.",
+  "alt_text": "Python 1 of 48: Your first Python program. Points: print shows output and text goes in quotes; input reads what the user types and always returns text; indentation decides which lines belong together. Code in main.py asks for a name with input, greets the user with print, prints next year as year plus 1, and prints That's a long name if the name has more than 5 characters. Tip: save as main.py and run python main.py.",
   "kind": "lesson",
-  "series_label": "PYTHON 4/48",
+  "series_label": "PYTHON 1/48",
   "track": "Python",
   "accent": "#ffd43b",
-  "next_up": "Later today · String methods cheat sheet",
+  "next_up": "Later today · Variables & data types",
   "level": "beginner"
 }

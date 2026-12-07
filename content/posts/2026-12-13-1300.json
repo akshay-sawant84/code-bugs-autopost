@@ -25,11 +25,11 @@
     "#programming"
   ],
   "alt_text": "Claude Tip 1: Structure prompts with XML tags. Put each part of a long prompt in its own tag, refer to tags by name, and ask for answers in tags. The example prompt has instructions asking Claude to find a bug and return the fix in fixed tags, a code tag with a JavaScript reduce call, and an error tag with the TypeError for reducing an empty array with no initial value. Tip: tag names are flexible, just be consistent.",
-  "caption": "Claude Tip 1 🧡 Use XML tags in long prompts\n\nWhen you paste code, an error and instructions into one message, it can blur together. Wrapping each part in its own tag makes the prompt clear:\n\n<instructions> what you want\n<code> your code\n<error> the full error message\n\nThen point at them: \"Fix the code in <code>\". You can even ask Claude to reply inside tags like <fixed>, which is handy when you use Claude from code.\n\n(The bug in the example? reduce() on an empty array needs a starting value: reduce((a, b) => a + b, 0).)\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Section vs article vs div",
+  "caption": "Claude Tip 1 🧡 Use XML tags in long prompts\n\nWhen you paste code, an error and instructions into one message, it can blur together. Wrapping each part in its own tag makes the prompt clear:\n\n<instructions> what you want\n<code> your code\n<error> the full error message\n\nThen point at them: \"Fix the code in <code>\". You can even ask Claude to reply inside tags like <fixed>, which is handy when you use Claude from code.\n\n(The bug in the example? reduce() on an empty array needs a starting value: reduce((a, b) => a + b, 0).)\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Semantic HTML & accessibility",
   "kind": "claude_tip",
   "series_label": "CLAUDE TIP 1",
   "track": "Claude",
   "accent": "#e0875f",
-  "next_up": "Tonight · Section vs article vs div",
+  "next_up": "Tonight · Semantic HTML & accessibility",
   "level": ""
 }

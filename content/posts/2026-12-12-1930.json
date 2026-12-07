@@ -1,58 +1,34 @@
 {
   "slot": "2026-12-12-1930",
-  "kind": "cheatsheet",
-  "level": "intermediate",
-  "series_label": "HTML 15/28",
+  "kind": "concept",
+  "series_label": "HTML 12/28",
   "track": "HTML",
   "accent": "#ff7a45",
-  "next_up": "Tomorrow · Semantic text & media tags cheat sheet",
-  "title": "Semantic *layout* cheat sheet",
-  "subtitle": "Pick the tag by what the content is, not how it looks.",
-  "table": [
-    [
-      "`<header>`",
-      "Intro of a page or section: logo, title"
-    ],
-    [
-      "`<nav>`",
-      "Major navigation links"
-    ],
-    [
-      "`<main>`",
-      "Content unique to this page; one visible per page"
-    ],
-    [
-      "`<article>`",
-      "Stands alone: blog post, product card, comment"
-    ],
-    [
-      "`<section>`",
-      "A themed part of the page, with a heading"
-    ],
-    [
-      "`<aside>`",
-      "Extra, related: sidebar, related posts"
-    ],
-    [
-      "`<footer>`",
-      "End of a page or section: copyright, contact"
-    ],
-    [
-      "`<div>`",
-      "No meaning. Use only when nothing above fits"
-    ]
+  "next_up": "Tomorrow · Block vs inline elements: div vs span",
+  "title": "HTTP *methods* & status codes",
+  "subtitle": "Like ordering at a chai stall: say what you want (method), hear if you got it (status code).",
+  "points": [
+    "`GET` reads, `POST` creates, `PUT`/`PATCH` update, `DELETE` removes",
+    "`2xx` worked · `3xx` look elsewhere · `4xx` your mistake · `5xx` the server's mistake",
+    "**Headers** describe the message. The **body** carries the actual data"
   ],
+  "code": {
+    "lang": "text",
+    "file": "notes.txt",
+    "snippet": "POST /api/orders HTTP/1.1\nHost: chai-shop.in\nContent-Type: application/json\n\n{\"item\": \"masala chai\", \"qty\": 2}\n\nHTTP/1.1 201 Created\nContent-Type: application/json\n\n{\"id\": 42, \"status\": \"placed\"}"
+  },
   "tip": {
     "label": "Interview tip",
-    "text": "`<article>` vs `<section>`? An article makes sense on its own if shared elsewhere. A section is one chapter of something bigger."
+    "text": "PUT vs PATCH? `PUT` replaces the whole resource. `PATCH` changes only the fields you send."
   },
-  "caption": "HTML 15/28 🐞 Semantic layout cheat sheet\n\nSemantic tags tell browsers what each part of a page is. Here's the full set on one screen, plus the rules people get wrong.\n\n🔹 One visible <main> per page, and it isn't inside <header>, <footer>, <nav>, <aside> or <article>\n🔹 <header> and <footer> can be used per section or article too, not only once per page\n🔹 <nav> is for major menus. A few links in the footer don't need it\n🔹 <section> without a heading? It's probably a <div>\n🔹 <article> test: would it make sense shared on its own? Then it's an article\n\nYour task: sketch a news site home page on paper and label each box with one of these 8 tags.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Semantic text & media tags cheat sheet",
+  "caption": "HTML 12/28 🌐 HTTP methods and status codes\n\nEvery API call you'll ever make is a method plus a status code. Learn these once, use them forever.\n\n🔹 GET → read data (open a profile)\n🔹 POST → create something (place an order)\n🔹 PUT / PATCH → update it (PUT replaces all, PATCH changes a part)\n🔹 DELETE → remove it\n\nThe reply starts with a 3-digit code:\n1️⃣ 2xx → success (200 OK, 201 Created)\n2️⃣ 3xx → redirect (301 Moved Permanently)\n3️⃣ 4xx → client error (400 Bad Request, 404 Not Found)\n4️⃣ 5xx → server error (500 Internal Server Error)\n\nYour task: open DevTools → Network on any site, reload, and find one 200, one 304 and maybe a 404.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Block vs inline elements: div vs span",
   "hashtags": [
-    "#html",
     "#webdevelopment",
+    "#restapi",
     "#learntocode",
-    "#webaccessibility",
-    "#semantichtml"
+    "#backenddevelopment",
+    "#codingforbeginners"
   ],
-  "alt_text": "HTML 15 of 28, intermediate cheat sheet: Semantic layout tags. Rows: header is the intro of a page or section; nav holds major navigation links; main is the content unique to the page, only one visible; article stands alone, like a blog post or product card; section is a themed part with its own heading; aside is related extra content like a sidebar; footer ends a page or section with copyright and contact; div has no meaning and is used only when nothing else fits. Interview tip: an article makes sense on its own, a section is a chapter of something bigger."
+  "alt_text": "HTML 12 of 28, concept: HTTP methods and status codes. Subtitle compares it to ordering at a chai stall: the method is what you want, the status code tells you if you got it. Points: GET reads, POST creates, PUT and PATCH update, DELETE removes; 2xx means it worked, 3xx look elsewhere, 4xx is your mistake, 5xx is the server's mistake; headers describe the message and the body carries the data. The example shows a POST request to /api/orders with a JSON body ordering 2 masala chai, and the server's reply 201 Created with a JSON body containing id 42 and status placed. Interview tip: PUT replaces the whole resource, PATCH changes only the fields you send.",
+  "level": "intermediate"
 }

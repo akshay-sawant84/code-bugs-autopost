@@ -1,34 +1,34 @@
 {
   "slot": "2026-12-10-1930",
-  "kind": "lesson",
-  "level": "beginner",
-  "series_label": "HTML 11/28",
-  "track": "HTML",
-  "accent": "#ff7a45",
-  "next_up": "Tomorrow · HTTP methods & status codes",
-  "title": "Dropdowns, text areas & *buttons*",
-  "subtitle": "Pick from a list, type a long message, group related fields.",
+  "title": "HTML *forms*",
+  "subtitle": "Logins, sign-ups, search boxes: every input on the web starts here.",
   "points": [
-    "`<select>` sends the chosen `<option>`'s `value`; `selected` sets the default",
-    "`<textarea>` is multi-line text; default text goes between the tags",
-    "`<fieldset>` + `<legend>` draw a titled box around related fields"
+    "`<label for>` + a matching `id` makes the label clickable and screen-reader friendly",
+    "`type` changes the keyboard and the checks: `email`, `password`, `number`, `date`",
+    "`required` and `minlength` block bad submits, no JavaScript needed"
   ],
   "code": {
     "lang": "html",
-    "file": "order.html",
-    "snippet": "<fieldset>\n  <legend>Order chai</legend>\n  <select name=\"size\">\n    <option value=\"s\">Small</option>\n    <option value=\"l\" selected>Large</option>\n  </select>\n  <textarea name=\"note\" rows=\"3\"></textarea>\n  <button type=\"submit\">Order</button>\n</fieldset>"
+    "file": "index.html",
+    "snippet": "<form action=\"/signup\" method=\"post\">\n  <label for=\"email\">Email</label>\n  <input id=\"email\" name=\"email\"\n         type=\"email\" required>\n\n  <label for=\"pass\">Password</label>\n  <input id=\"pass\" name=\"password\"\n         type=\"password\" minlength=\"8\">\n\n  <button type=\"submit\">Sign up</button>\n</form>"
   },
   "tip": {
-    "label": "Common mistake",
-    "text": "A `<button>` in a form is `type=\"submit\"` by default. For buttons that shouldn't submit, write `type=\"button\"`."
+    "label": "Pro tip",
+    "text": "`name` is what the server receives. An input without a `name` is never sent."
   },
-  "caption": "HTML 11/28 🐞 Select, textarea, fieldset & buttons\n\nInputs aren't the only form fields. These four finish your toolkit (put them inside a <form>):\n\n🔹 <select> + <option> → a dropdown. The server gets the value, not the visible text\n🔹 <textarea rows=\"3\"> → multi-line text, like a delivery note or a message\n🔹 <fieldset> + <legend> → a box with a heading around related fields\n🔹 <input list=\"cities\"> + <datalist> → type-ahead suggestions, but any text is allowed\n🔹 Buttons: type=\"submit\" sends the form, type=\"reset\" clears it (rarely a good idea), type=\"button\" does nothing until JavaScript says so\n\nYour task: add a \"Sugar\" dropdown (none / less / normal) to this chai order form.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, HTTP methods & status codes",
+  "caption": "HTML 8/28 🐞 Forms\n\nEvery login page, sign-up and search box you've used is an HTML form.\n\n🔹 <form action method> → where the data goes, and how (GET or POST)\n🔹 <label for=\"email\"> + <input id=\"email\"> → linked: tap the label, the input gets focus\n🔹 type=\"email\" → phones show the @ keyboard and the browser checks the format\n🔹 required / minlength → built-in validation\n🔹 name → the label the server sees for each value (no name = not sent)\n\nYour task: add a \"Confirm password\" field and a date-of-birth field with type=\"date\".\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Input types cheat sheet",
   "hashtags": [
     "#html",
     "#webdevelopment",
     "#learntocode",
-    "#codingforbeginners",
-    "#htmlforms"
+    "#frontend",
+    "#codingforbeginners"
   ],
-  "alt_text": "HTML 11 of 28, beginner lesson: Dropdowns, text areas and buttons. Points: select sends the chosen option's value, and selected sets the default; textarea is for multi-line text with default text between the tags; fieldset and legend draw a titled box around related fields. Code shows an Order chai fieldset with a size dropdown defaulting to Large, a 3-row note textarea and an Order submit button. Common mistake: a button inside a form submits by default; use type button for other buttons."
+  "alt_text": "HTML 8 of 28: Forms. Points: label for with a matching id makes the label clickable and accessible; type changes the keyboard and checks, such as email, password, number and date; required and minlength block bad submits without JavaScript. Code shows a sign-up form posting to /signup with a required email input, a password input with minlength 8, and a Sign up button. Pro tip: an input without a name attribute is never sent to the server.",
+  "kind": "lesson",
+  "series_label": "HTML 8/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tomorrow · Input types cheat sheet",
+  "level": "beginner"
 }
