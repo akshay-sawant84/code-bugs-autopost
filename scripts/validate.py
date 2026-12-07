@@ -42,6 +42,33 @@ def slot_value(slot, f):
     return slot.slot_id if f == "slot" else getattr(slot, f)
 
 
+def _label_topic(label: str):
+    """'HTML 4/28' → ('HTML', 4); 'AI TIP 1' → ('AI TIP', 1); anything else → None.
+    The total is ignored on purpose: it changes when a track grows, the topic doesn't."""
+    label = (label or "").strip().upper()
+    m = re.fullmatch(r"(.+?) (\d+)/\d+", label) or re.fullmatch(r"(AI TIP|CLAUDE TIP) #?(\d+)", label)
+    return (m.group(1), int(m.group(2))) if m else None
+
+
+def misplaced(post: dict, slot) -> str | None:
+    """Why this post doesn't belong in this slot, or None.
+
+    A post's label says which topic it teaches. If it names a different topic than the calendar
+    has for its slot, the file is in the wrong place (e.g. left behind by a reschedule, or restored
+    from a stale branch). --fix must never relabel such a post: that would publish one lesson
+    under another lesson's label. Drop it (it gets rewritten) or run the Reschedule workflow.
+    """
+    if slot is None:
+        return None
+    if post.get("kind") and post["kind"] != slot.kind and {post["kind"], slot.kind} & {"trend", "ai_tip", "claude_tip"}:
+        return f"it's a '{post['kind']}' post but this slot is for '{slot.kind}'"
+    have, want = _label_topic(post.get("series_label", "")), _label_topic(slot.series_label)
+    if have and want and have != want:
+        return (f"it's labelled {post['series_label']!r} but this slot is {slot.series_label!r} "
+                f"({slot.title}): the post is in the wrong slot")
+    return None
+
+
 def check(sid: str, post: dict, slot) -> list[str]:
     e: list[str] = []
     for k in REQUIRED:
@@ -194,14 +221,15 @@ def main():
             post = None
         else:
             slot = cal.get(sid)
-            if a.fix and slot:
+            wrong = misplaced(post, slot)
+            if a.fix and slot and not wrong:
                 changed = [f for f in SYNC_FIELDS if post.get(f) != slot_value(slot, f)]
                 if changed:
                     for f in SYNC_FIELDS:
                         post[f] = slot_value(slot, f)
                     save_post(sid, post)
                     print(f"  {sid}: synced {', '.join(changed)}")
-            errs = check(sid, post, slot)
+            errs = ([f"misplaced: {wrong}"] if wrong else []) + check(sid, post, slot)
         if a.require_images and not image_path(sid).exists():
             errs.append("no rendered image (run scripts/render.py)")
         if errs:

@@ -1,5 +1,10 @@
 name: Publish to Instagram
 
+# Triggers: an external cron (cron-job.org → workflow_dispatch, on the minute; set up with
+# scripts/setup_external_cron.py) and, as a backup, GitHub's own schedule below. GitHub's
+# schedule is best-effort: runs can be hours late or dropped, so it must not be the only trigger.
+# Duplicate runs are safe: the ledger and a check of recent Instagram posts stop double posting.
+#
 # Runs every 20 minutes around each posting slot. publish.py decides what's due
 # (config.yaml → schedule.slots). If you change slot times, run
 # `python scripts/check_schedule.py`: it prints the cron line to put here.
@@ -33,8 +38,11 @@ jobs:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
     steps:
+      # Latest main, not the commit the run was queued on: with two triggers (external cron +
+      # this schedule) a run can wait behind another one and must see its ledger commit.
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
