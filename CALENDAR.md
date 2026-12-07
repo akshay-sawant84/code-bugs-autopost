@@ -34,7 +34,7 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Tue 15 Dec | 13:00 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | 📝 |
 | Tue 15 Dec | 19:30 | Tech News · 15 Dec |  | Trends | This week in tech |  | 📡 |
 | Wed 16 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | 📝 |
-| Wed 16 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use |  |
+| Wed 16 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use | 📝 |
 | Wed 16 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | 📝 |
 | Thu 17 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | 📝 |
 | Thu 17 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM |  |
