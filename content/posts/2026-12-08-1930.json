@@ -1,0 +1,68 @@
+{
+  "slot": "2026-12-08-1930",
+  "kind": "trend",
+  "title": "This week in *tech*",
+  "subtitle": "3 things worth knowing from this week.",
+  "items": [
+    {
+      "tag": "AI",
+      "headline": "Google launches Gemini 4 Live: voice replies in 0.39 seconds",
+      "why": "Developers can try it in Google AI Studio and the Gemini Live API to build real-time voice and translation apps."
+    },
+    {
+      "tag": "Security",
+      "headline": "NSA urges a faster move to post-quantum encryption",
+      "why": "It cited new findings from AI labs. The crypto behind HTTPS and logins is being upgraded, so learn the basics."
+    },
+    {
+      "tag": "Cloud",
+      "headline": "Claude now runs in companies' own data centers via AWS",
+      "why": "Banks and agencies keep prompts on-site. Data privacy is a big part of shipping AI at work."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "In Chrome, open DevTools → **Security** on any site. Note the TLS version and key exchange, then look up what `ML-KEM` means."
+  },
+  "caption": "AI, encryption and voice: a big week in tech 🌐\n\n🔹 Google launched Gemini 4 Live, a voice model that starts replying in 0.39 seconds, plus Gemini 4 Live Translate for 70+ languages. Developers can try both in Google AI Studio.\n🔹 The NSA urged national security systems to speed up the move to post-quantum cryptography, citing findings shared by AI companies. US officials said there is no immediate, widespread threat, but the upgrade has to happen fast.\n🔹 AWS and Anthropic made Claude available inside customers' own data centers through AWS AI Factories, so prompts and outputs stay on-site.\n\nYour task: open DevTools → Security on your favourite site and check which TLS version it uses. Comment what you find 👇\n\nSources: Google Blog, Breaking Defense, Nextgov/FCW, Claude Blog, About Amazon\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Document structure & the <head>",
+  "hashtags": [
+    "#technews",
+    "#cybersecurity",
+    "#learntocode",
+    "#codingforbeginners",
+    "#ainews"
+  ],
+  "alt_text": "Tech News, 08 Dec: This week in tech. Three news cards. AI: Google launches Gemini 4 Live with voice replies in 0.39 seconds, which developers can try in Google AI Studio and the Gemini Live API. Security: the NSA urges a faster move to post-quantum encryption, citing findings from AI labs, so the crypto behind HTTPS and logins is being upgraded. Cloud: Claude now runs in companies' own data centers via AWS, keeping prompts on-site. Tip for you: open Chrome DevTools, Security tab, check the TLS version and key exchange, and look up ML-KEM.",
+  "sources": [
+    {
+      "name": "Google Blog: Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Breaking Defense: NSA urges 'immediate' shift to post-quantum encryption",
+      "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Nextgov/FCW: NSA urges faster shift to quantum-resistant encryption",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Claude Blog: Run Claude on premises via AWS AI Factories",
+      "url": "https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "About Amazon: AWS and Anthropic bring Claude on-premises",
+      "url": "https://aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "date": "2026-12-02"
+    }
+  ],
+  "series_label": "TECH NEWS · 08 DEC",
+  "track": "Tech News",
+  "accent": "#34d399",
+  "next_up": "Tomorrow · Document structure & the <head>",
+  "level": ""
+}
