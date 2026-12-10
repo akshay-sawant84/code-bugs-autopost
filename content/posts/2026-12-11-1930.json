@@ -1,0 +1,68 @@
+{
+  "slot": "2026-12-11-1930",
+  "kind": "trend",
+  "title": "Trending for *devs*",
+  "subtitle": "3 releases worth knowing from this week.",
+  "items": [
+    {
+      "tag": "Node.js",
+      "headline": "Node.js security releases fix 17 CVEs, 4 rated high",
+      "why": "Update to `26.15.0`, `24.24.0` or `22.24.0`. Old, end-of-life versions get no fixes."
+    },
+    {
+      "tag": "Git",
+      "headline": "GitHub Desktop 4.0: Copilot splits your changes into focused commits",
+      "why": "Small commits with clear messages make code review easier. It also sets a commit name and email per account."
+    },
+    {
+      "tag": "Open source",
+      "headline": "Alibaba releases Qwen4-35B-A3B, an open model you can run locally",
+      "why": "Apache 2.0 licence, 1M-token context, about 3B active parameters. Works with llama.cpp and vLLM."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Run `node -v` now. If you're on an older line, install the latest LTS from nodejs.org."
+  },
+  "caption": "Patch, commit, run locally: this week's dev releases 🛠️\n\n🔹 Node.js shipped security releases for 26.x, 24.x and 22.x fixing 17 vulnerabilities, 4 of them high severity (HTTP/2, TLS and crypto). Update to 26.15.0, 24.24.0 or 22.24.0.\n🔹 GitHub Desktop 4.0 is out. Copilot can split the changes you select into focused commits with generated messages, and each account can have its own commit name and email. The app is free; the Copilot features need Copilot access.\n🔹 Alibaba's Qwen team released Qwen4-35B-A3B, an open-weight model under Apache 2.0 with a 1M-token context. Quantized versions run locally with llama.cpp.\n\nYour task: run node -v and comment your version 👇 If it isn't on a supported line, update today.\n\nSources: Node.js Blog, GitHub Changelog, Hugging Face Blog, TechNode\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Select, textarea, fieldset & buttons",
+  "hashtags": [
+    "#nodejs",
+    "#github",
+    "#learntocode",
+    "#codingforbeginners",
+    "#opensource"
+  ],
+  "alt_text": "Dev Trends, 11 Dec: Trending for devs. Three release cards. Node.js: security releases fix 17 CVEs, 4 rated high; update to 26.15.0, 24.24.0 or 22.24.0, because end-of-life versions get no fixes. Git: GitHub Desktop 4.0 lets Copilot split your changes into focused commits with clear messages, and sets a commit name and email per account. Open source: Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open model with a 1 million token context and about 3 billion active parameters that runs locally with llama.cpp and vLLM. Tip for you: run node -v and install the latest LTS from nodejs.org if you're on an older line.",
+  "sources": [
+    {
+      "name": "Node.js Blog: December 2026 Security Releases",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Node.js Blog: Node.js 26.15.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.0",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "GitHub Changelog: GitHub Desktop 4.0",
+      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Hugging Face Blog: Welcome Qwen4",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "TechNode: Alibaba opens Qwen4-35B-A3B",
+      "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "date": "2026-12-04"
+    }
+  ],
+  "series_label": "DEV TRENDS · 11 DEC",
+  "track": "Dev Trends",
+  "accent": "#fbbf24",
+  "next_up": "Tomorrow · Select, textarea, fieldset & buttons",
+  "level": ""
+}
