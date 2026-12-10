@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-18-1300",
+  "kind": "lesson",
+  "level": "expert",
+  "series_label": "HTML 27/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tonight · Trending for developers this week",
+  "title": "*Web Components*: your own HTML tags",
+  "subtitle": "Make `<user-badge>` work in any page or framework.",
+  "points": [
+    "`customElements.define` registers a tag. It needs a hyphen",
+    "`<template>` is parsed once, never shown. Clone it per element",
+    "Shadow DOM scopes styles. `<slot>` shows the children (\"Asha\")"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "user-badge.js",
+    "snippet": "const tpl =\n  document.createElement(\"template\");\ntpl.innerHTML = `<b>⭐ <slot>Guest</slot></b>`;\nclass Badge extends HTMLElement {\n  constructor() {\n    super();\n    this.attachShadow({ mode: \"open\" })\n      .append(tpl.content.cloneNode(true));\n  }\n}\ncustomElements.define(\"user-badge\", Badge);"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Great for widgets shared across frameworks. Inside one React app, plain components are simpler."
+  },
+  "caption": "HTML 27/28 🐞 Web Components: custom elements, template & slot\n\nBuilt into every modern browser, no library needed. Use it in HTML like this: <user-badge>Asha</user-badge>\n\n1️⃣ Custom element → a class that extends HTMLElement, registered with customElements.define. The hyphen in the name is required\n2️⃣ <template> → HTML that is parsed once but not shown. Each badge clones it, which is cheaper than parsing a string again\n3️⃣ Shadow DOM → attachShadow gives the element a private DOM. A <style> inside it styles only this badge, and page CSS doesn't leak in\n4️⃣ <slot> → where the children (\"Asha\") appear. \"Guest\" shows when there are none\n\nWhen not to use it: inside a single React or Next.js app, plain components are easier. Web Components shine in design systems used by many teams and frameworks.\n\nYour task: add a second slot with name=\"role\" and pass <span slot=\"role\">Admin</span>.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "hashtags": [
+    "#webcomponents",
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 27 of 28, expert lesson: Web Components, your own HTML tags. Subtitle: make a user-badge tag work in any page or framework. Points: customElements.define registers a tag, which needs a hyphen; a template is parsed once, never shown, and cloned per element; Shadow DOM scopes styles, and a slot shows the children, such as Asha. Code in user-badge.js creates a template with a bold star followed by a slot with the fallback Guest, defines a Badge class that attaches an open shadow root in its constructor and appends a clone of the template, then registers it as user-badge. Good to know: great for widgets shared across frameworks; inside one React app, plain components are simpler."
+}

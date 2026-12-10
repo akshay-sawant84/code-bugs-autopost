@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-19-1930",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 1/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · CSS selectors cheat sheet",
+  "title": "Adding CSS & your first *selectors*",
+  "subtitle": "HTML is what's on the page. CSS is how it looks: colours, fonts, spacing.",
+  "points": [
+    "Put CSS in a `.css` file linked with `<link>`: one file styles every page",
+    "A rule is `selector { property: value; }`. Each line ends with `;`",
+    "`p` = every `<p>`, `.price` = a class, `#cart` = an id, `h1, h2` = both"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* Link it in index.html's <head>:\n<link rel=\"stylesheet\" href=\"styles.css\"> */\n\n/* element: every <p> on the page */\np { color: #333; line-height: 1.6; }\n/* class: every class=\"price\" */\n.price { color: green; font-weight: bold; }\n/* id: the one element with id=\"cart\" */\n#cart { border: 1px solid #ccc; }\n/* group: same rule for h1 and h2 */\nh1, h2 { font-family: Georgia, serif; }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Writing `class=\".price\"` in HTML. The dot is only for CSS: `class=\"price\"` in HTML, `.price` in CSS."
+  },
+  "caption": "CSS 1/38 🎨 Adding CSS & selectors\n\nHTML done. Now let's make it look good. Three ways to add CSS, and one is the clear winner.\n\n🔹 Inline → <p style=\"color: red\">. Only that one element. Hard to maintain\n🔹 <style> in the <head> → one page only\n🔹 External file → <link rel=\"stylesheet\" href=\"styles.css\">. Every page shares it, and the browser caches it ✅\n\nSelectors pick what to style:\n1️⃣ p → every paragraph\n2️⃣ .price → everything with class=\"price\" (use as many times as you like)\n3️⃣ id selector (a hash sign + the id) → the one element with id=\"cart\". Each id only once per page\n4️⃣ h1, h2 → a comma groups selectors that share a rule\n\nYour task: make a styles.css, link it, and turn every price on your page green.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, CSS selectors cheat sheet",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "CSS 1 of 38, beginner lesson: Adding CSS and your first selectors. Points: put CSS in a .css file linked with a link tag so one file styles every page; a rule is selector, curly braces, property colon value, and each line ends with a semicolon; p selects every paragraph, .price a class, #cart an id, and h1 comma h2 selects both. Code in styles.css shows the link tag to add in the head, then rules setting paragraph colour and line height, making .price green and bold, giving #cart a grey border, and giving h1 and h2 a Georgia serif font. Common mistake: writing class equals dot price in HTML; the dot is only for CSS."
+}

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-17-0830",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "HTML 23/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Script loading: async vs defer",
+  "title": "Responsive *images*",
+  "subtitle": "Don't send a 2 MB desktop photo to a phone. Let the browser pick the file.",
+  "points": [
+    "`srcset` lists files + their widths; `sizes` says how wide the image shows",
+    "`<picture>` + `<source type>` serves AVIF where supported, else the `<img>`",
+    "`width` + `height` reserve space, so the text doesn't jump"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<img src=\"thali-800.jpg\"\n  srcset=\"thali-400.jpg 400w,\n          thali-800.jpg 800w\"\n  sizes=\"(max-width: 600px) 100vw, 50vw\"\n  width=\"800\" height=\"600\"\n  loading=\"lazy\" alt=\"Veg thali with dal\">\n<picture>\n  <source type=\"image/avif\" srcset=\"sun.avif\">\n  <img src=\"sun.jpg\" width=\"1200\"\n    height=\"600\" alt=\"Chai stall at sunrise\">\n</picture>"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Don't put `loading=\"lazy\"` on the hero image at the top: it then loads later. Lazy-load images further down."
+  },
+  "caption": "HTML 23/28 🐞 Responsive images\n\nImages are usually the heaviest part of a page. Send each phone only the bytes it needs.\n\n🔹 srcset → \"here are the files and how wide each one is\" (400w, 800w)\n🔹 sizes → \"on screens up to 600px the image fills the width, otherwise half\". The browser does the maths, including screen density\n🔹 <picture> → offer AVIF or WebP first; browsers that can't read them fall back to the <img>\n🔹 loading=\"lazy\" → images below the fold load only when you scroll near them\n🔹 width + height → the browser keeps the right-shaped space ready, so nothing jumps (that jump is called layout shift)\n\nYour task: open DevTools → Network → Img on your project and check how big your largest image is.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Script loading: async vs defer",
+  "hashtags": [
+    "#html",
+    "#webperformance",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 23 of 28, advanced lesson: Responsive images. Points: srcset lists files with their real widths and sizes says how wide the image will show; picture with a source type serves AVIF to browsers that support it with img as the fallback; width and height reserve space so text doesn't jump. Code shows an img of a veg thali with a 400w and 800w srcset, sizes of 100vw on screens up to 600px and 50vw otherwise, width 800, height 600 and loading lazy, then a picture element offering sun.avif with sun.jpg as the fallback. Common mistake: lazy-loading the big hero image at the top makes it load later."
+}
