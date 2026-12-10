@@ -6,13 +6,13 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 
 | Date | Time | Post | Level | Type | Topic | Covers | |
 |---|---|---|---|---|---|---|---|
-| Tue 08 Dec | 08:30 | Html 1/28 | Beginner | Lesson | What is HTML + your first page | &lt;!DOCTYPE html&gt;, html / head / body, tags & attributes, opening & closing tags | 📝 |
-| Tue 08 Dec | 13:00 | Html 2/28 | Beginner | Concept | How the web works | client & server, DNS = the internet's phonebook, request → response | 📝 |
-| Tue 08 Dec | 19:30 | Tech News · 08 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 09 Dec | 08:30 | Html 3/28 | Beginner | Lesson | Document structure & the &lt;head&gt; | &lt;meta charset&gt;, viewport meta, &lt;title&gt;, lang attribute, linking CSS & JS | 📝 |
-| Wed 09 Dec | 13:00 | Html 4/28 | Beginner | Lesson | Headings & text | h1–h6 hierarchy, &lt;p&gt;, &lt;strong&gt; vs &lt;b&gt;, &lt;em&gt;, &lt;br&gt; and &lt;hr&gt; | 📝 |
-| Wed 09 Dec | 19:30 | Html 5/28 | Beginner | Cheat sheet | Text formatting tags cheat sheet | &lt;strong&gt; &lt;em&gt; &lt;mark&gt; &lt;small&gt;, &lt;sub&gt; &lt;sup&gt;, &lt;code&gt; &lt;pre&gt; &lt;kbd&gt;, &lt;blockquote&gt; &lt;q&gt; &lt;cite&gt;, &lt;abbr&gt; &lt;del&gt; &lt;ins&gt; | 📝 |
-| Thu 10 Dec | 08:30 | Html 6/28 | Beginner | Lesson | Links & images | &lt;a href&gt;, target=_blank, mailto: & tel:, &lt;img src alt&gt;, relative vs absolute paths | 📝 |
+| Tue 08 Dec | 08:30 | Html 1/28 | Beginner | Lesson | What is HTML + your first page | &lt;!DOCTYPE html&gt;, html / head / body, tags & attributes, opening & closing tags | ✅ |
+| Tue 08 Dec | 13:00 | Html 2/28 | Beginner | Concept | How the web works | client & server, DNS = the internet's phonebook, request → response | ✅ |
+| Tue 08 Dec | 19:30 | Tech News · 08 Dec |  | Trends | This week in tech |  | ✅ |
+| Wed 09 Dec | 08:30 | Html 3/28 | Beginner | Lesson | Document structure & the &lt;head&gt; | &lt;meta charset&gt;, viewport meta, &lt;title&gt;, lang attribute, linking CSS & JS | ✅ |
+| Wed 09 Dec | 13:00 | Html 4/28 | Beginner | Lesson | Headings & text | h1–h6 hierarchy, &lt;p&gt;, &lt;strong&gt; vs &lt;b&gt;, &lt;em&gt;, &lt;br&gt; and &lt;hr&gt; | ✅ |
+| Wed 09 Dec | 19:30 | Html 5/28 | Beginner | Cheat sheet | Text formatting tags cheat sheet | &lt;strong&gt; &lt;em&gt; &lt;mark&gt; &lt;small&gt;, &lt;sub&gt; &lt;sup&gt;, &lt;code&gt; &lt;pre&gt; &lt;kbd&gt;, &lt;blockquote&gt; &lt;q&gt; &lt;cite&gt;, &lt;abbr&gt; &lt;del&gt; &lt;ins&gt; | ✅ |
+| Thu 10 Dec | 08:30 | Html 6/28 | Beginner | Lesson | Links & images | &lt;a href&gt;, target=_blank, mailto: & tel:, &lt;img src alt&gt;, relative vs absolute paths | ✅ |
 | Thu 10 Dec | 13:00 | Html 7/28 | Beginner | Lesson | Lists & tables | &lt;ul&gt; &lt;ol&gt; &lt;li&gt;, nested lists, &lt;table&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;, thead / tbody / caption, colspan & rowspan | 📝 |
 | Thu 10 Dec | 19:30 | Html 8/28 | Beginner | Lesson | Forms & inputs | &lt;form action method&gt;, &lt;input&gt;, &lt;label for&gt;, name attribute, &lt;button type&gt; | 📝 |
 | Fri 11 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url | 📝 |
@@ -33,15 +33,15 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 16 Dec | 08:30 | Html 20/28 | Intermediate | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render | 📝 |
 | Wed 16 Dec | 13:00 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast | 📝 |
 | Wed 16 Dec | 19:30 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | 📝 |
-| Thu 17 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift |  |
+| Thu 17 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | 📝 |
 | Thu 17 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use | 📝 |
-| Thu 17 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority |  |
-| Fri 18 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to |  |
-| Fri 18 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM |  |
+| Thu 17 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | 📝 |
+| Fri 18 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | 📝 |
+| Fri 18 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM | 📝 |
 | Fri 18 Dec | 19:30 | Dev Trends · 18 Dec |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 19 Dec | 08:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse |  |
-| Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  |  |
-| Sat 19 Dec | 19:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors |  |
+| Sat 19 Dec | 08:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse | 📝 |
+| Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  | 📝 |
+| Sat 19 Dec | 19:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors | 📝 |
 | Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before |  |
 | Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  |  |
 | Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients |  |

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-19-0830",
+  "kind": "concept",
+  "level": "expert",
+  "series_label": "HTML 28/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Paste the full error + code when asking AI to debug",
+  "title": "The critical *rendering* path",
+  "subtitle": "White screen for 3 seconds? Like a tailor, the browser needs the cloth (HTML) and the measurements (CSS) first.",
+  "points": [
+    "HTML → DOM and CSS → CSSOM. Nothing is painted until both are ready",
+    "CSS in `<head>` blocks rendering. A plain `<script>` blocks HTML parsing",
+    "Then layout (sizes, positions) → paint. Lighthouse shows what's blocking"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<head>\n  <!-- first-screen CSS: inline -->\n  <style>header { background: navy; }</style>\n  <!-- render-blocking: needed to paint -->\n  <link rel=\"stylesheet\" href=\"main.css\">\n  <!-- print only: doesn't block -->\n  <link rel=\"stylesheet\" href=\"print.css\"\n    media=\"print\">\n  <!-- doesn't block parsing -->\n  <script src=\"app.js\" defer></script>\n</head>"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "CSS blocks rendering, JS blocks parsing. So: inline critical CSS, `defer` scripts, and keep the `<head>` small."
+  },
+  "caption": "HTML 28/28 🐞 The critical rendering path\n\nThe steps between \"HTML arrived\" and \"pixels on screen\". The shorter this path, the sooner people see your page.\n\n1️⃣ Parse HTML → build the DOM, top to bottom\n2️⃣ Parse CSS → build the CSSOM. The browser waits for it, or the page would flash unstyled\n3️⃣ Render tree → DOM + CSSOM, only what's visible\n4️⃣ Layout → work out every box's size and position\n5️⃣ Paint → draw the pixels\n\nA plain <script> pauses step 1, because the script might change the page. defer fixes that.\n\nYour task: Chrome DevTools → Lighthouse → run a mobile report. Check First Contentful Paint and what it lists as render-blocking.\n\nThat's the end of HTML. 🎉 CSS starts tonight.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Paste the full error + code when asking AI to debug",
+  "hashtags": [
+    "#html",
+    "#webperformance",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 28 of 28, expert concept: The critical rendering path. Subtitle compares the browser to a tailor who needs the cloth, HTML, and the measurements, CSS, before stitching. Points: HTML becomes the DOM and CSS becomes the CSSOM, and nothing is painted until both are ready; CSS in the head blocks rendering and a plain script blocks HTML parsing; then layout and paint, and Lighthouse shows what's blocking. Code shows a head with a small inline style for the first screen, a render-blocking main.css link, a print.css link with media print that doesn't block the screen, and app.js loaded with defer. Interview tip: CSS blocks rendering, JS blocks parsing, so inline critical CSS, defer scripts and keep the head small."
+}

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-19-1300",
+  "kind": "ai_tip",
+  "level": "",
+  "series_label": "AI TIP 2",
+  "track": "AI Tools",
+  "accent": "#ff5fa2",
+  "next_up": "Tonight · Adding CSS & selectors",
+  "title": "Debug with AI: paste the *full* error",
+  "subtitle": "\"It's not working\" gives the AI nothing. The error and the code give it almost everything.",
+  "points": [
+    "**The full error**: message + stack trace. The file and line number matter most",
+    "**The code**: the whole function that failed, not just the one red line",
+    "**Expected vs actual**, plus what you already tried"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "My Node.js script crashes with this error:\n\nTypeError: Cannot read properties of undefined (reading 'map')\n    at renderOrders (orders.js:12:22)\n\n[paste the whole renderOrders function]\n\nExpected: a list of order names.\nTried: console.log(data) shows { orders: [...] }\nExplain the cause first, then show the fix."
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "New error after the fix? Paste it in the same chat, so the AI knows what was already tried."
+  },
+  "caption": "AI Tip 2 🤖 Paste the full error + code when asking AI to debug\n\nThe AI can't see your screen. Whatever you leave out, it has to guess.\n\n1️⃣ The full error → copy the whole thing, stack trace included. \"orders.js:12\" tells it exactly where to look\n2️⃣ The code → the function that failed, plus anything it calls that might matter\n3️⃣ Expected vs actual → what should happen, and what happens instead\n4️⃣ What you tried → so it doesn't suggest the same thing again\n5️⃣ Ask for the cause first → you learn why, not just what to paste\n\nWorks the same in Claude, ChatGPT, Gemini or Copilot.\n\nYour task: next time you're stuck, fill in this template before asking anyone, human or AI. Half the time you'll spot the bug while writing it.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Adding CSS & selectors",
+  "hashtags": [
+    "#aitools",
+    "#debugging",
+    "#learntocode",
+    "#programming",
+    "#promptengineering"
+  ],
+  "alt_text": "AI Tip 2: Debug with AI by pasting the full error. Points: include the full error with its stack trace, since the file and line number matter most; include the whole function that failed, not just one line; say what you expected versus what happened, and what you already tried. An example prompt says a Node.js script crashes with TypeError: Cannot read properties of undefined (reading 'map') at renderOrders in orders.js line 12, includes the whole function, says the expected result was a list of order names, notes that console.log shows data has an orders array, and asks for the cause first, then the fix. Pro tip: if the fix brings a new error, paste it in the same chat so the AI knows what was already tried."
+}

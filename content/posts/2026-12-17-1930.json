@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-17-1930",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "HTML 25/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Tomorrow · data-* attributes & custom data",
+  "title": "Resource hints for *faster* pages",
+  "subtitle": "Tell the browser what it will need before it finds out by itself.",
+  "points": [
+    "`preconnect`: do the DNS, TCP and TLS work early for another site you'll fetch from",
+    "`preload`: fetch a file this page needs but discovers late. `as` is required",
+    "`prefetch`: low priority, for the next page. `fetchpriority=\"high\"` jumps the queue"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<!-- connect to the font server early -->\n<link rel=\"preconnect\" crossorigin\n  href=\"https://fonts.gstatic.com\">\n<!-- needed now, but found late (in CSS) -->\n<link rel=\"preload\" href=\"/inter.woff2\"\n  as=\"font\" type=\"font/woff2\" crossorigin>\n<!-- probably needed on the next page -->\n<link rel=\"prefetch\" href=\"/checkout.js\">\n<!-- the main hero image: fetch it first -->\n<img src=\"hero.jpg\" fetchpriority=\"high\"\n  alt=\"Cricket ground at dusk\">"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Preloading everything. Each preload competes with your CSS and hero image, so keep it to 1–3 critical files."
+  },
+  "caption": "HTML 25/28 🐞 Resource hints for faster pages\n\nThe browser only learns about a font when it reads your CSS. A hint lets it start earlier.\n\n1️⃣ preconnect → \"I'll need fonts.gstatic.com soon\". The connection is ready before the first request\n2️⃣ preload → \"fetch this file now, this page needs it\". Always add as=\"font\", as=\"style\" or as=\"image\". Fonts also need crossorigin\n3️⃣ prefetch → \"the user will probably go to checkout next\". Fetched at low priority and kept for the next page\n4️⃣ fetchpriority=\"high\" → move the main image up the queue. \"low\" works too\n\nAll four are hints: the browser may ignore them if it's busy or the user is saving data.\n\nYour task: run Lighthouse on your project and see whether it suggests a preconnect or preload.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, data-* attributes & custom data",
+  "hashtags": [
+    "#html",
+    "#webperformance",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 25 of 28, advanced lesson: Resource hints for faster pages. Points: preconnect does the DNS, TCP and TLS work early for another site; preload fetches a file the page needs but discovers late and requires the as attribute; prefetch is low priority, for the next page, and fetchpriority high moves a file up the queue. Code shows a preconnect link to fonts.gstatic.com with crossorigin, a preload link for a woff2 font with as font and crossorigin, a prefetch link for checkout.js, and a hero image with fetchpriority high. Common mistake: preloading everything; keep it to 1 to 3 critical files."
+}

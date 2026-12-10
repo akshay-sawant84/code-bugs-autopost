@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-18-0830",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "HTML 26/28",
+  "track": "HTML",
+  "accent": "#ff7a45",
+  "next_up": "Later today · Web Components: custom elements, template & slot",
+  "title": "Custom data on *any element*",
+  "subtitle": "Small bits of info on an element, for your JavaScript or CSS.",
+  "points": [
+    "`data-*` works on any element: `data-price=\"120\"`. The name is up to you",
+    "JS reads `el.dataset`: `data-product-id` becomes `dataset.productId`",
+    "CSS can select on it too: `[data-status=\"paid\"] { color: green; }`"
+  ],
+  "code": {
+    "lang": "html",
+    "file": "index.html",
+    "snippet": "<button id=\"add\" data-product-id=\"chai-42\"\n  data-price=\"120\">Add Masala Chai</button>\n<p id=\"bill\">Total: ₹0</p>\n<script type=\"module\">\n  const btn = document.querySelector(\"#add\");\n  const out = document.querySelector(\"#bill\");\n  let total = 0;\n  btn.addEventListener(\"click\", () => {\n    total += Number(btn.dataset.price);\n    out.textContent = `Total: ₹${total}`;\n  });\n</script>"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Trusting `data-price` at checkout. Anyone can edit it in DevTools; the server must check the real price."
+  },
+  "caption": "HTML 26/28 🐞 data-* attributes & custom data\n\nNeed to know which product a button belongs to? Don't hide it in a class name. That's what data-* is for.\n\n🔹 Syntax → data- plus your own lowercase name: data-price, data-product-id\n🔹 Reading → el.dataset.price. Dashes become camelCase: data-product-id → dataset.productId\n🔹 Values are always strings. Wrap numbers in Number() before adding, or \"120\" + \"120\" gives \"120120\"\n🔹 Good for → ids, small settings, state for CSS like data-status=\"paid\"\n🔹 Not for → secrets, big JSON, or anything a real attribute already does (use disabled, hidden, aria-*)\n\nYour task: click the button twice in your head. What does the total show? Then try it in a browser.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Web Components: custom elements, template & slot",
+  "hashtags": [
+    "#html",
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "HTML 26 of 28, advanced lesson: data attributes and custom data. Points: data attributes work on any element, like data-price 120; JavaScript reads them with el.dataset, where data-product-id becomes dataset.productId; CSS can select on them, like data-status paid with green text. Code shows a button with data-product-id chai-42 and data-price 120, a bill paragraph showing 0 rupees, and a module script that, on each click, converts dataset.price to a number, adds it to the total and writes the new total in rupees. Common mistake: trusting data-price at checkout, because anyone can edit it in DevTools."
+}
