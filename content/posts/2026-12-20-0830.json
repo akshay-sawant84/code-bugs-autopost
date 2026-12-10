@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-20-0830",
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "CSS 2/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Give Claude examples (few-shot) for consistent output",
+  "title": "CSS selectors *cheat sheet*",
+  "subtitle": "Pick exactly the elements you want to style, without adding a class to everything.",
+  "table": [
+    [
+      "`p` / `.card` / `#cart`",
+      "Every `<p>` / class=\"card\" / the one id=\"cart\""
+    ],
+    [
+      "`*`",
+      "Every element (handy for a reset)"
+    ],
+    [
+      "`nav a`",
+      "Any `<a>` inside `<nav>`, at any depth"
+    ],
+    [
+      "`ul > li`",
+      "Only `<li>` that are direct children of `<ul>`"
+    ],
+    [
+      "`h2 + p`",
+      "The one `<p>` right after an `<h2>`"
+    ],
+    [
+      "`h2 ~ p`",
+      "Every `<p>` after an `<h2>`, same parent"
+    ],
+    [
+      "`[required]` / `[type=\"email\"]`",
+      "Has the attribute / has that exact value"
+    ],
+    [
+      "`a:hover` / `p::before`",
+      "Pointer is over it / content added before it"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "The space matters: `.card.sale` = one element with both classes. `.card .sale` = a `.sale` inside a `.card`."
+  },
+  "caption": "CSS 2/38 🎨 CSS selectors cheat sheet\n\nYesterday: element, class and id. Today: the selectors that let you skip adding a class to everything.\n\n🔹 Space (nav a) → descendant, any depth\n🔹 > (ul > li) → direct children only\n🔹 + (h2 + p) → the very next sibling\n🔹 ~ (h2 ~ p) → all later siblings\n🔹 [attr] → match by attribute, like input[type=\"email\"]\n🔹 : and :: → states like :hover, parts like ::before\n\nYour task: style only the first paragraph after every h2 bigger, using one selector and zero classes.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Give Claude examples (few-shot) for consistent output",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cssselectors"
+  ],
+  "alt_text": "CSS 2 of 38, beginner cheat sheet: CSS selectors. A table of selectors and meanings: p, .card and #cart select every paragraph, the class card, and the one id cart; star selects every element; nav a selects any link inside nav at any depth; ul > li selects only direct li children of ul; h2 + p selects the one paragraph right after an h2; h2 tilde p selects every paragraph after an h2 with the same parent; [required] and [type=\"email\"] match an attribute or an exact attribute value; a:hover and p::before match when the pointer is over a link and content added before a paragraph. Common mistake: .card.sale with no space is one element with both classes, while .card .sale with a space is a .sale inside a .card."
+}

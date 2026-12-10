@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-20-1930",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 3/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Units: px, rem, em, %, vw",
+  "title": "Colours & *backgrounds*",
+  "subtitle": "Write a colour three ways, fade it, or fill a box with a gradient.",
+  "points": [
+    "`#e63946`, `rgb(230 57 70)`, `hsl(355 78% 56%)`: (almost) the same red",
+    "`/ 50%` fades one colour. `opacity` fades the whole box, text too",
+    "Gradients work like a background image"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "h1 { color: #e63946; }\n.price { color: rgb(230 57 70); }\n.sale { color: hsl(355 78% 56%); }\n/* only the background fades */\n.overlay { background: rgb(0 0 0 / 50%); }\n/* the whole box fades, text too */\n.faded { opacity: 0.5; }\n.hero { background-image: url(\"chai.jpg\"); }\n.banner {\n  background: linear-gradient(orange, teal);\n}"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Make shades with `hsl()`: keep the hue, change the lightness. `hsl(355 78% 40%)` = darker red."
+  },
+  "caption": "CSS 3/38 🎨 Colors & backgrounds\n\nSame colour, three spellings. Here's when each one helps.\n\n🔹 Hex (a hash sign + e63946) → short, what design tools give you\n🔹 rgb(230 57 70) → red, green, blue from 0 to 255\n🔹 hsl(355 78% 56%) → hue, saturation, lightness. Easiest to tweak by hand\n\nSee-through:\n1️⃣ rgb(0 0 0 / 50%) → only that colour is 50% transparent\n2️⃣ opacity: 0.5 → the whole element fades, text and children included\n\nBackgrounds:\n🔹 background-image: url(\"chai.jpg\") → a photo\n🔹 linear-gradient(orange, teal) → top to bottom blend\n🔹 radial-gradient(gold, orange) → blends out from the centre\n\nYour task: give a button a gradient background, then a darker hsl() colour on :hover.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Units: px, rem, em, %, vw",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#webdesign"
+  ],
+  "alt_text": "CSS 3 of 38, beginner lesson: Colours and backgrounds. Points: hex e63946, rgb 230 57 70 and hsl 355 78% 56% are almost the same red; slash 50% fades one colour while opacity fades the whole box including text; gradients work like a background image. Code in styles.css colours h1, .price and .sale with the same red written as hex, rgb and hsl, gives .overlay a 50% transparent black background, sets .faded to opacity 0.5, gives .hero a chai.jpg background image, and gives .banner a linear gradient from orange to teal. Pro tip: make shades with hsl by keeping the hue and changing the lightness, for example a darker red."
+}
