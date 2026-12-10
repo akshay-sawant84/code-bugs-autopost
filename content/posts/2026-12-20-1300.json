@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-20-1300",
+  "kind": "claude_tip",
+  "level": "",
+  "series_label": "CLAUDE TIP 2",
+  "track": "Claude",
+  "accent": "#e0875f",
+  "next_up": "Tonight · Colors & backgrounds",
+  "title": "Show Claude *examples*, get consistent output",
+  "subtitle": "Describing a format is hard. Showing it is easy.",
+  "points": [
+    "Wrap each one in `<example>`, and all of them in `<examples>`",
+    "Make them **relevant** (like your real task) and **diverse** (different cases)",
+    "Claude's docs suggest **3–5 examples** for best results"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "Write a commit message like the examples.\n<examples>\n<example>\nChange: fixed login crash when email is empty\nCommit: fix(auth): handle empty email on login\n</example>\n<example>\nChange: added dark mode button to navbar\nCommit: feat(ui): add dark mode toggle\n</example>\n</examples>\nChange: made search faster with a cache"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "All your examples look alike? Claude may copy the wrong thing (same length, same words). Vary them."
+  },
+  "caption": "Claude Tip 2 🧡 Give Claude examples for consistent output\n\nYou can write a paragraph explaining the format you want. Or you can show 3 examples and Claude gets it.\n\nThis is called few-shot (or multishot) prompting.\n\n1️⃣ Relevant → examples that look like your real task\n2️⃣ Diverse → cover different cases, so Claude doesn't copy something by accident\n3️⃣ Tagged → <example> around each one, <examples> around the set, so they don't mix with your instructions\n4️⃣ 3–5 of them → what Claude's prompting docs recommend\n\nGreat for commit messages, test names, quiz questions, JSON from messy notes: anything you want in the same shape every time.\n\nYour task: pick your 3 best commit messages and use them as examples for your next one.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Colors & backgrounds",
+  "hashtags": [
+    "#claudeai",
+    "#promptengineering",
+    "#aitools",
+    "#learntocode",
+    "#programming"
+  ],
+  "alt_text": "Claude Tip 2: Show Claude examples, get consistent output. Points: wrap each example in example tags and all of them in examples tags; make them relevant to your real task and diverse; Claude's docs suggest 3 to 5 examples. The example prompt asks for a commit message like the two examples: a fixed login crash becomes fix(auth): handle empty email on login, and an added dark mode button becomes feat(ui): add dark mode toggle. Then it gives a new change: made search faster with a cache. Pro tip: if all your examples look alike, Claude may copy the wrong thing, so vary them."
+}

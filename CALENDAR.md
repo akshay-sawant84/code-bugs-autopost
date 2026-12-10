@@ -13,8 +13,8 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 09 Dec | 13:00 | Html 4/28 | Beginner | Lesson | Headings & text | h1–h6 hierarchy, &lt;p&gt;, &lt;strong&gt; vs &lt;b&gt;, &lt;em&gt;, &lt;br&gt; and &lt;hr&gt; | ✅ |
 | Wed 09 Dec | 19:30 | Html 5/28 | Beginner | Cheat sheet | Text formatting tags cheat sheet | &lt;strong&gt; &lt;em&gt; &lt;mark&gt; &lt;small&gt;, &lt;sub&gt; &lt;sup&gt;, &lt;code&gt; &lt;pre&gt; &lt;kbd&gt;, &lt;blockquote&gt; &lt;q&gt; &lt;cite&gt;, &lt;abbr&gt; &lt;del&gt; &lt;ins&gt; | ✅ |
 | Thu 10 Dec | 08:30 | Html 6/28 | Beginner | Lesson | Links & images | &lt;a href&gt;, target=_blank, mailto: & tel:, &lt;img src alt&gt;, relative vs absolute paths | ✅ |
-| Thu 10 Dec | 13:00 | Html 7/28 | Beginner | Lesson | Lists & tables | &lt;ul&gt; &lt;ol&gt; &lt;li&gt;, nested lists, &lt;table&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;, thead / tbody / caption, colspan & rowspan | 📝 |
-| Thu 10 Dec | 19:30 | Html 8/28 | Beginner | Lesson | Forms & inputs | &lt;form action method&gt;, &lt;input&gt;, &lt;label for&gt;, name attribute, &lt;button type&gt; | 📝 |
+| Thu 10 Dec | 13:00 | Html 7/28 | Beginner | Lesson | Lists & tables | &lt;ul&gt; &lt;ol&gt; &lt;li&gt;, nested lists, &lt;table&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;, thead / tbody / caption, colspan & rowspan | ✅ |
+| Thu 10 Dec | 19:30 | Html 8/28 | Beginner | Lesson | Forms & inputs | &lt;form action method&gt;, &lt;input&gt;, &lt;label for&gt;, name attribute, &lt;button type&gt; | ✅ |
 | Fri 11 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url | 📝 |
 | Fri 11 Dec | 13:00 | Html 10/28 | Beginner | Lesson | Form validation without JavaScript | required, minlength / maxlength, min / max / step, pattern, built-in error messages | 📝 |
 | Fri 11 Dec | 19:30 | Dev Trends · 11 Dec |  | Trends | Trending for developers this week |  | 📡 |
@@ -42,9 +42,9 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sat 19 Dec | 08:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse | 📝 |
 | Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  | 📝 |
 | Sat 19 Dec | 19:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors | 📝 |
-| Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before |  |
-| Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  |  |
-| Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients |  |
+| Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before | 📝 |
+| Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  | 📝 |
+| Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | 📝 |
 | Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? |  |
 | Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse |  |
 | Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border |  |
