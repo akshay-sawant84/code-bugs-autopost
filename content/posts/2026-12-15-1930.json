@@ -1,0 +1,78 @@
+{
+  "slot": "2026-12-15-1930",
+  "kind": "trend",
+  "title": "This week in *tech*",
+  "subtitle": "A new AI model, a cloud breach and a new rule for chat apps.",
+  "items": [
+    {
+      "tag": "AI",
+      "headline": "OpenAI releases GPT-6.3 Astra: it understands video too",
+      "why": "It's in the API as `gpt-6.3-astra`. A persistent mode in Codex can work on one task for hours."
+    },
+    {
+      "tag": "Security",
+      "headline": "HashiCorp takes HCP Terraform offline after an intrusion",
+      "why": "Its CI systems were hit days earlier. Pin dependency versions and rotate any key that might have leaked."
+    },
+    {
+      "tag": "India IT",
+      "headline": "India: SIM binding for new chat app accounts from 2027",
+      "why": "Apps must check the SIM is in the phone. Existing users get a phased rollout with in-app prompts."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Commit your lock file (`package-lock.json`, `poetry.lock`) so every install uses the exact versions you tested."
+  },
+  "caption": "New AI model, a cloud breach and a new rule for chat apps 🌐\n\n🔹 OpenAI released GPT-6.3 Astra on 11 Dec. It understands audio and video, is rolling out in ChatGPT and Codex, and developers can use it in the API as gpt-6.3-astra. A new persistent mode can keep working on one request for hours.\n🔹 HashiCorp took its hosted HCP Terraform service offline after unauthorized access, days after attackers pushed secret-stealing code through two of its CI bot accounts. Self-managed Terraform, Vault and Packer are outside the scope it disclosed. Experts advise pinning versions and rotating credentials.\n🔹 India's DoT revised its SIM-binding rules: from 1 January 2027, apps like WhatsApp and Telegram can create new accounts only with SIM binding. Existing users move over in phases, with automatic checks and in-app prompts.\n\nYour task: open one of your projects and check that its lock file is committed to Git. Comment ✅ when done 👇\n\nSources: OpenAI, 9to5Mac, eSecurity Planet, Cloud Security Alliance, Upstox News, Indian Television, Business Standard\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, What happens when you type a URL",
+  "hashtags": [
+    "#technews",
+    "#cybersecurity",
+    "#learntocode",
+    "#codingforbeginners",
+    "#ainews"
+  ],
+  "alt_text": "Tech News, 15 Dec: This week in tech. A new AI model, a cloud breach and a new rule for chat apps. Three news cards. AI: OpenAI releases GPT-6.3 Astra, which understands audio and video too; it's in the API as gpt-6.3-astra, and a persistent mode in Codex can work on one task for hours. Security: HashiCorp takes HCP Terraform offline after an intrusion, days after its CI systems were hit; pin dependency versions and rotate any key that might have leaked. India IT: from 1 January 2027, new chat app accounts in India need SIM binding; apps must check the SIM is in the phone, and existing users get a phased rollout with in-app prompts. Tip for you: commit your lock file, such as package-lock.json or poetry.lock, so every install uses the exact versions you tested.",
+  "sources": [
+    {
+      "name": "OpenAI: Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "9to5Mac: OpenAI announces GPT-6.3 Astra",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "eSecurity Planet: HashiCorp takes HCP Terraform offline after intrusion",
+      "url": "https://www.esecurityplanet.com/cloud-security/news-hashicorp-hcp-terraform-unauthorized-access/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Cloud Security Alliance: HCP Terraform breach research note",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-hcp-terraform-breach-state-credentials-202/",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Upstox News: Govt eases SIM-binding rules, allows phased compliance",
+      "url": "https://upstox.com/news/business-news/latest-updates/govt-eases-sim-binding-rules-for-messaging-apps-allows-phased-compliance/article-204866/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Indian Television: DoT makes SIM binding mandatory for new accounts from 2027",
+      "url": "https://indiantelevision.com/iworld/dot-makes-sim-binding-mandatory-for-whatsapp-and-telegram-from-2027/",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Business Standard: What is SIM binding and what it means for consumers",
+      "url": "https://www.business-standard.com/technology/tech-news/explained-what-is-sim-binding-and-what-does-it-mean-for-consumers-126121100757_1.html",
+      "date": "2026-12-11"
+    }
+  ],
+  "series_label": "TECH NEWS · 15 DEC",
+  "track": "Tech News",
+  "accent": "#34d399",
+  "next_up": "Tomorrow · What happens when you type a URL",
+  "level": ""
+}
