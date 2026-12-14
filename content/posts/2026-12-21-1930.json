@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-21-1930",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 6/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Typography",
+  "title": "Borders, shadows & *rounded* corners",
+  "subtitle": "Three properties that turn a flat box into a card.",
+  "points": [
+    "`border: 1px solid #ddd` = width, style, colour. No style, no border",
+    "`box-shadow: x y blur colour`: small y offset + soft blur looks natural",
+    "`outline` is drawn outside the box and takes no space, so nothing shifts"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".card {\n  border: 1px solid #ddd;\n  border-radius: 12px;  /* round corners */\n  box-shadow: 0 4px 12px rgb(0 0 0 / 15%);\n}\n.avatar { border-radius: 50%; } /* circle */\n.btn:focus-visible {\n  outline: 3px solid orange;\n  outline-offset: 2px;\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`outline: none` on buttons. Keyboard users lose the focus ring. Restyle it with `:focus-visible` instead."
+  },
+  "caption": "CSS 6/38 🃏 Borders, shadows & rounded corners\n\nEvery nice-looking card on the web is mostly these three lines.\n\n🔹 border: 1px solid grey → width, style, colour in one go. Forget the style (solid, dashed, dotted) and you see nothing\n🔹 border-radius: 12px → rounded corners. 50% on a square image → a circle avatar\n🔹 box-shadow: 0 4px 12px → x offset, y offset, blur, then a see-through colour. Keep it soft\n🔹 outline → like a border, but outside the box and it takes no space. Browsers use it for the focus ring\n\nNever remove the focus ring without a replacement: people using a keyboard need it to see where they are.\n\nYour task: make a profile card with a round photo, a soft shadow and a 12px radius.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Typography",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#uidesign"
+  ],
+  "alt_text": "CSS 6 of 38, beginner lesson: Borders, shadows and rounded corners. Points: border 1px solid grey sets width, style and colour, and without a style there's no border; box-shadow takes x, y, blur and colour, and a small y offset with soft blur looks natural; outline is drawn outside the box and takes no space. Code in styles.css gives .card a light grey border, a 12px border radius and a soft shadow, makes .avatar a circle with border-radius 50%, and gives a button a 3px orange outline with a 2px offset when focused with the keyboard. Common mistake: outline none on buttons hides the focus ring from keyboard users; restyle it with :focus-visible instead."
+}

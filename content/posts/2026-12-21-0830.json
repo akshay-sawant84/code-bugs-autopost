@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-21-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 4/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · The box model",
+  "title": "CSS units: px, rem, em, *%* and vw",
+  "subtitle": "px is fixed. The others are relative, so your layout can grow with the screen and the user's settings.",
+  "points": [
+    "`rem` = the root font size (16px by default). Use it for font sizes",
+    "`em` = this element's own font size. Great for padding on buttons",
+    "`%` of the parent's width. `vw`/`vh` = 1% of the screen's width/height"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* 1rem = root font size (16px default) */\nh1 { font-size: 2rem; }    /* → 32px */\n.btn {\n  font-size: 1.25rem;      /* → 20px */\n  padding: 0.5em 1em;      /* → 10px 20px */\n}\n/* % = of the parent's width */\n.sidebar { width: 25%; }\n/* vh = 1% of the screen's height */\n.hero { min-height: 100vh; }\nhr { border-top: 1px solid #ddd; }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`em` font sizes multiply when nested: a `1.2em` list inside a `1.2em` list is 1.44× bigger. Use `rem` for fonts."
+  },
+  "caption": "CSS 4/38 📏 px, rem, em, % and vw: which one when?\n\nFive units, one simple rule of thumb.\n\n🔹 px → fixed size. Fine for borders and thin lines\n🔹 rem → based on the root font size (16px by default). Use it for font sizes, so text follows the user's browser font setting\n🔹 em → based on this element's own font size. Padding in em grows with the button's text\n🔹 % → of the parent. For width, that's the parent's width\n🔹 vw / vh → 1% of the screen's width / height. 100vh = full screen\n\nWatch out: em font sizes stack. Nest three lists at 1.2em and the last one is 1.2 × 1.2 × 1.2 ≈ 1.73× the size.\n\nYour task: change every font-size on your page from px to rem (divide by 16).\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, The box model",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "CSS 4 of 38, beginner lesson: CSS units px, rem, em, % and vw. Points: rem is the root font size, 16px by default, use it for font sizes; em is the element's own font size, great for button padding; % is of the parent's width and vw or vh is 1% of the screen's width or height. Code in styles.css sets h1 to 2rem which is 32px, a button to 1.25rem (20px) with 0.5em 1em padding (10px 20px), a sidebar to 25% of its parent's width, a hero to a minimum height of 100vh, and an hr to a 1px border. Common mistake: em font sizes multiply when nested, so use rem for fonts."
+}

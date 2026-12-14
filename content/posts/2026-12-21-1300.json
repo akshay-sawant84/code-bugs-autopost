@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-21-1300",
+  "kind": "concept",
+  "level": "beginner",
+  "series_label": "CSS 5/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Borders, shadows & rounded corners",
+  "title": "The box *model*",
+  "subtitle": "width: 300px, yet the box is 342px wide? Each box is a framed photo: photo, mount, frame, gap.",
+  "points": [
+    "Inside out: content → `padding` → `border` → `margin`",
+    "`padding` is inside the border (gets the background). `margin` is outside",
+    "By default `width` is the content only: padding and border get added on top"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".card {\n  width: 300px;\n  padding: 20px;\n  border: 1px solid #ccc;\n  margin: 16px;\n}\n/* default: 300 + 40 + 2 → 342px wide */\n*, *::before, *::after {\n  box-sizing: border-box;\n}\n/* now: .card → 300px, padding inside */"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Vertical margins collapse: `margin-bottom: 20px` above `margin-top: 30px` gives a 30px gap, not 50px."
+  },
+  "caption": "CSS 5/38 📦 The box model\n\nYou set width: 300px. DevTools says 342px. Here's why.\n\nThink of a framed photo on a wall:\n1️⃣ Content → the photo (your text or image)\n2️⃣ Padding → the mount around it. Gets the background colour\n3️⃣ Border → the frame\n4️⃣ Margin → the gap to the next frame. Always transparent\n\n🔹 By default, width only sizes the content: 300 + 20 + 20 padding + 1 + 1 border = 342px\n🔹 box-sizing: border-box makes width include padding and border. Most sites set it on everything\n🔹 Vertical margins between blocks collapse: the bigger one wins, they don't add up\n\nYour task: open DevTools, click any element and find the box model diagram in the Computed tab.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Borders, shadows & rounded corners",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#webdesign"
+  ],
+  "alt_text": "CSS 5 of 38, beginner concept: The box model. Subtitle: set width 300px and the box is 342px wide; every element is like a framed photo. Points: inside out it's content, padding, border, margin; padding is inside the border and gets the background, margin is outside; by default width is the content only, so padding and border are added on top. Code in styles.css gives .card a 300px width, 20px padding, a 1px border and 16px margin, notes that by default it ends up 342px wide, then sets box-sizing: border-box on every element so the card stays 300px. Good to know: vertical margins collapse, so 20px above 30px gives a 30px gap, not 50px."
+}

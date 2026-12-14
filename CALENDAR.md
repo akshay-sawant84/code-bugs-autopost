@@ -15,16 +15,16 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Thu 10 Dec | 08:30 | Html 6/28 | Beginner | Lesson | Links & images | &lt;a href&gt;, target=_blank, mailto: & tel:, &lt;img src alt&gt;, relative vs absolute paths | ✅ |
 | Thu 10 Dec | 13:00 | Html 7/28 | Beginner | Lesson | Lists & tables | &lt;ul&gt; &lt;ol&gt; &lt;li&gt;, nested lists, &lt;table&gt; &lt;tr&gt; &lt;th&gt; &lt;td&gt;, thead / tbody / caption, colspan & rowspan | ✅ |
 | Thu 10 Dec | 19:30 | Html 8/28 | Beginner | Lesson | Forms & inputs | &lt;form action method&gt;, &lt;input&gt;, &lt;label for&gt;, name attribute, &lt;button type&gt; | ✅ |
-| Fri 11 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url | 📝 |
-| Fri 11 Dec | 13:00 | Html 10/28 | Beginner | Lesson | Form validation without JavaScript | required, minlength / maxlength, min / max / step, pattern, built-in error messages | 📝 |
-| Fri 11 Dec | 19:30 | Dev Trends · 11 Dec |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 12 Dec | 08:30 | Html 11/28 | Beginner | Lesson | Select, textarea, fieldset & buttons | &lt;select&gt; & &lt;option&gt;, &lt;textarea&gt;, &lt;fieldset&gt; & &lt;legend&gt;, &lt;datalist&gt;, submit vs reset vs button | 📝 |
-| Sat 12 Dec | 13:00 | Ai Tip 1 |  | AI tip | The 4-part prompt formula (role, context, task, format) |  | 📝 |
-| Sat 12 Dec | 19:30 | Html 12/28 | Intermediate | Concept | HTTP methods & status codes | GET / POST / PUT / PATCH / DELETE, 2xx 3xx 4xx 5xx, headers & body, how forms send data | 📝 |
-| Sun 13 Dec | 08:30 | Html 13/28 | Intermediate | Concept | Block vs inline elements: div vs span | block elements, inline elements, inline-block, when to use div vs span | 📝 |
-| Sun 13 Dec | 13:00 | Claude Tip 1 |  | Claude tip | Use XML tags to structure long prompts for Claude |  | 📝 |
-| Sun 13 Dec | 19:30 | Html 14/28 | Intermediate | Lesson | Semantic HTML & accessibility | what semantic means, why screen readers & Google care, landmarks, div soup vs semantic | 📝 |
-| Mon 14 Dec | 08:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page | 📝 |
+| Fri 11 Dec | 08:30 | Html 9/28 | Beginner | Cheat sheet | Input types cheat sheet | text / email / password, number / range, date / time / datetime-local, checkbox / radio, file / color / search / tel / url | ✅ |
+| Fri 11 Dec | 13:00 | Html 10/28 | Beginner | Lesson | Form validation without JavaScript | required, minlength / maxlength, min / max / step, pattern, built-in error messages | ✅ |
+| Fri 11 Dec | 19:30 | Dev Trends · 11 Dec |  | Trends | Trending for developers this week |  | ✅ |
+| Sat 12 Dec | 08:30 | Html 11/28 | Beginner | Lesson | Select, textarea, fieldset & buttons | &lt;select&gt; & &lt;option&gt;, &lt;textarea&gt;, &lt;fieldset&gt; & &lt;legend&gt;, &lt;datalist&gt;, submit vs reset vs button | ✅ |
+| Sat 12 Dec | 13:00 | Ai Tip 1 |  | AI tip | The 4-part prompt formula (role, context, task, format) |  | ✅ |
+| Sat 12 Dec | 19:30 | Html 12/28 | Intermediate | Concept | HTTP methods & status codes | GET / POST / PUT / PATCH / DELETE, 2xx 3xx 4xx 5xx, headers & body, how forms send data | ✅ |
+| Sun 13 Dec | 08:30 | Html 13/28 | Intermediate | Concept | Block vs inline elements: div vs span | block elements, inline elements, inline-block, when to use div vs span | ✅ |
+| Sun 13 Dec | 13:00 | Claude Tip 1 |  | Claude tip | Use XML tags to structure long prompts for Claude |  | ✅ |
+| Sun 13 Dec | 19:30 | Html 14/28 | Intermediate | Lesson | Semantic HTML & accessibility | what semantic means, why screen readers & Google care, landmarks, div soup vs semantic | ✅ |
+| Mon 14 Dec | 08:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page | ✅ |
 | Mon 14 Dec | 13:00 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; | 📝 |
 | Mon 14 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide | 📝 |
 | Tue 15 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely | 📝 |
@@ -45,15 +45,15 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before | 📝 |
 | Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  | 📝 |
 | Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | 📝 |
-| Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? |  |
-| Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse |  |
-| Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border |  |
-| Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts |  |
-| Tue 22 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile |  |
+| Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | 📝 |
+| Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse | 📝 |
+| Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | 📝 |
+| Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | 📝 |
+| Tue 22 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile | 📝 |
 | Tue 22 Dec | 19:30 | Tech News · 22 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 23 Dec | 08:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important |  |
-| Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert |  |
-| Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky |  |
+| Wed 23 Dec | 08:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important | 📝 |
+| Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | 📝 |
+| Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky | 📝 |
 | Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs |  |
 | Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible |  |
 | Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker |  |
