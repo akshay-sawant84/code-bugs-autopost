@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-24-0830",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "CSS 12/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Pseudo-classes cheat sheet",
+  "title": "Why z-index *9999* fails",
+  "subtitle": "Like papers in folders: a page can't jump out of its folder, whatever its number.",
+  "points": [
+    "`z-index` works on positioned boxes and on flex/grid children",
+    "A **stacking context** is a sealed layer: its children rank only inside it",
+    "New layer: position + `z-index`, `opacity` < 1, `transform`, `fixed`, `sticky`"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* <header> + <main><div class=\"modal\"> */\nheader { position: relative; z-index: 2; }\nmain   { position: relative; z-index: 1; }\n/* ❌ main is now a stacking context */\n.modal {\n  position: fixed;\n  z-index: 9999; /* ranks only inside main */\n}\n/* → modal still under the header */\n/* ✅ fix: remove z-index from main */"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Overlap bug? Walk up the parents in DevTools. The first with `z-index`, `transform` or `opacity` is the trap."
+  },
+  "caption": "CSS 12/38 🥞 z-index & stacking context\n\nYour modal has z-index: 9999 and it still hides under the header. The number isn't the problem. The parent is.\n\n🔹 z-index only compares boxes inside the same stacking context\n🔹 A stacking context is like a folder: everything inside moves up or down together\n🔹 main has z-index 1, header has 2, so the whole main folder sits under the header, modal included\n\nWhat creates a new stacking context:\n1️⃣ position relative/absolute with a z-index other than auto\n2️⃣ position fixed or sticky\n3️⃣ opacity below 1, transform, filter\n4️⃣ isolation: isolate (the clean way to make one on purpose)\n\nFixing overlap bugs: remove the z-index or transform from the parent, or move the modal out to the end of body.\n\nYour task: in DevTools, add transform: scale(1) to a parent of a dropdown and watch it fall behind other content.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Pseudo-classes cheat sheet",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "CSS 12 of 38, intermediate concept: Why z-index 9999 fails. Subtitle: like papers in folders, a page can't jump out of its folder whatever number you write on it. Points: z-index works on positioned boxes and on flex or grid children; a stacking context is a sealed layer whose children rank only inside it; new layers come from position plus z-index, opacity below 1, transform, fixed and sticky. Code: header is relative with z-index 2, main is relative with z-index 1, which creates a new stacking context, and a fixed modal inside main has z-index 9999 that ranks only inside main. Result: the modal still sits under the header. Fix: remove the z-index from main. Pro tip: for overlap bugs, walk up the parents in DevTools; the first one with z-index, transform or opacity is the trap."
+}

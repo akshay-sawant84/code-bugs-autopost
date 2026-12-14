@@ -25,8 +25,8 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sun 13 Dec | 13:00 | Claude Tip 1 |  | Claude tip | Use XML tags to structure long prompts for Claude |  | ✅ |
 | Sun 13 Dec | 19:30 | Html 14/28 | Intermediate | Lesson | Semantic HTML & accessibility | what semantic means, why screen readers & Google care, landmarks, div soup vs semantic | ✅ |
 | Mon 14 Dec | 08:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page | ✅ |
-| Mon 14 Dec | 13:00 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; | 📝 |
-| Mon 14 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide | 📝 |
+| Mon 14 Dec | 13:00 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; | ✅ |
+| Mon 14 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide | ✅ |
 | Tue 15 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely | 📝 |
 | Tue 15 Dec | 13:00 | Html 19/28 | Intermediate | Lesson | Meta tags & SEO basics | &lt;title&gt; & description, canonical, robots, Open Graph & Twitter cards, favicons | 📝 |
 | Tue 15 Dec | 19:30 | Tech News · 15 Dec |  | Trends | This week in tech |  | 📡 |
@@ -54,9 +54,9 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 23 Dec | 08:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important | 📝 |
 | Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | 📝 |
 | Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky | 📝 |
-| Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs |  |
-| Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible |  |
-| Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker |  |
+| Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs | 📝 |
+| Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible | 📝 |
+| Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker | 📝 |
 | Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap |  |
 | Fri 25 Dec | 13:00 | Css 16/38 | Intermediate | Cheat sheet | Flexbox cheat sheet | flex-direction, justify-content, align-items / align-content, flex: grow shrink basis, order & align-self |  |
 | Fri 25 Dec | 19:30 | Dev Trends · 25 Dec |  | Trends | Trending for developers this week |  | 📡 |
