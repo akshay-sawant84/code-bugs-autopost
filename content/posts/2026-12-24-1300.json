@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-24-1300",
+  "kind": "cheatsheet",
+  "level": "intermediate",
+  "series_label": "CSS 13/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Pseudo-elements",
+  "title": "CSS *pseudo-classes*",
+  "subtitle": "Style an element when it's hovered, focused, first, ticked or disabled.",
+  "table": [
+    [
+      "`a:hover`",
+      "Mouse is over the element"
+    ],
+    [
+      "`input:focus`",
+      "Has focus (clicked or tabbed into)"
+    ],
+    [
+      "`button:focus-visible`",
+      "Focus ring, mainly for keyboard users"
+    ],
+    [
+      "`button:active`",
+      "While it's being pressed"
+    ],
+    [
+      "`li:first-child` `li:last-child`",
+      "First / last child of its parent"
+    ],
+    [
+      "`tr:nth-child(2n)`",
+      "Even rows. Also `odd`, `3n+1` or `3`"
+    ],
+    [
+      "`.btn:not(.primary)`",
+      "Every `.btn` that is NOT `.primary`"
+    ],
+    [
+      "`input:checked` `input:disabled`",
+      "Ticked checkbox or radio / disabled field"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`p:nth-child(2)` counts ALL siblings, so it fails if the 2nd child is an `<h2>`. Use `p:nth-of-type(2)`."
+  },
+  "caption": "CSS 13/38 🎯 Pseudo-classes cheat sheet\n\nA pseudo-class styles an element in a certain state or position, with no extra class in your HTML.\n\n🔹 User actions → :hover, :focus, :active\n🔹 Position → :first-child, :last-child, :nth-child()\n🔹 Filters → :not() skips what you don't want\n🔹 Forms → :checked, :disabled, :focus-visible\n\nWhy :focus-visible? :focus shows a ring even on mouse clicks, so people remove it. :focus-visible usually shows it only for keyboard users, so you keep accessibility and lose the ugly ring.\n\nYour task: make a table with zebra stripes using tr:nth-child(even), and give its links a hover colour.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Pseudo-elements",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#csstips"
+  ],
+  "alt_text": "CSS 13 of 38, intermediate cheat sheet: CSS pseudo-classes. Subtitle: style an element when it's hovered, focused, first, ticked or disabled. Table: a:hover, mouse is over the element; input:focus, the element has focus; button:focus-visible, a focus ring mainly for keyboard users; button:active, while it's being pressed; li:first-child and li:last-child, first or last child of its parent; tr:nth-child(2n), even rows, also odd, 3n+1 or a number; .btn:not(.primary), every .btn that is not .primary; input:checked and input:disabled, a ticked checkbox or radio and a disabled field. Common mistake: p:nth-child(2) counts all siblings, so it fails if the second child is an h2; use p:nth-of-type(2)."
+}

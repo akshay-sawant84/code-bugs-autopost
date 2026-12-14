@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-24-1930",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 14/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Flexbox",
+  "title": "Pseudo-elements: *::before* & more",
+  "subtitle": "Two colons style a part of an element, or add a decoration, without touching the HTML.",
+  "points": [
+    "`::before` / `::after` add a first / last child, but only if `content` is set",
+    "`::placeholder` styles hint text. `::marker` styles list bullets and numbers",
+    "`::selection` colours the text a user highlights"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".price::before {\n  content: \"₹\";      /* → ₹499 */\n}\n.required::after {\n  content: \" *\";     /* → Name * */\n  color: crimson;\n}\ninput::placeholder { color: #999; }\nli::marker { color: #3da9fc; }\n::selection { background: gold; }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`::before` not showing? Add `content: \"\"`. And `<img>` or `<input>` can't have `::before` at all."
+  },
+  "caption": "CSS 14/38 ✨ Pseudo-elements\n\nAdd a ₹ sign, a red star or a coloured bullet without one extra tag in your HTML.\n\n🔹 ::before / ::after → insert content as the first or last child\n🔹 content → required, even content: \"\" for a pure shape like a dot or line\n🔹 ::placeholder → the grey hint text inside inputs\n🔹 ::marker → bullets and numbers of list items\n🔹 ::selection → the highlight colour when text is selected\n\nOne colon = pseudo-class (a state, like :hover). Two colons = pseudo-element (a part, like ::before).\n\nText you add with content is decoration: screen readers may skip it, so never put important info there.\n\nYour task: mark every required form label with a red star using ::after.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Flexbox",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#csstips"
+  ],
+  "alt_text": "CSS 14 of 38, intermediate lesson: Pseudo-elements, ::before and more. Subtitle: two colons style a part of an element or add a decoration without touching the HTML. Points: ::before and ::after add a first or last child, but only when content is set; ::placeholder styles hint text and ::marker styles list bullets and numbers; ::selection colours the text a user highlights. Code: .price::before adds a rupee sign so a price reads ₹499; .required::after adds a crimson star after a label; input placeholders are grey; list markers are blue; selected text gets a gold background. Common mistake: if ::before isn't showing, add content with an empty string, and img or input elements can't have ::before at all."
+}
