@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-22-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 7/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Width, height & overflow",
+  "title": "Typography that's easy to *read*",
+  "subtitle": "Font, size, spacing: get these right and a plain page looks pro.",
+  "points": [
+    "`font-family` is a list: if a font is missing, the next one is used",
+    "End the list with a generic: `sans-serif`, `serif` or `monospace`",
+    "`line-height: 1.5` (no unit) scales with each element's font size"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "@font-face {\n  font-family: \"Inter\";\n  src: url(\"inter.woff2\") format(\"woff2\");\n  font-display: swap;\n}\nbody {\n  font-family: \"Inter\", system-ui, sans-serif;\n  line-height: 1.5;   /* 1.5 × font size */\n}\nh1 { font-size: 2.5rem; font-weight: 700; }\n.tag { letter-spacing: 0.1em; }"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "`font-display: swap` shows text in the fallback font right away, then swaps in your web font once it loads."
+  },
+  "caption": "CSS 7/38 🔤 Typography\n\nMost of a web page is text. Five properties make it easy to read.\n\n🔹 font-family → a list of fonts. The browser uses the first one it has, so end with sans-serif or serif\n🔹 font-size → in rem, like we learned in CSS 4/38\n🔹 font-weight → 400 is normal, 700 is bold\n🔹 line-height → 1.4 to 1.6 for body text. Write it with no unit so it scales with the font size\n🔹 letter-spacing → a little extra for small uppercase labels, a little less for big headings\n\nWeb fonts: download a .woff2 file and load it with an at-rule called font-face, or use a link tag from a font service.\n\nYour task: set your body text to line-height 1.5 and compare it with the default. Big difference!\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Width, height & overflow",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#typography"
+  ],
+  "alt_text": "CSS 7 of 38, beginner lesson: Typography, text people enjoy reading. Points: font-family is a list and the browser tries the next font if one is missing; end the list with a generic like sans-serif; line-height 1.5 with no unit scales with each element's font size. Code in styles.css loads the Inter font from a woff2 file with @font-face and font-display swap, sets the body font to Inter with system-ui and sans-serif fallbacks and a line height of 1.5, makes h1 2.5rem and bold, and adds 0.1em letter spacing to .tag. Pro tip: font-display swap shows text in the fallback font right away, then swaps in the web font once it loads."
+}

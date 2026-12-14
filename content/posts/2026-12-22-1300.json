@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-22-1300",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "CSS 8/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · This week in tech",
+  "title": "Width, height & *overflow*",
+  "subtitle": "Boxes that fit any screen, and a plan for content that doesn't fit the box.",
+  "points": [
+    "`max-width` stops a box growing too wide but lets it shrink on a phone",
+    "`overflow: hidden` clips extra content. `auto` scrolls only when needed",
+    "The `…` needs all three: `nowrap`, `overflow: hidden`, `text-overflow`"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".container {\n  max-width: 960px;   /* never wider */\n  margin: 0 auto;     /* centred */\n}\n.chat {\n  max-height: 300px;\n  overflow-y: auto;   /* scroll if needed */\n}\n.name {\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis; /* Asha Krishn… */\n}"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "On phones `100vh` can be taller than what you see (browser bars). `100dvh` matches the visible screen."
+  },
+  "caption": "CSS 8/38 📐 Width, height & overflow\n\nYour page looks great on a laptop and scrolls sideways on a phone? This is the fix.\n\n🔹 width: 960px → too wide for a 390px phone screen\n🔹 max-width: 960px → up to 960px, smaller when the screen is smaller ✅\n🔹 min-height → at least this tall, grows if the content needs more\n\nWhen content is bigger than its box:\n1️⃣ overflow: visible → spills out (the default)\n2️⃣ overflow: hidden → cut off\n3️⃣ overflow: auto → scrollbar, only when needed\n\nLong names in a list? white-space: nowrap + overflow: hidden + text-overflow: ellipsis gives \"Asha Krishn…\".\n\nYour task: make a chat box with a max height that scrolls when messages pile up.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, This week in tech",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#responsivedesign"
+  ],
+  "alt_text": "CSS 8 of 38, beginner lesson: Width, height and overflow. Points: max-width stops a box growing too wide but lets it shrink on a phone; overflow hidden clips extra content while auto scrolls only when needed; the ellipsis needs nowrap, overflow hidden and text-overflow together. Code in styles.css gives .container a max width of 960px centred with auto margins, gives .chat a max height of 300px with a vertical scrollbar when needed, and makes .name stay on one line and end with an ellipsis, like Asha Krishn…. Good to know: on phones 100vh can be taller than the visible screen because of browser bars, and 100dvh matches what you see."
+}

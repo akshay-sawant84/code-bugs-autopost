@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-23-0830",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "CSS 9/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Inheritance: inherit, initial & unset",
+  "title": "Specificity: why your CSS gets *ignored*",
+  "subtitle": "Like exam ranks by subject: the first subject decides. One id beats any number of classes.",
+  "points": [
+    "Score = (ids, classes, elements). Compare left to right, first bigger wins",
+    "`.price`, `[type]`, `:hover` count as classes. `p`, `::before` as elements",
+    "Same score? The rule written **last** wins (source order)"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* <p id=\"total\" class=\"price\">₹499</p> */\np { color: black; }       /* 0-0-1 */\n.price { color: green; }  /* 0-1-0 */\np.price { color: blue; }  /* 0-1-1 */\n.price { color: teal; }   /* 0-1-0 */\n#total { color: red; }    /* 1-0-0 */\n/* → red: one id beats the rest */\n/* no #total → blue (0-1-1 > 0-1-0) */\n/* only the .price rules → teal (last) */"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Order: inline style > id > class/attribute/pseudo-class > element. `!important` beats all, so use it rarely."
+  },
+  "caption": "CSS 9/38 ⚖️ Specificity & the cascade\n\nYour rule is correct, but the browser ignores it? Another rule is winning.\n\nWhen two rules set the same property, the browser picks by:\n1️⃣ Specificity → a score of (ids, classes, elements)\n2️⃣ Source order → same score? The last one wins\n\n🔹 p → 0-0-1\n🔹 .price → 0-1-0\n🔹 p.price → 0-1-1\n🔹 an id selector → 1-0-0, beats even 0-20-0\n\nWhy avoid !important: it jumps over the whole score, so the only way to beat it is another !important. Soon everything is important and nothing works. Keep selectors short and lean on classes instead.\n\nYour task: in DevTools, find a crossed-out style and work out which rule beat it.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Inheritance: inherit, initial & unset",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#frontenddeveloper"
+  ],
+  "alt_text": "CSS 9 of 38, intermediate concept: Specificity, why your CSS gets ignored. Subtitle: like exam ranks by subject, the first subject decides, and one id beats any number of classes. Points: the score is ids, classes, elements, compared left to right; classes, attributes and :hover count as classes, p and ::before as elements; on the same score the rule written last wins. Code for a paragraph with id total and class price sets its colour five times: p black (0-0-1), .price green (0-1-0), p.price blue (0-1-1), .price teal (0-1-0) and #total red (1-0-0). Result: red. Without the id rule it would be blue, and with only the .price rules it would be teal, the last one. Interview tip: inline style beats id, which beats class, which beats element, and !important beats all, so use it rarely."
+}

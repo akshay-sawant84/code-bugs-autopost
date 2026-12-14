@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-23-1300",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "CSS 10/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Display & position",
+  "title": "Inheritance: inherit, initial & *unset*",
+  "subtitle": "A `color` on body reaches all text. A border reaches nothing. Like a surname, some things pass down.",
+  "points": [
+    "Text properties inherit (`color`, `font`). Box ones don't (`border`, `margin`)",
+    "`inherit` = the parent's value. `initial` = the CSS default",
+    "`unset` = inherit if it's a text property, else initial. `revert` = browser style"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".card {\n  color: #333;        /* ✅ children get it */\n  border: 1px solid;  /* ❌ children don't */\n}\n.card a { color: inherit; }  /* → #333 */\n.card .badge {\n  color: unset;    /* inherits → #333 */\n  margin: unset;   /* initial → 0 */\n}"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Buttons and inputs don't inherit the page font. Fix: `button, input { font: inherit; }`"
+  },
+  "caption": "CSS 10/38 🧬 Inheritance: inherit, initial & unset\n\nSet color on body and every paragraph changes. Set border on body and nothing else gets one. Why?\n\n🔹 Inherited → text stuff: color, font, line-height, text-align\n🔹 Not inherited → box stuff: border, margin, padding, width, background\n\nFour keywords work on any property:\n1️⃣ inherit → use the parent's value\n2️⃣ initial → the default from the CSS spec\n3️⃣ unset → inherit if it's a text property, initial if not\n4️⃣ revert → back to the browser's own style (like the bullets on a ul)\n\nLinks keep their blue because the browser styles a tags directly. color: inherit makes them match the text around them.\n\nYour task: make every link inside your footer use the footer's text colour.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Display & position",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cssinheritance"
+  ],
+  "alt_text": "CSS 10 of 38, intermediate concept: Inheritance with inherit, initial and unset. Subtitle: set color on body and all text changes, set a border and nothing does, like a surname some things pass down. Points: text properties like color, font and line-height inherit, box ones like border and margin don't; inherit copies the parent's value and initial is the CSS default; unset inherits for text properties and uses initial for the rest, and revert goes back to the browser's style. Code: .card sets a dark grey colour that children get and a border they don't; links in the card inherit the colour; .badge inside the card uses unset so its colour inherits and its margin goes to 0. Pro tip: buttons and inputs don't inherit the page font, so add font inherit once."
+}

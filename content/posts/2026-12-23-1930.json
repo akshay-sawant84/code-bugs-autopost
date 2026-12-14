@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-23-1930",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 11/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · z-index & stacking context",
+  "title": "Display & *position*",
+  "subtitle": "Where a box sits in the flow, and how to pin it: badges, navbars, chat buttons.",
+  "points": [
+    "`inline` ignores width/height. `inline-block` takes them",
+    "`absolute` is placed inside the nearest `relative` parent",
+    "`sticky` scrolls, then sticks at `top: 0`. `fixed` never moves"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".tag { display: inline-block; width: 80px; }\n.card { position: relative; } /* anchor */\n.card .sale {\n  position: absolute;\n  top: 8px; right: 8px;  /* card's corner */\n}\n.navbar { position: sticky; top: 0; }\n.chat-btn {\n  position: fixed;       /* stays on scroll */\n  bottom: 16px; right: 16px;\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`sticky` not sticking? Set `top`, and check no parent has `overflow: hidden`."
+  },
+  "caption": "CSS 11/38 📍 Display & position\n\nWant a SALE badge on the corner of a product card? You need two properties working together.\n\ndisplay → how a box sits in the flow:\n🔹 block → full width, starts on a new line (div, p)\n🔹 inline → flows inside text, ignores width and height (span, a)\n🔹 inline-block → inline, but width, height and padding work\n🔹 none → removed completely, takes no space\n\nposition → pulls a box out of the normal spot:\n1️⃣ relative → stays in place, becomes the anchor for absolute children\n2️⃣ absolute → placed with top/right/bottom/left inside that anchor\n3️⃣ fixed → stuck to the screen, even when you scroll\n4️⃣ sticky → normal until it reaches its top value, then sticks\n\nYour task: build a product card with a SALE badge in the top-right corner and a navbar that sticks when you scroll.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, z-index & stacking context",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cssposition"
+  ],
+  "alt_text": "CSS 11 of 38, intermediate lesson: Display and position. Subtitle: where a box sits in the flow and how to pin it, for badges, navbars and chat buttons. Points: inline ignores width and height while inline-block sits in a line but takes them; absolute is placed inside the nearest positioned parent, usually one with position relative; sticky scrolls until it reaches top 0 and then sticks, while fixed never moves. Code in styles.css makes .tag inline-block with a width of 80px, makes .card the relative anchor, places the .sale badge absolutely 8px from the card's top-right corner, makes .navbar sticky at the top, and fixes a chat button 16px from the bottom-right of the screen. Common mistake: if sticky isn't sticking, set a top value and check that no parent has overflow hidden."
+}
