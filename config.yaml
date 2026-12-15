@@ -4,7 +4,7 @@
 
 brand:
   handle: "@code_bugs"          # shown on every post
-  theme: dark                   # dark (matches the logo) | light
+  theme: light                  # dark (matches the logo) | light
   cta: "Save this for later"    # footer call-to-action on the image
 
 schedule:
