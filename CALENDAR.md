@@ -27,13 +27,13 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Mon 14 Dec | 08:30 | Html 15/28 | Intermediate | Cheat sheet | Semantic layout tags cheat sheet | &lt;header&gt; &lt;nav&gt; &lt;main&gt;, &lt;section&gt; &lt;article&gt;, &lt;aside&gt; &lt;footer&gt;, one &lt;main&gt; per page | ✅ |
 | Mon 14 Dec | 13:00 | Html 16/28 | Intermediate | Cheat sheet | Semantic text & media tags cheat sheet | &lt;figure&gt; & &lt;figcaption&gt;, &lt;time datetime&gt;, &lt;address&gt;, &lt;details&gt; & &lt;summary&gt;, &lt;dialog&gt; | ✅ |
 | Mon 14 Dec | 19:30 | Html 17/28 | Intermediate | Concept | Section vs article vs div | self-contained content, thematic grouping, no meaning at all, a quick decision guide | ✅ |
-| Tue 15 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely | 📝 |
-| Tue 15 Dec | 13:00 | Html 19/28 | Intermediate | Lesson | Meta tags & SEO basics | &lt;title&gt; & description, canonical, robots, Open Graph & Twitter cards, favicons | 📝 |
-| Tue 15 Dec | 19:30 | Tech News · 15 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 16 Dec | 08:30 | Html 20/28 | Intermediate | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render | 📝 |
-| Wed 16 Dec | 13:00 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast | 📝 |
-| Wed 16 Dec | 19:30 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | 📝 |
-| Thu 17 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | 📝 |
+| Tue 15 Dec | 08:30 | Html 18/28 | Intermediate | Lesson | Audio, video & iframes | &lt;video controls&gt;, &lt;audio&gt;, &lt;source&gt; & formats, &lt;track&gt; captions, &lt;iframe&gt; embeds safely | ✅ |
+| Tue 15 Dec | 13:00 | Html 19/28 | Intermediate | Lesson | Meta tags & SEO basics | &lt;title&gt; & description, canonical, robots, Open Graph & Twitter cards, favicons | ✅ |
+| Tue 15 Dec | 19:30 | Tech News · 15 Dec |  | Trends | This week in tech |  | ✅ |
+| Wed 16 Dec | 08:30 | Html 20/28 | Intermediate | Concept | What happens when you type a URL | DNS lookup, TCP + TLS handshake, HTTP request, DOM, CSSOM & render | ✅ |
+| Wed 16 Dec | 13:00 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast | ✅ |
+| Wed 16 Dec | 19:30 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | ✅ |
+| Thu 17 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | ✅ |
 | Thu 17 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use | 📝 |
 | Thu 17 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | 📝 |
 | Fri 18 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | 📝 |
@@ -57,12 +57,12 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs | 📝 |
 | Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible | 📝 |
 | Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker | 📝 |
-| Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap |  |
-| Fri 25 Dec | 13:00 | Css 16/38 | Intermediate | Cheat sheet | Flexbox cheat sheet | flex-direction, justify-content, align-items / align-content, flex: grow shrink basis, order & align-self |  |
+| Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap | 📝 |
+| Fri 25 Dec | 13:00 | Css 16/38 | Intermediate | Cheat sheet | Flexbox cheat sheet | flex-direction, justify-content, align-items / align-content, flex: grow shrink basis, order & align-self | 📝 |
 | Fri 25 Dec | 19:30 | Dev Trends · 25 Dec |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 26 Dec | 08:30 | Css 17/38 | Intermediate | Lesson | CSS Grid | grid-template-columns, fr unit, repeat(), gap, placing items |  |
-| Sat 26 Dec | 13:00 | Ai Tip 3 |  | AI tip | Ask AI to explain code line by line before changing it |  |  |
-| Sat 26 Dec | 19:30 | Css 18/38 | Intermediate | Cheat sheet | Grid cheat sheet | grid-template-*, grid-column / grid-row, span, justify / align items, auto-flow |  |
+| Sat 26 Dec | 08:30 | Css 17/38 | Intermediate | Lesson | CSS Grid | grid-template-columns, fr unit, repeat(), gap, placing items | 📝 |
+| Sat 26 Dec | 13:00 | Ai Tip 3 |  | AI tip | Ask AI to explain code line by line before changing it |  | 📝 |
+| Sat 26 Dec | 19:30 | Css 18/38 | Intermediate | Cheat sheet | Grid cheat sheet | grid-template-*, grid-column / grid-row, span, justify / align items, auto-flow | 📝 |
 | Sun 27 Dec | 08:30 | Css 19/38 | Intermediate | Lesson | Grid areas & responsive grids without media queries | grid-template-areas, auto-fit vs auto-fill, minmax(), card layouts |  |
 | Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  |  |
 | Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together |  |

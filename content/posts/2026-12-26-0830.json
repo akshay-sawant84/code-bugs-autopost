@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-26-0830",
+  "kind": "lesson",
+  "series_label": "CSS 17/38",
+  "next_up": "Later today · Ask AI to explain code line by line before changing it",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "level": "intermediate",
+  "title": "CSS Grid: rows *and* columns",
+  "subtitle": "Flexbox lines things up in one direction. Grid controls rows and columns at once.",
+  "points": [
+    "`grid-template-columns` sets the columns: `240px 1fr` = fixed + the rest",
+    "`1fr` = one share of free space. `repeat(3, 1fr)` = 3 equal columns",
+    "`grid-column: 1 / 3` places an item from line 1 to line 3 (2 columns)"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".gallery {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 16px;\n}\n.featured {\n  grid-column: 1 / 3;  /* 2 columns wide */\n  grid-row: 1 / 3;     /* 2 rows tall */\n}"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Grid lines sit between columns, starting at 1. 3 columns have 4 lines, and `-1` is the last one."
+  },
+  "caption": "CSS 17/38 🔲 CSS Grid\n\nA photo gallery where one picture takes a 2×2 block? That's a job for Grid.\n\n🔹 display: grid → the parent becomes a grid, its children become grid items\n🔹 grid-template-columns → how many columns, and how wide each one is\n🔹 fr → a share of the leftover space. 1fr 2fr = the second is twice as wide\n🔹 repeat(3, 1fr) → short for 1fr 1fr 1fr\n🔹 gap → space between rows and columns\n🔹 grid-column / grid-row → place an item using line numbers\n\nFlex or Grid? Flex for one row or one column of things (navbars, buttons). Grid when you care about rows and columns together (galleries, page layouts).\n\nYour task: build a 3-column gallery of 6 photos and make the first one span 2 columns and 2 rows.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Ask AI to explain code line by line before changing it",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cssgrid"
+  ],
+  "alt_text": "CSS 17 of 38, intermediate lesson: CSS Grid, rows and columns. Subtitle: Flexbox lines things up in one direction, Grid controls rows and columns at once. Points: grid-template-columns sets the columns, so 240px 1fr means a fixed column plus the rest; 1fr is one share of free space and repeat(3, 1fr) makes 3 equal columns; grid-column 1 / 3 places an item from line 1 to line 3, two columns wide. Code in styles.css: a .gallery grid with 3 equal columns and a 16px gap; a .featured item spanning grid-column 1 / 3 and grid-row 1 / 3, so it is 2 columns wide and 2 rows tall. Good to know: grid lines sit between columns starting at 1, 3 columns have 4 lines, and -1 is the last line."
+}

@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-25-0830",
+  "kind": "lesson",
+  "series_label": "CSS 15/38",
+  "next_up": "Later today · Flexbox cheat sheet",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "level": "intermediate",
+  "title": "Flexbox: *line up* anything",
+  "subtitle": "One line on the parent lines its children up in a row, spaced and centred.",
+  "points": [
+    "`display: flex` goes on the **parent**. Its direct children become flex items",
+    "`justify-content` spaces items along the main axis (left → right in a row)",
+    "`align-items` aligns them on the cross axis: `center` = vertically centred"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".navbar {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;  /* logo + links */\n}\n.products {\n  display: flex;\n  flex-wrap: wrap;  /* next line if full */\n  gap: 16px;        /* space between items */\n}\n.product { width: 200px; }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Items squashed on a phone? Flex fits everything on one line by default. Add `flex-wrap: wrap`."
+  },
+  "caption": "CSS 15/38 📏 Flexbox\n\nA navbar with the logo on the left and links on the right used to take hacks. Now it's 3 lines.\n\n🔹 Flex container → the parent with display: flex\n🔹 Flex items → its direct children (not grandchildren)\n🔹 justify-content → main axis: flex-start, center, space-between, space-around\n🔹 align-items → cross axis: stretch (default), center, flex-start, flex-end\n🔹 gap → space between items, no margin tricks needed\n🔹 flex-wrap: wrap → items move to the next line instead of shrinking\n\nPerfect centring of anything: display: flex; justify-content: center; align-items: center; (the parent needs a height for vertical centring to show).\n\nYour task: build a navbar with your name on the left and 3 links on the right, all vertically centred.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Flexbox cheat sheet",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#flexbox"
+  ],
+  "alt_text": "CSS 15 of 38, intermediate lesson: Flexbox, line up anything. Subtitle: one line on the parent lines its children up in a row, spaced and centred. Points: display flex goes on the parent and its direct children become flex items; justify-content spaces items along the main axis, left to right in a row; align-items aligns them on the cross axis, and center means vertically centred. Code in styles.css: a .navbar is a flex container with space-between and centred items, for a logo and links; a .products container uses flex, flex-wrap wrap so items move to the next line, and a 16px gap; each .product is 200px wide. Common mistake: if items get squashed on a phone, remember flex fits everything on one line by default, so add flex-wrap wrap."
+}
