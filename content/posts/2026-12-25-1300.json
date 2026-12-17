@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-25-1300",
+  "kind": "cheatsheet",
+  "series_label": "CSS 16/38",
+  "next_up": "Tonight · Trending for developers this week",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "level": "intermediate",
+  "title": "*Flexbox* cheat sheet",
+  "subtitle": "The flex properties you'll use every day, most used first.",
+  "table": [
+    [
+      "`display: flex`",
+      "Children become flex items, in a row by default"
+    ],
+    [
+      "`flex-direction:` `column`",
+      "Stack items top to bottom. Also `row-reverse`"
+    ],
+    [
+      "`justify-content:` `space-between`",
+      "Main axis: spread out. Also `center`, `flex-end`"
+    ],
+    [
+      "`align-items:` `center`",
+      "Cross axis: centre each item. Default is `stretch`"
+    ],
+    [
+      "`flex: 1`",
+      "Grow to share free space equally (= `1 1 0%`)"
+    ],
+    [
+      "`flex: 0 0 240px`",
+      "grow shrink basis: a fixed 240px sidebar"
+    ],
+    [
+      "`align-content:` `center`",
+      "Aligns the lines of wrapped items (needs `flex-wrap`)"
+    ],
+    [
+      "`align-self: end`",
+      "One item gets its own cross-axis alignment"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "After `flex-direction: column` the axes swap: `justify-content` is now vertical, `align-items` horizontal."
+  },
+  "caption": "CSS 16/38 🧾 Flexbox cheat sheet\n\nScreenshot this one. You'll come back to it every time you build a layout.\n\n🔹 Main axis → the direction items flow (row by default). justify-content works here\n🔹 Cross axis → across it. align-items works here\n🔹 flex: grow shrink basis → flex: 1 means grow, shrink, start from 0\n🔹 align-content → only matters when items wrap onto several lines\n🔹 align-self → overrides align-items for one item\n🔹 order → changes visual order only. Keyboard and screen readers still follow the HTML, so use it carefully\n\nYour task: make a page with a 240px sidebar and a main area that fills the rest, using flex: 0 0 240px and flex: 1.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "hashtags": [
+    "#css",
+    "#flexbox",
+    "#learntocode",
+    "#codingforbeginners",
+    "#csstips"
+  ],
+  "alt_text": "CSS 16 of 38, intermediate cheat sheet: Flexbox cheat sheet. Subtitle: the flex properties you'll use every day, most used first. Table: display flex, children become flex items in a row by default; flex-direction column, stack items top to bottom, also row-reverse; justify-content space-between, spreads items on the main axis, also center and flex-end; align-items center, centres each item on the cross axis, default is stretch; flex 1, grow to share free space equally, the same as 1 1 0%; flex 0 0 240px, grow shrink basis, a fixed 240px sidebar; align-content center, aligns the lines of wrapped items and needs flex-wrap; align-self end, one item gets its own cross-axis alignment. Common mistake: after flex-direction column the axes swap, so justify-content becomes vertical and align-items horizontal."
+}

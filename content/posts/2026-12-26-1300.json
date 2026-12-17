@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-26-1300",
+  "kind": "ai_tip",
+  "level": "",
+  "series_label": "AI TIP 3",
+  "track": "AI Tools",
+  "accent": "#ff5fa2",
+  "next_up": "Tonight · Grid cheat sheet",
+  "title": "Ask AI to *explain* before it edits",
+  "subtitle": "Code you don't understand is code you can't fix. Make the AI explain it first.",
+  "points": [
+    "**Understand first**: you can't judge a fix to code you don't understand",
+    "**Say \"don't change anything yet\"**, or the AI may jump straight to a rewrite",
+    "**Then ask for the change** in the same chat, once you both get the code"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "Explain this function line by line, in simple words.\nFor each line: what it does and why it's needed.\nDon't change or rewrite anything yet.\nAt the end, list anything that looks risky or unclear.\n\n[paste the function]"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Explain it back: \"I think line 4 skips empty orders. Right?\" Wrong guesses show you exactly what to learn."
+  },
+  "caption": "AI Tip 3 🤖 Ask AI to explain code line by line before changing it\n\nCopy-pasting an AI fix into code you don't understand is how one bug becomes three.\n\n1️⃣ Paste the code and ask for a line-by-line explanation\n2️⃣ Say \"don't change anything yet\", or you'll often get a full rewrite instead\n3️⃣ Ask what looks risky: that's usually where the bug is\n4️⃣ Now ask for the change, in the same chat, so it builds on the explanation\n5️⃣ Check it yourself: AI explanations can be wrong too. A quick console.log or print proves it\n\nWorks the same in Claude, ChatGPT, Gemini or Copilot, and it's perfect for old projects, tutorials and teammates' code.\n\nYour task: take one function from a tutorial you copied and ask an AI to explain it line by line. Then explain it back in your own words.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Grid cheat sheet",
+  "hashtags": [
+    "#aitools",
+    "#learntocode",
+    "#programming",
+    "#promptengineering",
+    "#codereview"
+  ],
+  "alt_text": "AI Tip 3: Ask AI to explain before it edits. Subtitle: code you don't understand is code you can't fix, so make the AI explain it first. Points: understand first, because you can't judge a fix to code you don't understand; say don't change anything yet, or the AI may jump straight to a rewrite; then ask for the change in the same chat once you both understand the code. An example prompt asks the AI to explain a function line by line in simple words, saying what each line does and why it's needed, not to change or rewrite anything yet, and to list anything that looks risky or unclear, followed by the pasted function. Pro tip: explain it back, for example I think line 4 skips empty orders, right? Wrong guesses show you exactly what to learn."
+}

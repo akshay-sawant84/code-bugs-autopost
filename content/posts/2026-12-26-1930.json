@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-26-1930",
+  "kind": "cheatsheet",
+  "series_label": "CSS 18/38",
+  "next_up": "Tomorrow · Grid areas & responsive grids without media queries",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "level": "intermediate",
+  "title": "CSS *Grid* cheat sheet",
+  "subtitle": "Define the tracks, then place items on the lines between them.",
+  "table": [
+    [
+      "`grid-template-` `columns: 1fr 2fr`",
+      "Column sizes: the 2nd is twice as wide as the 1st"
+    ],
+    [
+      "`grid-template-rows:` `auto 1fr auto`",
+      "Row sizes: header, stretchy main, footer"
+    ],
+    [
+      "`gap: 16px 24px`",
+      "Space between rows / between columns"
+    ],
+    [
+      "`grid-column: 1 / -1`",
+      "From the first line to the last: full width"
+    ],
+    [
+      "`grid-column:` `span 2`",
+      "Take 2 columns from wherever it lands"
+    ],
+    [
+      "`grid-row: 2 / 4`",
+      "From row line 2 to line 4: 2 rows tall"
+    ],
+    [
+      "`justify-items` `align-items`",
+      "Align items inside their cells: across / down"
+    ],
+    [
+      "`grid-auto-flow:` `dense`",
+      "Fill earlier gaps with later items (order may change)"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`justify-content` moves the whole grid inside its box. `justify-items` aligns each item inside its cell."
+  },
+  "caption": "CSS 18/38 🧾 Grid cheat sheet\n\nEvery Grid layout is two steps: define the tracks on the parent, then place the items.\n\n🔹 grid-template-columns / rows → the size of each column and row\n🔹 gap → space between tracks (rows first, then columns)\n🔹 grid-column / grid-row → start line / end line, or span N\n🔹 1 / -1 → stretch across every column (great for a full-width banner)\n🔹 justify-items / align-items → position items inside their own cells\n🔹 grid-auto-flow → where new items go: row (default), column, or dense to backfill holes\n\nCareful with dense: the visual order can differ from the HTML order, which confuses keyboard users.\n\nYour task: make a 4-column grid and add a banner across the top with grid-column: 1 / -1.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Grid areas & responsive grids without media queries",
+  "hashtags": [
+    "#css",
+    "#cssgrid",
+    "#learntocode",
+    "#codingforbeginners",
+    "#webdevelopment"
+  ],
+  "alt_text": "CSS 18 of 38, intermediate cheat sheet: CSS Grid cheat sheet. Subtitle: define the tracks, then place items on the lines between them. Table: grid-template-columns 1fr 2fr, column sizes where the second is twice as wide as the first; grid-template-rows auto 1fr auto, row sizes for a header, a stretchy main and a footer; gap 16px 24px, space between rows and between columns; grid-column 1 / -1, from the first line to the last for full width; grid-column span 2, take 2 columns from wherever it lands; grid-row 2 / 4, from row line 2 to line 4, 2 rows tall; justify-items and align-items, align items inside their cells across and down; grid-auto-flow dense, fill earlier gaps with later items, so order may change. Common mistake: justify-content moves the whole grid inside its box, while justify-items aligns each item inside its cell."
+}
