@@ -1,0 +1,63 @@
+{
+  "slot": "2026-12-18-1930",
+  "kind": "trend",
+  "title": "Trending for *devs*",
+  "subtitle": "3 changes to your everyday tools from this week.",
+  "items": [
+    {
+      "tag": "Web",
+      "headline": "Next.js 17 will drop webpack: Turbopack becomes the only bundler",
+      "why": "Coming early 2027. No custom webpack config? Upgrade to 16.5 and remove `--webpack` from your scripts."
+    },
+    {
+      "tag": "Security",
+      "headline": "npm to stop publishing with tokens that skip 2FA",
+      "why": "Target date: 28 Feb 2027. Publishing from CI? Switch to trusted publishing. 2FA publishing still works."
+    },
+    {
+      "tag": "Tools",
+      "headline": "VS Code 1.151 is out, and it drops macOS 13 and 14",
+      "why": "Agent sessions on GitHub environments are now GA. Older Macs and 32-bit ARM Linux stay on 1.150."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Turn on 2FA for your GitHub and npm accounts today. It takes two minutes and makes your account much harder to hijack."
+  },
+  "caption": "One bundler, safer packages, a new editor update 🛠️\n\n🔹 Next.js announced that Next.js 17, due in early 2027, will remove webpack and make Turbopack the only bundler. Over 90% of Next.js 16 builds already use Turbopack. Next.js 16 LTS gets fixes through late 2028, and there's a migration guide.\n🔹 npm is ending direct publishing with granular tokens that bypass 2FA, targeting 28 February 2027. Those tokens will expire automatically. For CI, npm recommends trusted publishing; publishing with 2FA still works.\n🔹 VS Code 1.151 shipped on 15 December. Remote agent sessions on GitHub environments are generally available, and the Markdown editor can insert tables and Mermaid diagrams. Desktop support ends for macOS Ventura, macOS Sonoma and 32-bit ARM Linux.\n\nYour task: check that 2FA is on for your GitHub account (Settings → Password and authentication). Comment 🔐 when done 👇\n\nSources: Next.js Blog, GitHub Changelog, VS Code Release Notes, FOSS Linux\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, The critical rendering path",
+  "hashtags": [
+    "#nextjs",
+    "#vscode",
+    "#learntocode",
+    "#codingforbeginners",
+    "#npm"
+  ],
+  "alt_text": "Dev Trends, 18 Dec: Trending for devs. 3 changes to your everyday tools from this week. Three cards. Web: Next.js 17 will drop webpack and make Turbopack the only bundler, coming early 2027; if you have no custom webpack config, upgrade to 16.5 and remove the --webpack flag from your scripts. Security: npm will stop publishing with tokens that skip 2FA, with a target date of 28 February 2027; if you publish from CI, switch to trusted publishing, and publishing with 2FA still works. Tools: VS Code 1.151 is out and drops macOS 13 and 14; agent sessions on GitHub environments are now generally available, and older Macs and 32-bit ARM Linux stay on version 1.150. Tip for you: turn on two-factor authentication for your GitHub and npm accounts today; it takes two minutes and makes your account much harder to hijack.",
+  "sources": [
+    {
+      "name": "Next.js Blog: Deprecating webpack support as Next.js moves to Turbopack",
+      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "GitHub Changelog: npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "VS Code: Release notes for 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "FOSS Linux: VS Code 1.151 drops macOS Ventura, Sonoma and armhf",
+      "url": "https://www.fosslinux.com/165566/vs-code-1-151-drops-macos-ventura-sonoma-and-armhf.htm",
+      "date": "2026-12-15"
+    }
+  ],
+  "series_label": "DEV TRENDS · 18 DEC",
+  "track": "Dev Trends",
+  "accent": "#fbbf24",
+  "next_up": "Tomorrow · The critical rendering path",
+  "level": ""
+}
