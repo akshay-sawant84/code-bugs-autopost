@@ -46,7 +46,7 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  | ✅ |
 | Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | ✅ |
 | Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | ✅ |
-| Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse | 📝 |
+| Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse | ✅ |
 | Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | 📝 |
 | Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | 📝 |
 | Tue 22 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile | 📝 |
