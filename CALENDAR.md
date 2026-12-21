@@ -34,18 +34,18 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 16 Dec | 13:00 | Html 21/28 | Advanced | Lesson | Accessibility essentials | alt text that helps, labels for every input, keyboard navigation, focus order, color contrast | ✅ |
 | Wed 16 Dec | 19:30 | Html 22/28 | Advanced | Lesson | ARIA: roles & attributes | first rule of ARIA, aria-label & aria-labelledby, aria-expanded / aria-hidden, live regions | ✅ |
 | Thu 17 Dec | 08:30 | Html 23/28 | Advanced | Lesson | Responsive images | srcset & sizes, &lt;picture&gt;, loading=lazy, width & height to stop layout shift | ✅ |
-| Thu 17 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use | 📝 |
-| Thu 17 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | 📝 |
-| Fri 18 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | 📝 |
-| Fri 18 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM | 📝 |
-| Fri 18 Dec | 19:30 | Dev Trends · 18 Dec |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 19 Dec | 08:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse | 📝 |
-| Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  | 📝 |
-| Sat 19 Dec | 19:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors | 📝 |
-| Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before | 📝 |
-| Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  | 📝 |
-| Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | 📝 |
-| Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | 📝 |
+| Thu 17 Dec | 13:00 | Html 24/28 | Advanced | Concept | Script loading: async vs defer | render-blocking scripts, async, defer, type=module, which to use | ✅ |
+| Thu 17 Dec | 19:30 | Html 25/28 | Advanced | Lesson | Resource hints for faster pages | preload, preconnect, prefetch, fetchpriority | ✅ |
+| Fri 18 Dec | 08:30 | Html 26/28 | Advanced | Lesson | data-* attributes & custom data | data-* syntax, reading with dataset, when to use them, when not to | ✅ |
+| Fri 18 Dec | 13:00 | Html 27/28 | Expert | Lesson | Web Components: custom elements, template & slot | customElements.define, &lt;template&gt;, &lt;slot&gt;, Shadow DOM | ✅ |
+| Fri 18 Dec | 19:30 | Dev Trends · 18 Dec |  | Trends | Trending for developers this week |  | ✅ |
+| Sat 19 Dec | 08:30 | Html 28/28 | Expert | Concept | The critical rendering path | parsing HTML, render-blocking CSS, layout & paint, measuring with Lighthouse | ✅ |
+| Sat 19 Dec | 13:00 | Ai Tip 2 |  | AI tip | Paste the full error + code when asking AI to debug |  | ✅ |
+| Sat 19 Dec | 19:30 | Css 1/38 | Beginner | Lesson | Adding CSS & selectors | inline vs &lt;style&gt; vs external, rule syntax, element / class / id, grouping selectors | ✅ |
+| Sun 20 Dec | 08:30 | Css 2/38 | Beginner | Cheat sheet | CSS selectors cheat sheet | * element .class #id, A B and A &gt; B, A + B and A ~ B, [attr] [attr=value], :hover ::before | ✅ |
+| Sun 20 Dec | 13:00 | Claude Tip 2 |  | Claude tip | Give Claude examples (few-shot) for consistent output |  | ✅ |
+| Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | ✅ |
+| Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | ✅ |
 | Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse | 📝 |
 | Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | 📝 |
 | Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | 📝 |
