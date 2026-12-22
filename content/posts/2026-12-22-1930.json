@@ -1,0 +1,73 @@
+{
+  "slot": "2026-12-22-1930",
+  "kind": "trend",
+  "title": "This week in *tech*",
+  "subtitle": "A CI breach, a record kids' privacy fine and a big push for chip design.",
+  "items": [
+    {
+      "tag": "Security",
+      "headline": "Redis hacked with stolen GitHub tokens; CI secrets exposed",
+      "why": "Bad workflows printed secrets into public logs. Keep tokens narrow and limit who can run CI jobs with keys."
+    },
+    {
+      "tag": "AI",
+      "headline": "Google agrees to pay $1B over Gemini for kids under 13",
+      "why": "The FTC says parents weren't asked first. Building an app for kids? You need parental consent for their data."
+    },
+    {
+      "tag": "India IT",
+      "headline": "India opens Semicon 2.0 chip design scheme, aims for 200 firms",
+      "why": "Seed funding up to ₹15 crore. Goal: 40% of the world's chip design workforce in India by 2032."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Never hardcode API keys. Store them as GitHub Actions secrets and give each token only the access it needs."
+  },
+  "caption": "A CI breach, a record kids' privacy fine and a big push for chip design 🌐\n\n🔹 Redis said an attacker used compromised GitHub tokens on 14 Dec to push malicious workflows to its repos. One version printed CI secrets into public logs, and backup data from 26 small customer databases was accessed. Redis revoked the tokens, disabled GitHub Actions across 208 repos and says it has found no tampered releases.\n🔹 Google agreed to pay $1 billion to settle FTC charges that it turned Gemini on for children under 13 without parents' consent. The FTC calls it the largest COPPA penalty ever. The proposed order still needs a judge's approval; it requires deleting kids' Gemini data and a parent switch to turn it off.\n🔹 Minister Ashwini Vaishnaw launched the chip design pillar of Semicon 2.0 with an application portal. Targets: 200 companies in chip design and 40% of the global chip design workforce in India by 2032. Startups and MSMEs can get seed funding of up to ₹15 crore.\n\nYour task: search one of your GitHub repos for words like key, token or password. Found a secret? Move it out and rotate it. Comment 🔑 when done 👇\n\nSources: The Hacker News, CSO Online, KUTV, Dexerto, DQ India, The Week\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Specificity & the cascade",
+  "hashtags": [
+    "#technews",
+    "#cybersecurity",
+    "#learntocode",
+    "#codingforbeginners",
+    "#semiconductors"
+  ],
+  "alt_text": "Tech News, 22 Dec: This week in tech. A CI breach, a record kids' privacy fine and a big push for chip design. Three news cards. Security: Redis was hacked with stolen GitHub tokens and CI secrets were exposed; malicious workflows printed secrets into public logs, so keep tokens narrow and limit who can run CI jobs that use keys. AI: Google agrees to pay 1 billion dollars over Gemini for kids under 13; the FTC says parents weren't asked first, and apps for kids need parental consent for their data. India IT: India opens the Semicon 2.0 chip design scheme, aiming for 200 firms, with seed funding up to 15 crore rupees and a goal of 40 percent of the world's chip design workforce in India by 2032. Tip for you: never hardcode API keys; store them as GitHub Actions secrets and give each token only the access it needs.",
+  "sources": [
+    {
+      "name": "The Hacker News: Two Redis engineers' GitHub accounts used in breach",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "CSO Online: Redis breach exposes customer backups and CI/CD secrets",
+      "url": "https://csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "KUTV: Google settles with FTC for $1B over Gemini and children",
+      "url": "https://kutv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Dexerto: Google to pay $1 billion over Gemini for kids",
+      "url": "https://dexerto.com/entertainment/google-to-pay-1-billion-over-claims-it-switched-gemini-on-for-kids-without-asking-parents-3437539",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "DQ India: MeitY launches Semicon 2.0 design pillar",
+      "url": "https://dqindia.com/news/meity-launches-semicon-20-design-pillar-to-boost-indigenous-chips-12928667",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "The Week: India launches Semicon 2.0 design pillar",
+      "url": "https://www.theweek.in/news/sci-tech/2026/12/19/india-launches-semicon-2-design-pillar.html",
+      "date": "2026-12-19"
+    }
+  ],
+  "series_label": "TECH NEWS · 22 DEC",
+  "track": "Tech News",
+  "accent": "#34d399",
+  "next_up": "Tomorrow · Specificity & the cascade",
+  "level": ""
+}
