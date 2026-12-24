@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-27-1300",
+  "kind": "claude_tip",
+  "level": "",
+  "series_label": "CLAUDE TIP 3",
+  "track": "Claude",
+  "accent": "#e0875f",
+  "next_up": "Tonight · Flexbox vs Grid: when to use which",
+  "title": "Tell Claude *why*, not just what",
+  "subtitle": "A rule tells Claude what to do. The reason behind it tells Claude what you're actually trying to achieve.",
+  "points": [
+    "**Bare rules** get followed literally, and only in the cases you named",
+    "**A reason lets Claude generalise** to cases you didn't think to mention",
+    "**One line is enough**: who it's for, where it's used, or what went wrong before"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "Write the error message for a failed UPI payment.\n\nWhy: many of our users are new to smartphones and read English as a second language.\n\nSo: use simple words, no tech terms, and tell them what to do next."
+  },
+  "tip": {
+    "label": "Did you know",
+    "text": "Anthropic's docs: \"Never use ellipses\" works better as \"This is read aloud by text-to-speech, so never use ellipses.\""
+  },
+  "caption": "Claude Tip 3 🧠 Tell Claude WHY, not just WHAT, to get better answers\n\n\"Keep it short\" gets you a short answer. \"Keep it short, it's shown on a phone notification\" gets you the right answer.\n\n1️⃣ Say who it's for: \"my readers are first-year students\"\n2️⃣ Say where it's used: \"this goes in a README\", \"this is read aloud\"\n3️⃣ Say what went wrong last time: \"the last version was too formal\"\n4️⃣ Turn your NEVER rules into \"don't do X, because Y\"\n\nWith the reason, Claude can make good calls on the things you forgot to list. Anthropic's own prompting guide recommends exactly this.\n\nYour task: take a prompt you used this week, add one \"Why:\" line, and compare the two answers.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Flexbox vs Grid: when to use which",
+  "hashtags": [
+    "#claudeai",
+    "#promptengineering",
+    "#aitools",
+    "#learntocode",
+    "#anthropic"
+  ],
+  "alt_text": "Claude Tip 3: Tell Claude why, not just what. Subtitle: a rule tells Claude what to do, the reason behind it tells Claude what you are actually trying to achieve. Points: bare rules get followed literally and only in the cases you named; a reason lets Claude generalise to cases you didn't think to mention; one line is enough, saying who it's for, where it's used, or what went wrong before. An example prompt asks for the error message for a failed UPI payment, then a Why line says many users are new to smartphones and read English as a second language, and a So line asks for simple words, no tech terms, and what to do next. Did you know: Anthropic's docs say Never use ellipses works better as This is read aloud by text-to-speech, so never use ellipses."
+}

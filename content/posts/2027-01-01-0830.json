@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-01-0830",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "CSS 32/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Cascade layers (@layer)",
+  "title": "Modern layout *helpers*",
+  "subtitle": "Four one-liners that replace old hacks: fixed ratios, cropped images, snapping carousels, sticky headers.",
+  "points": [
+    "`aspect-ratio: 16 / 9` keeps the shape as the width changes",
+    "`object-fit: cover` fills the box and crops, without stretching",
+    "`scroll-snap-type` on the scroller + `scroll-snap-align` on each child"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".thumb {\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  object-fit: cover;\n}\n.gallery {\n  display: flex;\n  overflow-x: auto;\n  scroll-snap-type: x mandatory;\n}\n.gallery > * { scroll-snap-align: start; }\nthead th { position: sticky; top: 0; }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Sticky not sticking? An ancestor with `overflow: hidden` or `auto` becomes its scroll box. Remove it, or use `overflow: clip`."
+  },
+  "caption": "CSS 32/38 🧰 Modern layout helpers\n\nStill using the padding-top: 56.25% trick for video boxes? CSS has a one-liner for that now, and for three other old hacks.\n\n🔹 aspect-ratio: 16 / 9 → a box that keeps its shape at any width. Great for thumbnails, videos and avatars (1 / 1)\n🔹 object-fit: cover → the image fills the box and the extra is cropped; contain → the whole image fits, with gaps\n🔹 object-position: top → choose which part stays visible when it crops\n🔹 scroll-snap-type: x mandatory → a swipeable carousel that stops on each card, no JavaScript\n🔹 position: sticky on thead th → table headers that stay visible while long tables scroll\n🔹 Sticky sidebars: align-self: start on a grid or flex child, or it stretches and never sticks\n\nYour task: build a row of 5 cricket player cards that scrolls sideways and snaps to each card, with 1 / 1 photos that never stretch.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Cascade layers",
+  "hashtags": [
+    "#css",
+    "#frontenddevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#csslayout"
+  ],
+  "alt_text": "CSS 32 of 38, advanced lesson: Modern layout helpers. Subtitle: four one-liners that replace old hacks, fixed ratios, cropped images, snapping carousels and sticky headers. Points: aspect-ratio 16 / 9 keeps the shape as the width changes; object-fit cover fills the box and crops without stretching; scroll-snap-type goes on the scroller and scroll-snap-align on each child. Code in styles.css: a .thumb image at full width with a 16 by 9 aspect ratio and object-fit cover; a .gallery flex row that scrolls sideways with mandatory x snapping, and each child snaps at its start; table header cells set to position sticky at top 0. Common mistake: if sticky isn't sticking, an ancestor with overflow hidden or auto has become its scroll box, so remove it or use overflow clip."
+}

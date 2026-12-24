@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-31-1930",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "CSS 31/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Modern layout helpers",
+  "title": "Logical properties: *start* and end",
+  "subtitle": "Left and right flip in Arabic or Urdu. Start and end follow the text direction for you.",
+  "points": [
+    "`inline` runs with the text; `block` runs top to bottom",
+    "`margin-inline-start` is left in English, right in Urdu",
+    "`inset: 0` sets all 4 sides, but it's physical, not logical"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".card {\n  margin-block: 1rem;     /* top + bottom */\n  padding-inline: 1.5rem; /* left + right */\n  border-inline-start: 4px solid #3da9fc;\n}\n.close-btn {\n  position: absolute;\n  inset-block-start: 8px;\n  inset-inline-end: 8px;\n}"
+  },
+  "tip": {
+    "label": "Try it now",
+    "text": "In DevTools, add `dir=\"rtl\"` to `<html>`. Logical properties flip to the other side; `margin-left` stays put."
+  },
+  "caption": "CSS 31/38 ↔️ Logical properties\n\nBuilt your app in English and now it needs Urdu or Arabic? With margin-left everywhere, half your layout ends up on the wrong side.\n\n🔹 inline axis → the way text runs (left to right in English, right to left in Urdu)\n🔹 block axis → the way lines stack (top to bottom)\n🔹 margin-inline: 1rem → left and right in one line; margin-block → top and bottom\n🔹 padding-inline-start → where a line of text begins\n🔹 inset-inline-end: 8px → a close button that sits at the end, whichever way the text runs\n🔹 text-align: start → instead of left\n\nEven in English-only apps they're handy: margin-inline: auto centres a fixed-width box in one short line.\n\nYour task: replace every margin-left, padding-right and left/right in one component with logical properties, then test with dir=\"rtl\".\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Modern layout helpers",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#accessibility"
+  ],
+  "alt_text": "CSS 31 of 38, advanced lesson: Logical properties, start and end. Subtitle: left and right flip in Arabic or Urdu, while start and end follow the text direction for you. Points: inline runs with the text and block runs top to bottom; margin-inline-start is left in English and right in Urdu; inset 0 sets all four sides, but it's physical, not logical. Code in styles.css: a .card with margin-block 1rem for top and bottom, padding-inline 1.5rem for left and right and a 4px blue border at the inline start; a .close-btn positioned absolutely 8px from the block start and 8px from the inline end. Try it now: in DevTools add dir rtl to the html element, and logical properties flip to the other side while margin-left stays put."
+}

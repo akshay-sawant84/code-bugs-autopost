@@ -1,0 +1,58 @@
+{
+  "slot": "2026-12-28-0830",
+  "kind": "cheatsheet",
+  "level": "intermediate",
+  "series_label": "CSS 21/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Responsive design & media queries",
+  "title": "*Centering* cheat sheet",
+  "subtitle": "Every way to centre in CSS, and where each one goes.",
+  "table": [
+    [
+      "`place-items: center`",
+      "On a grid parent: centres the child both ways"
+    ],
+    [
+      "`justify-content:` `center`",
+      "Flex parent: centres horizontally (in a row)"
+    ],
+    [
+      "`align-items: center`",
+      "Flex parent: centres vertically (in a row)"
+    ],
+    [
+      "`margin: 0 auto`",
+      "Centres a block that has a `max-width`"
+    ],
+    [
+      "`text-align: center`",
+      "On the parent: centres text and inline items"
+    ],
+    [
+      "`margin: auto`",
+      "On a flex or grid child: centres it both ways"
+    ],
+    [
+      "`top: 50%; left: 50%`",
+      "With `position: absolute`: corner to centre"
+    ],
+    [
+      "`translate: -50% -50%`",
+      "Then back by half its own size: centred"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "Vertical centring needs height. A parent only as tall as its content has no room to centre in: add `min-height`."
+  },
+  "caption": "CSS 21/38 🎯 Centering anything cheat sheet\n\n\"How do I centre a div?\" is the most famous CSS question. Here's every answer on one card.\n\n🔹 Both ways, quickest → display: grid + place-items: center on the parent\n🔹 Flexbox → justify-content for the main axis, align-items for the cross axis\n🔹 A fixed-width box → margin: 0 auto (no flex or grid needed)\n🔹 Text → text-align: center goes on the parent, not the text\n🔹 Overlays and badges → position: absolute + top/left 50% + translate -50%\n\nPick by the parent: grid parent, flex parent, or a normal block?\n\nYour task: centre a login card on a full-screen page using only 3 lines: display: grid, place-items: center, min-height: 100vh.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Responsive design & media queries",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#csstips"
+  ],
+  "alt_text": "CSS 21 of 38, intermediate cheat sheet: Centering cheat sheet. Subtitle: every way to centre in CSS, and where each one goes. Table: place-items center, on a grid parent centres the child both ways; justify-content center, on a flex parent centres horizontally in a row; align-items center, on a flex parent centres vertically in a row; margin 0 auto, centres a block that has a max-width; text-align center, on the parent centres text and inline items; margin auto, on a flex or grid child centres it both ways; top 50% left 50%, with position absolute moves its corner to the centre; translate -50% -50%, then moves it back by half its own size so it is centred. Common mistake: vertical centring needs height, a parent only as tall as its content has no room to centre in, so add min-height."
+}

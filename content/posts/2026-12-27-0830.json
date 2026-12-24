@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-27-0830",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 19/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Tell Claude WHY, not just WHAT, to get better answers",
+  "title": "Grid areas & *auto-fit* cards",
+  "subtitle": "Name your layout like a map, and let cards wrap with no media queries.",
+  "points": [
+    "`grid-template-areas` names the layout; `grid-area` places an item",
+    "`minmax(220px, 1fr)`: at least 220px, grows to fill the row",
+    "`auto-fit` stretches cards; `auto-fill` keeps empty columns"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".page {\n  display: grid;\n  grid-template-areas:\n    \"head head\"\n    \"side main\";\n}\n.site-header { grid-area: head; }\n.cards {\n  display: grid;\n  grid-template-columns:\n    repeat(auto-fit, minmax(220px, 1fr));\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Every row in `grid-template-areas` needs the same number of cells, and each area must be a rectangle, or it's all ignored."
+  },
+  "caption": "CSS 19/38 🗺️ Grid areas & responsive grids\n\nCards that go 1 → 2 → 4 per row as the screen grows, with zero media queries? One line of Grid does it.\n\n🔹 grid-template-areas → write the layout as a picture: \"head head\" / \"side main\"\n🔹 grid-area: head → drop an element into the area called head\n🔹 . (a dot) → an empty cell in the map\n🔹 minmax(220px, 1fr) → a column is at least 220px, at most one share of free space\n🔹 repeat(auto-fit, …) → fit as many columns as the width allows, and wrap the rest\n🔹 auto-fit vs auto-fill → only differs when there are few cards: auto-fit stretches them, auto-fill leaves empty slots\n\nYour task: make 5 product cards with repeat(auto-fit, minmax(220px, 1fr)). Resize the window and watch them wrap. Then switch to auto-fill and spot the difference.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Tell Claude WHY, not just WHAT, to get better answers",
+  "hashtags": [
+    "#css",
+    "#cssgrid",
+    "#learntocode",
+    "#codingforbeginners",
+    "#responsivedesign"
+  ],
+  "alt_text": "CSS 19 of 38, intermediate lesson: Grid areas and auto-fit cards. Subtitle: name your layout like a map, and let cards wrap with no media queries. Points: grid-template-areas names the layout and grid-area places an item; minmax 220px 1fr means at least 220px and grows to fill the row; auto-fit stretches cards while auto-fill keeps empty columns. Code in styles.css: a .page grid with areas head head on the first row and side main on the second; .site-header is placed in the head area; a .cards grid uses repeat auto-fit minmax 220px 1fr. Common mistake: every row in grid-template-areas needs the same number of cells and each area must be a rectangle, or it is all ignored."
+}

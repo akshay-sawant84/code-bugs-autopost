@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-31-1300",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "CSS 30/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Logical properties",
+  "title": "Native CSS *nesting*: no Sass needed",
+  "subtitle": "Keep a component's hover, children and media queries inside one block, in plain CSS.",
+  "points": [
+    "`&` means \"the parent selector\": `&:hover` is `.card:hover`",
+    "`&:hover` is the card on hover; `& :hover` (space) is a child on hover",
+    "Media queries can nest right inside the rule they change"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".card {\n  padding: 16px;\n  & h2 { font-size: 1.25rem; }\n  &:hover { box-shadow: 0 4px 12px #0002; }\n  &.featured { border: 2px solid gold; }\n  @media (min-width: 768px) {\n    padding: 24px;\n  }\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Sass-style `&__title` doesn't work in native CSS. `&` is a whole selector, not text to glue a class name onto."
+  },
+  "caption": "CSS 30/38 🪆 Native CSS nesting\n\nWriting .card, .card h2, .card:hover and .card.featured again and again? Nest them once.\n\n🔹 & → stands for the parent selector\n🔹 &:hover, &.featured → no space = same element\n🔹 & h2 → a space = a child; in current browsers the & is optional before h2\n🔹 Nest a media query inside the rule → the breakpoint lives next to the styles it changes\n🔹 How deep is too deep? Stop at about 3 levels. Deep nesting makes long, high-specificity selectors that are hard to override\n🔹 Browser support → all major browsers since late 2023; use a build tool if you must support older ones\n\nCompared with Sass: the idea is the same, but there's no string joining like &__title or &-active.\n\nYour task: take one component from your project and rewrite its hover and media query rules as nested CSS.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Logical properties",
+  "hashtags": [
+    "#css",
+    "#frontenddevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#cssnesting"
+  ],
+  "alt_text": "CSS 30 of 38, advanced lesson: Native CSS nesting, no Sass needed. Subtitle: keep a component's hover, children and media queries inside one block, in plain CSS. Points: the ampersand means the parent selector, so &:hover is .card:hover; &:hover with no space is the card on hover, while & :hover with a space is a child on hover; media queries can nest right inside the rule they change. Code in styles.css: a .card with 16px padding containing nested rules for h2 font size, a box shadow on hover, a gold border for .featured, and a nested min-width 768px media query that raises the padding to 24px. Common mistake: Sass-style &__title doesn't work in native CSS, because & is a whole selector, not text to glue a class name onto."
+}

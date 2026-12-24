@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-02-1300",
+  "kind": "ai_tip",
+  "level": "",
+  "series_label": "AI TIP 4",
+  "track": "AI Tools",
+  "accent": "#ff5fa2",
+  "next_up": "Tonight · Tailwind CSS: how utility classes work",
+  "title": "Never paste *secrets* into AI tools",
+  "subtitle": "A key in a chat window can end up in chat history, logs or a shared link. Swap it for a placeholder.",
+  "points": [
+    "**Replace real values** with placeholders like `<PAYMENT_KEY>`",
+    "**Keep keys in `.env`**, never hard-coded in the code you paste",
+    "**Leaked one?** Revoke it and make a new key. Deleting the chat isn't enough"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "❌ const key = \"sk_live_8f3k...\";\n✅ const key = process.env.PAYMENT_KEY;\n\nPrompt:\nHere's my payment code. I replaced the\nreal key with <PAYMENT_KEY>.\nWhy does the request return 401?"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "Add `.env` to `.gitignore` and share a `.env.example` with fake values. Same rule for AI chats and GitHub."
+  },
+  "caption": "AI Tip 4 🔐 Never paste API keys or secrets into AI tools\n\nYour code works locally, fails in production, and you paste the whole config file into a chat… with the live payment key inside.\n\n1️⃣ Before you paste, search for keys, tokens, passwords and database URLs\n2️⃣ Swap each one for a placeholder: <PAYMENT_KEY>, <DB_PASSWORD>. The AI doesn't need the real value to find the bug\n3️⃣ Keep secrets in a .env file and read them with process.env or os.environ\n4️⃣ Customer data counts too: use fake names like Asha and Ravi, not real phone numbers or Aadhaar numbers\n5️⃣ Already pasted a real key? Revoke it in the provider's dashboard and create a new one\n\nWorks the same for Claude, ChatGPT, Gemini, Copilot, screenshots and Stack Overflow questions.\n\nYour task: search your projects for hard-coded keys and move every one into a .env file today.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Tailwind CSS: how utility classes work",
+  "hashtags": [
+    "#aitools",
+    "#cybersecurity",
+    "#learntocode",
+    "#programming",
+    "#devsecurity"
+  ],
+  "alt_text": "AI Tip 4: Never paste secrets into AI tools. Subtitle: a key in a chat window can end up in chat history, logs or a shared link, so swap it for a placeholder. Points: replace real values with placeholders like PAYMENT_KEY in angle brackets; keep keys in a .env file, never hard-coded in the code you paste; if you leaked one, revoke it and make a new key, because deleting the chat isn't enough. The example shows a wrong line with a hard-coded live key and a right line reading the key from process.env.PAYMENT_KEY, then a prompt that says the real key was replaced with a placeholder and asks why the request returns 401. Good to know: add .env to .gitignore and share a .env.example with fake values; the same rule applies to AI chats and GitHub."
+}
