@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-29-0830",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 24/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Transforms",
+  "title": "CSS transitions & *animations*",
+  "subtitle": "Transitions smooth a change between two states. Animations play steps on their own.",
+  "points": [
+    "`transition` animates a change of state, like on `:hover`",
+    "`@keyframes` names the steps; `animation` plays them",
+    "`ease-out` starts fast then slows; `linear` stays steady"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".btn {\n  background: #3da9fc;\n  transition: background 0.2s ease-out;\n}\n.btn:hover { background: #1d7fd1; }\n@keyframes pulse {\n  from { transform: scale(1); }\n  to { transform: scale(1.1); }\n}\n.badge {\n  animation: pulse 1s infinite alternate;\n}"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Animate `transform` and `opacity`: they stay smooth even on cheap phones. Animating `width` or `top` can stutter."
+  },
+  "caption": "CSS 24/38 ✨ Transitions & animations\n\nA button that changes colour instantly feels cheap. Add 0.2 seconds of transition and it feels polished.\n\n🔹 transition: property duration timing → put it on the normal state, not on :hover, so it animates both ways\n🔹 keyframes → name the steps with from and to, or with percentages: 0%, 50%, 100%\n🔹 animation: name duration count direction → infinite repeats, alternate plays back and forth\n🔹 Timing functions → ease (default), ease-in, ease-out, ease-in-out, linear\n🔹 Keep UI transitions short: 150–300ms feels snappy\n🔹 Respect users who get motion sick: wrap big animations in a prefers-reduced-motion: no-preference media query\n\nYour task: give a card a hover effect that lifts it with transform: translateY(-4px) and a 0.2s transition.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Transforms",
+  "hashtags": [
+    "#css",
+    "#cssanimation",
+    "#learntocode",
+    "#codingforbeginners",
+    "#webdevelopment"
+  ],
+  "alt_text": "CSS 24 of 38, intermediate lesson: CSS transitions and animations. Subtitle: transitions smooth a change between two states, animations play steps on their own. Points: transition animates a change of state, like on hover; @keyframes names the steps and animation plays them; ease-out starts fast then slows, while linear stays steady. Code in styles.css: a .btn with a blue background and a 0.2 second ease-out background transition, turning darker blue on hover; @keyframes pulse scales from 1 to 1.1; a .badge plays pulse for 1 second, infinitely, alternating back and forth. Pro tip: animate transform and opacity because they stay smooth even on cheap phones, while animating width or top can stutter."
+}

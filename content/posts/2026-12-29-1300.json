@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-29-1300",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 25/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · This week in tech",
+  "title": "CSS *transforms*: move, spin, grow",
+  "subtitle": "Move, rotate and resize an element without pushing anything else around the page.",
+  "points": [
+    "`translate()` moves, `rotate()` spins, `scale()` grows or shrinks",
+    "`transform-origin` sets the pivot point; the default is the centre",
+    "Order matters: `scale(2) translateX(10px)` moves it 20px, not 10px"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ".photo {\n  transform-origin: bottom left;\n  transition: transform 0.3s ease-out;\n}\n.photo:hover {\n  transform: scale(1.1) rotate(-3deg);\n}\n.chevron.open { transform: rotate(180deg); }"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Two `transform` lines? The second replaces the first. Write them in one: `transform: scale(1.1) rotate(-3deg)`."
+  },
+  "caption": "CSS 25/38 🌀 Transforms\n\nWant a photo to zoom on hover without the whole page jumping? That's transform.\n\n🔹 translate(x, y) → move it; translateY(-4px) lifts a card\n🔹 rotate(180deg) → flip a dropdown arrow when the menu opens\n🔹 scale(1.1) → 10% bigger; scale(0.95) → a pressed-button feel\n🔹 transform-origin → the pivot: center by default, try top right for a dropdown\n🔹 Transforms don't change layout: neighbours stay where they are\n🔹 GPU-friendly: transform and opacity animate smoothly because the browser skips re-calculating the layout\n\nBonus: modern browsers also have separate translate, rotate and scale properties, so you can change one without retyping the others.\n\nYour task: make a ⌄ arrow that rotates 180deg with a 0.2s transition when its parent gets an .open class.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, This week in tech",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cssanimation"
+  ],
+  "alt_text": "CSS 25 of 38, intermediate lesson: CSS transforms, move, spin, grow. Subtitle: move, rotate and resize an element without pushing anything else around the page. Points: translate moves, rotate spins, scale grows or shrinks; transform-origin sets the pivot point, and the default is the centre; order matters, scale 2 then translateX 10px moves it 20px, not 10px. Code in styles.css: a .photo with transform-origin bottom left and a 0.3 second ease-out transform transition, which scales to 1.1 and rotates minus 3 degrees on hover; an open chevron rotated 180 degrees. Common mistake: two transform lines means the second replaces the first, so write every function in one transform."
+}

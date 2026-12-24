@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-28-1930",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "CSS 23/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Transitions & animations",
+  "title": "*Mobile-first*: start small",
+  "subtitle": "Writing desktop CSS, then 20 overrides to undo it on phones? Flip it: style the phone first, add for bigger screens.",
+  "points": [
+    "**Base CSS is for phones**: the simplest layout, with no media query at all",
+    "**`min-width` queries add** columns, spacing and extras as the screen grows",
+    "**Test on a real phone**: device mode is a start, but real touch and speed differ"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* Base styles = phones, no query */\n.menu {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n/* Add layout as the screen grows */\n@media (min-width: 768px) {\n  .menu { flex-direction: row; }\n}"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Why mobile-first? Phones get the simplest CSS with nothing to undo, and bigger screens add layout with `min-width` queries."
+  },
+  "caption": "CSS 23/38 📲 Mobile-first design\n\nPacking a scooter first is smart: whatever fits on a scooter fits in a car. The other way round never works.\n\n🔹 Desktop-first → big layout by default, then max-width queries to squeeze it down\n🔹 Mobile-first → small layout by default, then min-width queries to open it up\n🔹 Less CSS to undo, and phones don't download rules they'll never use for layout\n🔹 Progressive enhancement → everyone gets a working page; bigger screens get extras\n🔹 Real phones → check tap targets with your thumb, and try it on mobile data\n\nThis is how Tailwind and Bootstrap work too: an unprefixed class is for all sizes, md: or -md- adds from a width upward.\n\nYour task: build a nav menu so the base CSS is a vertical menu and a min-width query turns it into a row.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Transitions & animations",
+  "hashtags": [
+    "#css",
+    "#responsivedesign",
+    "#learntocode",
+    "#codingforbeginners",
+    "#mobilefirst"
+  ],
+  "alt_text": "CSS 23 of 38, intermediate concept: Mobile-first, start small. Subtitle: writing desktop CSS, then 20 overrides to undo it on phones? Flip it, style the phone first and add for bigger screens. Points: base CSS is for phones, the simplest layout with no media query at all; min-width queries add columns, spacing and extras as the screen grows; test on a real phone, because device mode is a start but real touch and speed differ. Code in styles.css: base styles for phones with no query make .menu a flex column with an 8px gap; a media query for min-width 768px switches .menu to a row as the screen grows. Interview tip: phones get the simplest CSS with nothing to undo, and bigger screens add layout with min-width queries."
+}

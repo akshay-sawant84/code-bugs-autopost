@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-02-0830",
+  "kind": "concept",
+  "level": "advanced",
+  "series_label": "CSS 34/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Never paste API keys or secrets into AI tools",
+  "title": "BEM, utilities or *CSS Modules*?",
+  "subtitle": "In a big app, two people both write `.title` and break each other's page. Three ways to stop clashes.",
+  "points": [
+    "**BEM** names by hand: `block__element--modifier`",
+    "**Utility-first**: tiny one-job classes, combined in the HTML",
+    "**CSS Modules**: the build tool makes each class name unique per file"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* BEM: block__element--modifier */\n.card { padding: 16px; }\n.card__title { font-size: 1.25rem; }\n.card--featured { border: 2px solid gold; }\n\n/* Utility-first: one job per class */\n.p-4 { padding: 1rem; }\n.text-center { text-align: center; }\n\n/* CSS Modules: Card.module.css */\n.title { color: #3da9fc; }\n/* → renamed to a unique hashed class */"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Pick one per project and write it down. Mixing three styles is harder to read than any one of them."
+  },
+  "caption": "CSS 34/38 🏗️ CSS architecture: BEM, utility-first & CSS Modules\n\nCSS is global: every class can hit every element. Fine for one page, painful for a team of ten.\n\n1️⃣ BEM → .card, .card__title, .card--featured. No tools needed, flat low specificity, but long names and it relies on discipline\n2️⃣ Utility-first → p-4, text-center, flex. Rarely write new CSS, but the HTML gets busy. Tailwind is the popular one\n3️⃣ CSS Modules → write .title, the bundler turns it into a unique name. Clashes are impossible, but you need a build tool (Vite, Next.js)\n\nHow to pick:\n🔹 Plain HTML site or WordPress theme → BEM\n🔹 React or Next.js component app → CSS Modules or utilities\n🔹 Design system with fixed spacing and colours → utilities\n\nYour task: rename the classes of one component in your project to BEM: one block, its elements, one modifier.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Never paste API keys or secrets into AI tools",
+  "hashtags": [
+    "#css",
+    "#frontenddevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#cssarchitecture"
+  ],
+  "alt_text": "CSS 34 of 38, advanced concept: BEM, utilities or CSS Modules? Subtitle: in a big app, two people both write .title and break each other's page; three ways to stop clashes. Points: BEM names by hand as block, two underscores, element, two dashes, modifier; utility-first uses tiny one-job classes combined in the HTML; CSS Modules let the build tool make each class name unique per file. Code in styles.css: BEM classes .card, .card__title and .card--featured; utility classes .p-4 for 1rem padding and .text-center; a CSS Modules file Card.module.css with a .title class, with a comment that it is renamed to a unique hashed class. Pro tip: pick one per project and write it down, because mixing three styles is harder to read than any one of them."
+}

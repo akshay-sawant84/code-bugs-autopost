@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-27-1930",
+  "kind": "concept",
+  "level": "intermediate",
+  "series_label": "CSS 20/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Centering anything cheat sheet",
+  "title": "Flexbox vs *Grid*: which one?",
+  "subtitle": "Flexbox is a queue: items take the space they need. Grid is a seat map: rows and columns first.",
+  "points": [
+    "**Flexbox is 1D**: one row or column; content decides the sizes",
+    "**Grid is 2D**: define rows and columns, items drop into cells",
+    "**Use both**: Grid for the page, Flexbox for the parts inside"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* Grid: the page, rows AND columns */\n.page {\n  display: grid;\n  grid-template-columns: 220px 1fr;\n}\n/* Flex: one row inside the header */\n.navbar {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "Flexbox vs Grid? Flexbox lays things out in one direction, driven by content. Grid uses two, driven by the tracks you define."
+  },
+  "caption": "CSS 20/38 ⚖️ Flexbox vs Grid: when to use which\n\nStuck choosing between Flex and Grid? Ask one question: one direction, or two?\n\n🔹 One row of things (navbar, button group, tags) → Flexbox\n🔹 Rows AND columns that must line up (page layout, gallery, dashboard) → Grid\n🔹 Content-first: \"let the items decide their size\" → Flexbox\n🔹 Layout-first: \"I know the columns, fill them\" → Grid\n🔹 Real sites use both: a Grid page, with Flexbox inside the header and each card\n\nNeither one is \"better\" or \"newer\". Grid isn't replacing Flexbox; they solve different problems.\n\nYour task: open any site you like, press F12, and find one element using display: grid and one using display: flex.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Centering anything cheat sheet",
+  "hashtags": [
+    "#css",
+    "#flexbox",
+    "#cssgrid",
+    "#learntocode",
+    "#webdevelopment"
+  ],
+  "alt_text": "CSS 20 of 38, intermediate concept: Flexbox vs Grid, which one? Subtitle: Flexbox is a queue where items take the space they need, Grid is a seat map where rows and columns come first. Points: Flexbox is one-dimensional, one row or column, and content decides the sizes; Grid is two-dimensional, you define rows and columns and items drop into cells; use both, Grid for the page and Flexbox for the parts inside. Code in styles.css: a .page using display grid with a 220px column and a 1fr column, commented as rows and columns; a .navbar using display flex with space-between and centred items, commented as one row inside the header. Interview tip: Flexbox lays things out in one direction, driven by content, Grid uses two, driven by the tracks you define."
+}

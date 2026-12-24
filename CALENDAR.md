@@ -47,14 +47,14 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sun 20 Dec | 19:30 | Css 3/38 | Beginner | Lesson | Colors & backgrounds | hex / rgb / hsl, opacity vs alpha, background-image, linear & radial gradients | ✅ |
 | Mon 21 Dec | 08:30 | Css 4/38 | Beginner | Lesson | Units: px, rem, em, %, vw | absolute vs relative, rem for font sizes, em gotcha, vw/vh, % of what? | ✅ |
 | Mon 21 Dec | 13:00 | Css 5/38 | Beginner | Concept | The box model | content / padding / border / margin, box-sizing: border-box, margin collapse | ✅ |
-| Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | 📝 |
-| Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | 📝 |
-| Tue 22 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile | 📝 |
-| Tue 22 Dec | 19:30 | Tech News · 22 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 23 Dec | 08:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important | 📝 |
-| Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | 📝 |
-| Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky | 📝 |
-| Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs | 📝 |
+| Mon 21 Dec | 19:30 | Css 6/38 | Beginner | Lesson | Borders, shadows & rounded corners | border shorthand, border-radius, box-shadow, outline vs border | ✅ |
+| Tue 22 Dec | 08:30 | Css 7/38 | Beginner | Lesson | Typography | font-family stacks, font-size & weight, line-height, letter-spacing, web fonts | ✅ |
+| Tue 22 Dec | 13:00 | Css 8/38 | Beginner | Lesson | Width, height & overflow | min / max sizes, overflow: hidden / auto, text-overflow: ellipsis, 100vh on mobile | ✅ |
+| Tue 22 Dec | 19:30 | Tech News · 22 Dec |  | Trends | This week in tech |  | ✅ |
+| Wed 23 Dec | 08:30 | Css 9/38 | Intermediate | Concept | Specificity & the cascade | specificity score, source order, why to avoid !important | ✅ |
+| Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | ✅ |
+| Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky | ✅ |
+| Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs | ✅ |
 | Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible | 📝 |
 | Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker | 📝 |
 | Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap | 📝 |
@@ -63,27 +63,27 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sat 26 Dec | 08:30 | Css 17/38 | Intermediate | Lesson | CSS Grid | grid-template-columns, fr unit, repeat(), gap, placing items | 📝 |
 | Sat 26 Dec | 13:00 | Ai Tip 3 |  | AI tip | Ask AI to explain code line by line before changing it |  | 📝 |
 | Sat 26 Dec | 19:30 | Css 18/38 | Intermediate | Cheat sheet | Grid cheat sheet | grid-template-*, grid-column / grid-row, span, justify / align items, auto-flow | 📝 |
-| Sun 27 Dec | 08:30 | Css 19/38 | Intermediate | Lesson | Grid areas & responsive grids without media queries | grid-template-areas, auto-fit vs auto-fill, minmax(), card layouts |  |
-| Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  |  |
-| Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together |  |
-| Mon 28 Dec | 08:30 | Css 21/38 | Intermediate | Cheat sheet | Centering anything cheat sheet | text, block with margin auto, flex, grid place-items, absolute + transform |  |
-| Mon 28 Dec | 13:00 | Css 22/38 | Intermediate | Lesson | Responsive design & media queries | viewport meta, @media (min-width), breakpoints, fluid images |  |
-| Mon 28 Dec | 19:30 | Css 23/38 | Intermediate | Concept | Mobile-first design | why start small, min-width queries, progressive enhancement, testing on real phones |  |
-| Tue 29 Dec | 08:30 | Css 24/38 | Intermediate | Lesson | Transitions & animations | transition, @keyframes, animation shorthand, timing functions |  |
-| Tue 29 Dec | 13:00 | Css 25/38 | Intermediate | Lesson | Transforms | translate, rotate, scale, transform-origin, GPU-friendly animation |  |
+| Sun 27 Dec | 08:30 | Css 19/38 | Intermediate | Lesson | Grid areas & responsive grids without media queries | grid-template-areas, auto-fit vs auto-fill, minmax(), card layouts | 📝 |
+| Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  | 📝 |
+| Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together | 📝 |
+| Mon 28 Dec | 08:30 | Css 21/38 | Intermediate | Cheat sheet | Centering anything cheat sheet | text, block with margin auto, flex, grid place-items, absolute + transform | 📝 |
+| Mon 28 Dec | 13:00 | Css 22/38 | Intermediate | Lesson | Responsive design & media queries | viewport meta, @media (min-width), breakpoints, fluid images | 📝 |
+| Mon 28 Dec | 19:30 | Css 23/38 | Intermediate | Concept | Mobile-first design | why start small, min-width queries, progressive enhancement, testing on real phones | 📝 |
+| Tue 29 Dec | 08:30 | Css 24/38 | Intermediate | Lesson | Transitions & animations | transition, @keyframes, animation shorthand, timing functions | 📝 |
+| Tue 29 Dec | 13:00 | Css 25/38 | Intermediate | Lesson | Transforms | translate, rotate, scale, transform-origin, GPU-friendly animation | 📝 |
 | Tue 29 Dec | 19:30 | Tech News · 29 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 30 Dec | 08:30 | Css 26/38 | Intermediate | Lesson | CSS variables & dark mode | --custom-properties, var() with fallback, prefers-color-scheme, theme toggles |  |
-| Wed 30 Dec | 13:00 | Css 27/38 | Advanced | Lesson | Fluid sizing with clamp(), min() & max() | fluid font sizes, clamp(min, preferred, max), min() & max(), fewer media queries |  |
-| Wed 30 Dec | 19:30 | Css 28/38 | Advanced | Lesson | Container queries | container-type, @container, components that adapt, vs media queries |  |
-| Thu 31 Dec | 08:30 | Css 29/38 | Advanced | Lesson | Modern selectors: :has(), :is(), :where() | :has() as a parent selector, :is() grouping, :where() zero specificity, real use cases |  |
-| Thu 31 Dec | 13:00 | Css 30/38 | Advanced | Lesson | Native CSS nesting | & selector, nesting media queries, how deep is too deep, browser support |  |
-| Thu 31 Dec | 19:30 | Css 31/38 | Advanced | Lesson | Logical properties | margin-inline / padding-block, inset, right-to-left languages, why they matter |  |
-| Fri 01 Jan | 08:30 | Css 32/38 | Advanced | Lesson | Modern layout helpers | aspect-ratio, object-fit, scroll-snap, position: sticky patterns |  |
-| Fri 01 Jan | 13:00 | Css 33/38 | Advanced | Concept | Cascade layers (@layer) | the specificity wars, @layer order, taming third-party CSS, layer + reset pattern |  |
+| Wed 30 Dec | 08:30 | Css 26/38 | Intermediate | Lesson | CSS variables & dark mode | --custom-properties, var() with fallback, prefers-color-scheme, theme toggles | 📝 |
+| Wed 30 Dec | 13:00 | Css 27/38 | Advanced | Lesson | Fluid sizing with clamp(), min() & max() | fluid font sizes, clamp(min, preferred, max), min() & max(), fewer media queries | 📝 |
+| Wed 30 Dec | 19:30 | Css 28/38 | Advanced | Lesson | Container queries | container-type, @container, components that adapt, vs media queries | 📝 |
+| Thu 31 Dec | 08:30 | Css 29/38 | Advanced | Lesson | Modern selectors: :has(), :is(), :where() | :has() as a parent selector, :is() grouping, :where() zero specificity, real use cases | 📝 |
+| Thu 31 Dec | 13:00 | Css 30/38 | Advanced | Lesson | Native CSS nesting | & selector, nesting media queries, how deep is too deep, browser support | 📝 |
+| Thu 31 Dec | 19:30 | Css 31/38 | Advanced | Lesson | Logical properties | margin-inline / padding-block, inset, right-to-left languages, why they matter | 📝 |
+| Fri 01 Jan | 08:30 | Css 32/38 | Advanced | Lesson | Modern layout helpers | aspect-ratio, object-fit, scroll-snap, position: sticky patterns | 📝 |
+| Fri 01 Jan | 13:00 | Css 33/38 | Advanced | Concept | Cascade layers (@layer) | the specificity wars, @layer order, taming third-party CSS, layer + reset pattern | 📝 |
 | Fri 01 Jan | 19:30 | Dev Trends · 01 Jan |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 02 Jan | 08:30 | Css 34/38 | Advanced | Concept | CSS architecture: BEM, utility-first & CSS Modules | naming conventions, utility classes, scoped CSS, picking one |  |
-| Sat 02 Jan | 13:00 | Ai Tip 4 |  | AI tip | Never paste API keys or secrets into AI tools |  |  |
-| Sat 02 Jan | 19:30 | Css 35/38 | Advanced | Concept | Tailwind CSS: how utility classes work | utility-first idea, config & theme, responsive prefixes, pros & cons |  |
+| Sat 02 Jan | 08:30 | Css 34/38 | Advanced | Concept | CSS architecture: BEM, utility-first & CSS Modules | naming conventions, utility classes, scoped CSS, picking one | 📝 |
+| Sat 02 Jan | 13:00 | Ai Tip 4 |  | AI tip | Never paste API keys or secrets into AI tools |  | 📝 |
+| Sat 02 Jan | 19:30 | Css 35/38 | Advanced | Concept | Tailwind CSS: how utility classes work | utility-first idea, config & theme, responsive prefixes, pros & cons | 📝 |
 | Sun 03 Jan | 08:30 | Css 36/38 | Advanced | Lesson | Accessible CSS | :focus-visible, contrast, prefers-reduced-motion, visually-hidden text |  |
 | Sun 03 Jan | 13:00 | Claude Tip 4 |  | Claude tip | Say what to do instead of what not to do |  |  |
 | Sun 03 Jan | 19:30 | Css 37/38 | Expert | Concept | Reflow vs repaint: CSS performance | layout, paint, composite, properties that trigger layout, will-change, measuring in DevTools |  |

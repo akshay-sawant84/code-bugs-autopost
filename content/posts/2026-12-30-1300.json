@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-30-1300",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "CSS 27/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Container queries",
+  "title": "*Fluid* sizing: clamp, min & max",
+  "subtitle": "Text and spacing that grow smoothly with the screen, inside limits you set. No breakpoint jumps.",
+  "points": [
+    "`clamp(min, preferred, max)` never goes below min or above max",
+    "`min()` picks the smaller value, so it acts like a **maximum**",
+    "`max()` picks the bigger value, so it acts like a **minimum**"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "h1 {\n  /* 1.75rem → grows with screen → 3rem */\n  font-size: clamp(1.75rem, 1rem + 3vw, 3rem);\n}\n.container {\n  /* full width minus 2rem, max 70rem */\n  width: min(100% - 2rem, 70rem);\n  margin: 0 auto;\n}\n.card {\n  padding: max(1rem, 3vw);\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`font-size: 5vw` ignores the user's text size and zoom. Mix in rem, like `1rem + 3vw`, so text still scales."
+  },
+  "caption": "CSS 27/38 📏 clamp(), min() & max()\n\nThree media queries just to grow a heading? One clamp() line does it smoothly.\n\n🔹 clamp(1.75rem, 1rem + 3vw, 3rem) → small on phones, big on laptops, never outside the limits\n🔹 The middle value is the \"preferred\" size: usually rem + vw\n🔹 min(100% - 2rem, 70rem) → a container with side gaps on phones that stops at 70rem\n🔹 max(1rem, 3vw) → padding that grows but never gets tighter than 1rem\n🔹 Math works inside them without calc(): 100% - 2rem is fine\n🔹 Fewer breakpoints → less CSS and no sudden jumps between sizes\n\nWatch out: min() and max() feel backwards at first. min() sets the ceiling, max() sets the floor.\n\nYour task: replace a heading's media queries with one clamp() and drag the browser window to watch it grow.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Container queries",
+  "hashtags": [
+    "#css",
+    "#responsivedesign",
+    "#learntocode",
+    "#100daysofcode",
+    "#frontenddevelopment"
+  ],
+  "alt_text": "CSS 27 of 38, advanced lesson: Fluid sizing with clamp, min and max. Subtitle: text and spacing that grow smoothly with the screen, inside limits you set, with no breakpoint jumps. Points: clamp with min, preferred and max never goes below min or above max; min() picks the smaller value, so it acts like a maximum; max() picks the bigger value, so it acts like a minimum. Code in styles.css: an h1 with font-size clamp(1.75rem, 1rem + 3vw, 3rem), growing with the screen between 1.75rem and 3rem; a .container with width min(100% - 2rem, 70rem) centred with auto margins; a .card with padding max(1rem, 3vw). Common mistake: font-size 5vw ignores the user's text size and zoom, so mix in rem like 1rem + 3vw."
+}

@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-02-1930",
+  "kind": "concept",
+  "level": "advanced",
+  "series_label": "CSS 35/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · Accessible CSS",
+  "title": "*Tailwind CSS*: how utility classes work",
+  "subtitle": "Tailwind scans your files for class names and generates only the CSS you actually use.",
+  "points": [
+    "Each class does one job: `px-4` is padding-inline, `rounded-lg` is a radius",
+    "`@theme` variables create classes: `--color-brand` gives `bg-brand`",
+    "Mobile-first prefixes: `md:px-6` applies from 768px up"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "app.css",
+    "snippet": "/* Tailwind v4: config lives in CSS */\n@import \"tailwindcss\";\n@theme {\n  --color-brand: #3da9fc;\n}\n/* HTML: <button class=\"bg-brand px-4\n   rounded-lg md:px-6 hover:opacity-90\"> */"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`bg-${color}-500` never works: Tailwind reads files as plain text. Write full names like `bg-red-500` in a map."
+  },
+  "caption": "CSS 35/38 💨 Tailwind CSS: how utility classes work\n\nAfter BEM and CSS Modules, here's the utility-first approach most new React and Next.js projects pick.\n\n🔹 How it works → a build step scans your files for class names and writes CSS only for the ones it finds\n🔹 Tailwind v4 → one import line in your CSS; the theme is set in a CSS theme block instead of a JS config\n🔹 --color-brand → bg-brand, text-brand, border-brand all appear\n🔹 Prefixes → md:, lg: for breakpoints (mobile-first), hover:, focus: for states, dark: for dark mode\n\n✅ Pros: no naming, no unused CSS, consistent spacing and colours, fast to build UI\n⚠️ Cons: long class lists, a new vocabulary to learn, and you still need to know real CSS to debug it\n\nYour task: rebuild yesterday's BEM card with Tailwind classes, then compare which one you'd rather maintain.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Accessible CSS",
+  "hashtags": [
+    "#tailwindcss",
+    "#css",
+    "#learntocode",
+    "#100daysofcode",
+    "#frontenddevelopment"
+  ],
+  "alt_text": "CSS 35 of 38, advanced concept: Tailwind CSS, how utility classes work. Subtitle: Tailwind scans your files for class names and generates only the CSS you actually use. Points: each class does one job, px-4 is inline padding and rounded-lg is a border radius; @theme variables create classes, so --color-brand gives bg-brand; mobile-first prefixes like md:px-6 apply from 768 pixels up. Code in app.css: a Tailwind v4 setup that imports tailwindcss and defines a theme with a brand colour 3da9fc, then a comment showing an HTML button with classes bg-brand, px-4, rounded-lg, md:px-6 and hover:opacity-90. Common mistake: bg-${color}-500 never works because Tailwind reads files as plain text, so write full class names like bg-red-500 in a map."
+}

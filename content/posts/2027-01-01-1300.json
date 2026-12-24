@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-01-1300",
+  "kind": "concept",
+  "level": "advanced",
+  "series_label": "CSS 33/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tonight · Trending for developers this week",
+  "title": "Cascade *layers*: end the specificity wars",
+  "subtitle": "Like floors in a building: a higher floor always wins, however strong the selector on a lower one.",
+  "points": [
+    "The first `@layer a, b, c;` line sets the order: later layers win",
+    "Layer order beats specificity: `.btn` in a later layer beats `#app .btn`",
+    "CSS outside any layer beats every layer"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "@layer reset, vendor, components;\n@import url(\"ui-kit.css\") layer(vendor);\n\n@layer reset {\n  * { margin: 0; box-sizing: border-box; }\n}\n@layer components {\n  /* beats ui-kit's #app .btn */\n  .btn { background: #3da9fc; }\n}"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "`!important` flips layer order: an important rule in an **earlier** layer beats one in a later layer."
+  },
+  "caption": "CSS 33/38 🏢 Cascade layers\n\nA UI library's ID-based button selector keeps beating your .btn, so you add !important… and the arms race begins. Layers end it.\n\n🔹 A layer order line (reset, vendor, components) → one line at the top decides who wins: the last layer listed\n🔹 Inside a layer, specificity works as usual; between layers, only the order matters\n🔹 Import with layer(vendor) → put third-party CSS in a low layer so your styles win without hacks\n🔹 Imports must come before your other rules, but after the layer order line\n🔹 Unlayered CSS beats all layers, so wrap your own code in a layer too if a vendor stays unlayered\n🔹 Common pattern: reset → vendor → base → components → utilities\n\nSupported in all major browsers since 2022.\n\nYour task: put a CSS reset in a reset layer and check in DevTools that your component styles override it without a single !important.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#cssarchitecture"
+  ],
+  "alt_text": "CSS 33 of 38, advanced concept: Cascade layers, end the specificity wars. Subtitle: like floors in a building, a higher floor always wins however strong the selector on a lower one. Points: the first @layer line listing a, b, c sets the order and later layers win; layer order beats specificity, so .btn in a later layer beats #app .btn; CSS outside any layer beats every layer. Code in styles.css: declares layers reset, vendor and components; imports ui-kit.css into the vendor layer; the reset layer removes margins and sets border-box on everything; the components layer gives .btn a blue background, with a comment that it beats the ui-kit's #app .btn. Interview tip: important flips layer order, so an important rule in an earlier layer beats one in a later layer."
+}

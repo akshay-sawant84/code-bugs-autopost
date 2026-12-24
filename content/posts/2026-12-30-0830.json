@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-30-0830",
+  "kind": "lesson",
+  "level": "intermediate",
+  "series_label": "CSS 26/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Fluid sizing with clamp(), min() & max()",
+  "title": "CSS variables & *dark mode*",
+  "subtitle": "Name your colours once, then swap the whole theme by changing a few variables.",
+  "points": [
+    "`--bg: #fff` defines a variable; `var(--bg)` reads it",
+    "`var(--accent, blue)` uses `blue` only if `--accent` isn't set",
+    "`prefers-color-scheme: dark` follows the phone's or laptop's dark mode"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": ":root { --bg: #ffffff; --text: #1a1a2e; }\n@media (prefers-color-scheme: dark) {\n  :root { --bg: #121212; --text: #eeeeee; }\n}\n[data-theme=\"dark\"] {\n  --bg: #121212; --text: #eeeeee;\n}\nbody {\n  background: var(--bg);\n  color: var(--text, black);\n}"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Add `color-scheme: light dark` to `:root`, so form inputs and scrollbars switch with your theme too."
+  },
+  "caption": "CSS 26/38 🌙 CSS variables & dark mode\n\nChanging your brand colour in 40 places? Write it once as a variable and change it in one.\n\n🔹 Custom properties start with two dashes: --bg, --text, --radius\n🔹 Put them on :root so every element can use them\n🔹 var(--text, black) → the fallback is used only when --text isn't defined\n🔹 Variables are inherited and can be overridden: set --bg inside .card and only that card changes\n🔹 prefers-color-scheme: dark → match the user's system setting automatically\n🔹 Theme toggle → one line of JS: document.documentElement.dataset.theme = 'dark'\n\nVariable names are case-sensitive: --Bg and --bg are two different variables.\n\nYour task: give a page --bg and --text variables, then add a button that switches data-theme on the html element.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Fluid sizing with clamp(), min() & max()",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#darkmode"
+  ],
+  "alt_text": "CSS 26 of 38, intermediate lesson: CSS variables and dark mode. Subtitle: name your colours once, then swap the whole theme by changing a few variables. Points: --bg defines a variable and var(--bg) reads it; var(--accent, blue) uses blue only if --accent isn't set; prefers-color-scheme dark follows the device's dark mode. Code in styles.css: :root sets --bg to white and --text to dark navy; a prefers-color-scheme dark media query sets them to near-black and light grey; a data-theme dark attribute selector does the same for a manual toggle; body uses var(--bg) for the background and var(--text, black) for the text colour. Pro tip: add color-scheme light dark to :root so form inputs and scrollbars switch with your theme too."
+}

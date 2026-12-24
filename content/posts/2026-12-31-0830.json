@@ -1,0 +1,34 @@
+{
+  "slot": "2026-12-31-0830",
+  "kind": "lesson",
+  "level": "advanced",
+  "series_label": "CSS 29/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · Native CSS nesting",
+  "title": "Modern selectors: *:has*, :is & :where",
+  "subtitle": "Style a parent by what's inside it, and group selectors without fighting specificity.",
+  "points": [
+    "`:has()` picks a parent by what's inside it",
+    "`:is()` groups selectors, with the **highest** specificity inside",
+    "`:where()` groups too, with **zero** specificity: easy to override"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* Card that contains an image */\n.card:has(img) { padding: 0; }\n/* Highlight the picked plan */\n.plan:has(input:checked) {\n  border-color: #3da9fc;\n}\n/* Group: h1, h2 or h3 on hover */\n:is(h1, h2, h3):hover { color: #3da9fc; }\n/* Zero specificity: easy to override */\n:where(ul, ol) { padding-left: 1.25rem; }"
+  },
+  "tip": {
+    "label": "Interview tip",
+    "text": "`:is()` vs `:where()`? Same matching. `:is()` takes its most specific argument's weight; `:where()` is always 0."
+  },
+  "caption": "CSS 29/38 🎯 :has(), :is() and :where()\n\nFor years CSS couldn't style a parent based on its child. You needed JavaScript. Not any more.\n\n🔹 .card:has(img) → cards that contain an image\n🔹 .plan:has(input:checked) → highlight the pricing card whose radio is picked, no JS\n🔹 form:has(:invalid) → style a whole form while something in it is invalid\n🔹 :is(h1, h2, h3) → shorter than writing three selectors\n🔹 :where() → zero specificity, which is why modern CSS resets use it\n🔹 Both :is() and :where() are forgiving: one invalid selector in the list doesn't break the whole rule\n\n:has() works in all major browsers since late 2023.\n\nYour task: build three radio \"plan\" cards (Basic, Pro, Team) and give the checked one a blue border using only :has().\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Native CSS nesting",
+  "hashtags": [
+    "#css",
+    "#webdevelopment",
+    "#learntocode",
+    "#100daysofcode",
+    "#cssselectors"
+  ],
+  "alt_text": "CSS 29 of 38, advanced lesson: Modern selectors :has, :is and :where. Subtitle: style a parent by what's inside it, and group selectors without fighting specificity. Points: :has() picks a parent by what's inside it; :is() groups selectors, with the highest specificity inside; :where() groups too, with zero specificity, so it's easy to override. Code in styles.css: .card:has(img) removes padding from cards with an image; .plan:has(input:checked) gives the picked plan a blue border; :is(h1, h2, h3):hover turns those headings blue on hover; :where(ul, ol) sets left padding with zero specificity. Interview tip: :is() and :where() match the same elements, but :is() takes its most specific argument's weight and :where() is always zero."
+}
