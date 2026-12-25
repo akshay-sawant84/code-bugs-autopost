@@ -1,0 +1,68 @@
+{
+  "slot": "2026-12-25-1930",
+  "kind": "trend",
+  "title": "Trending for *devs* this week",
+  "subtitle": "A faster all-in-one runtime, a new open AI model and a record Linux release.",
+  "items": [
+    {
+      "tag": "Tools",
+      "headline": "Bun 1.5 adds a native compiler, type checker, linter and formatter",
+      "why": "`bun check`, `bun lint` and `bun fmt` are built in. Heads-up: `Bun.serve()` now defaults to production."
+    },
+    {
+      "tag": "Open source",
+      "headline": "Meta ships Muse Glimmer 1.5, a 30B open model (Apache 2.0)",
+      "why": "It runs offline, and 4-bit weights fit one 24 GB GPU. Ollama added it a day later."
+    },
+    {
+      "tag": "Linux",
+      "headline": "Linux 7.4 is out after a record merge window of ~20,000 commits",
+      "why": "AMD GPUs get HDMI 2.1 by default, and ext4 gets an opt-in faster path for large writes."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Try a local AI model this week: install Ollama and run a small model on your laptop. No API key, no per-prompt cost."
+  },
+  "caption": "A new all-in-one runtime, an open AI model and a record Linux release 🛠️\n\n🔹 Bun 1.5 shipped on 18 December. It can compile TypeScript and JavaScript to machine code ahead of time, and adds a built-in type checker (bun check), linter (bun lint) and formatter (bun fmt). Breaking changes: Bun.serve() and bun build now default to production, and async assertions in bun test need an await. Upgrade with bun upgrade.\n🔹 Meta released Muse Glimmer 1.5 on 18 December: a 30-billion-parameter multimodal model under the Apache 2.0 license. It handles coding and agent tasks, takes image and video input and can run offline. 4-bit weights fit on a single 24 GB GPU, and Ollama added it on 19 December.\n🔹 Linux 7.4 is out after the biggest merge window in the kernel's history, with almost 20,000 commits. AMD GPUs get HDMI 2.1 by default, and ext4 gets an opt-in faster path for large writes.\n\nYour task: install Ollama, run any small model and ask it to explain one line of code you wrote this week. Comment 🤖 when done 👇\n\nSources: Bun Blog, Meta AI Research, Ollama on GitHub, It's FOSS, OMG! Ubuntu\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, CSS Grid",
+  "hashtags": [
+    "#bunjs",
+    "#opensource",
+    "#learntocode",
+    "#codingforbeginners",
+    "#linux"
+  ],
+  "alt_text": "Dev Trends, 25 Dec: Trending for devs this week. A faster all-in-one runtime, a new open AI model and a record Linux release. Three cards. Tools: Bun 1.5 adds a native compiler, type checker, linter and formatter; bun check, bun lint and bun fmt are built in, and Bun.serve() now defaults to production. Open source: Meta ships Muse Glimmer 1.5, a 30 billion parameter open model under Apache 2.0; it runs offline, 4-bit weights fit one 24 GB GPU, and Ollama added it a day later. Linux: Linux 7.4 is out after a record merge window of about 20,000 commits; AMD GPUs get HDMI 2.1 by default, and ext4 gets an opt-in faster path for large writes. Tip for you: try a local AI model this week by installing Ollama and running a small model on your laptop, with no API key and no per-prompt cost.",
+  "sources": [
+    {
+      "name": "Bun Blog: Bun 1.5",
+      "url": "https://bun.com/blog/bun-v1.5",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Meta AI Research: Muse Glimmer 1.5",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Ollama on GitHub: Release v0.40.25 (adds muse-glimmer-1.5)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "It's FOSS: Linux Kernel 7.4 ships with HDMI 2.1 on by default",
+      "url": "https://itsfoss.com/news/linux-kernel-7-4-release/",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "OMG! Ubuntu: Linux 7.4 kernel features",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features",
+      "date": "2026-12-22"
+    }
+  ],
+  "series_label": "DEV TRENDS · 25 DEC",
+  "track": "Dev Trends",
+  "accent": "#fbbf24",
+  "next_up": "Tomorrow · CSS Grid",
+  "level": ""
+}
