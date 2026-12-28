@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-03-1300",
+  "kind": "claude_tip",
+  "level": "",
+  "series_label": "CLAUDE TIP 4",
+  "track": "Claude",
+  "accent": "#e0875f",
+  "next_up": "Tonight · Reflow vs repaint: CSS performance",
+  "title": "Tell Claude what *to do*, not what not to",
+  "subtitle": "\"Don't\" only names what you don't want. Describe the result you do want, and Claude has a clear target.",
+  "points": [
+    "**\"Don't use markdown\"** → \"Write in smoothly flowing prose paragraphs\"",
+    "**\"Don't make it long\"** → \"Answer in 3 short sentences\"",
+    "**Keep \"never\"** for hard limits, and add the reason why"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "❌ Don't use jargon. Don't make it long.\n   Don't use bullet points.\n\n✅ Explain this error to a first-year\n   student in 3 short sentences of plain\n   prose. End with the one command they\n   should run to fix it."
+  },
+  "tip": {
+    "label": "Did you know",
+    "text": "Anthropic's prompting guide gives this as its first tip for controlling format: tell Claude what to do instead of what not to do."
+  },
+  "caption": "Claude Tip 4 🎯 Say what to do instead of what not to do\n\n\"Don't be boring\" tells Claude what to avoid, not what to write. Swap every \"don't\" for the thing you actually want.\n\n1️⃣ \"Don't use markdown\" → \"Write in smoothly flowing prose paragraphs\"\n2️⃣ \"Don't be so long\" → \"Answer in 3 short sentences\"\n3️⃣ \"Don't use jargon\" → \"Explain it to a first-year student\"\n4️⃣ \"Don't change other files\" → \"Only edit login.js\"\n\nA positive instruction gives Claude a target to hit. A list of don'ts leaves it guessing what's left.\n\nStill need a hard rule? Keep it, and add the reason, like last week's tip: \"Never print real emails, this output goes into a public demo.\"\n\nYour task: find one \"don't\" in a prompt you saved and rewrite it as a \"do\".\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Reflow vs repaint: CSS performance",
+  "hashtags": [
+    "#claudeai",
+    "#promptengineering",
+    "#aitools",
+    "#learntocode",
+    "#anthropic"
+  ],
+  "alt_text": "Claude Tip 4: Tell Claude what to do, not what not to. Subtitle: don't only names what you don't want; describe the result you do want, and Claude has a clear target. Points: instead of don't use markdown, say write in smoothly flowing prose paragraphs; instead of don't make it long, say answer in 3 short sentences; keep never for hard limits and add the reason why. The example prompt shows a weak version marked with a cross: don't use jargon, don't make it long, don't use bullet points. Then a better version marked with a tick: explain this error to a first-year student in 3 short sentences of plain prose, ending with the one command they should run to fix it. Did you know: Anthropic's prompting guide gives this as its first tip for controlling format."
+}

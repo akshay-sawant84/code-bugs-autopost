@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-04-1300",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 1/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tonight · let, const & var",
+  "title": "What is *JavaScript*, and where it runs",
+  "subtitle": "HTML is the structure, CSS is the look, JavaScript is the behaviour.",
+  "points": [
+    "**Browsers** run it on web pages; **Node.js** runs it on a computer or server",
+    "`<script src=\"app.js\" defer>` loads it without blocking the page",
+    "`console.log()` prints a value: your first debugging tool"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "// app.js: the same file runs in both places\nconst name = \"Asha\";\nconsole.log(\"Hello,\", name);\n// → Hello, Asha\n\nconst inBrowser = typeof window === \"object\";\nconsole.log(\"In a browser?\", inBrowser);\n// → false in Node, true in a browser"
+  },
+  "tip": {
+    "label": "Try it now",
+    "text": "Open any page, press F12 (Cmd+Option+J on a Mac) and pick the Console tab. Type `2 + 3` and press Enter."
+  },
+  "caption": "JavaScript 1/69 🚀 What is JavaScript & where it runs\n\nNew track! After HTML and CSS, it's time to make pages actually do things.\n\n🔹 HTML = the structure, CSS = the look, JavaScript = the behaviour\n🔹 In the browser → buttons, forms, menus, live cricket scores without a reload\n🔹 In Node.js → servers, APIs and command-line tools, with the same language\n🔹 Add it to a page with a script tag and the defer attribute, so the HTML loads first\n🔹 console.log() prints anything to the console. You'll use it every single day\n\nRun the code two ways:\n1️⃣ Save it as app.js and run: node app.js\n2️⃣ Paste it into the browser console (F12) and see the last line change\n\nYour task: print your name and your favourite snack with console.log, then run it in Node and in the browser.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, let, const & var",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#nodejs"
+  ],
+  "alt_text": "JavaScript 1 of 69, beginner lesson: What is JavaScript, and where it runs. Subtitle: HTML is the structure, CSS is the look, JavaScript is the behaviour. Points: browsers run it on web pages and Node.js runs it on a computer or server; a script tag with src app.js and the defer attribute loads it without blocking the page; console.log prints a value, your first debugging tool. Code in app.js: a constant name set to Asha is printed as Hello, Asha; a check whether typeof window is object prints false in Node and true in a browser. Try it now: open any page, press F12, or Cmd Option J on a Mac, pick the Console tab, type 2 plus 3 and press Enter."
+}

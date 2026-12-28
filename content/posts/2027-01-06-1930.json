@@ -1,0 +1,34 @@
+{
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "level": "beginner",
+  "slot": "2027-01-06-1930",
+  "kind": "lesson",
+  "series_label": "JAVASCRIPT 7/69",
+  "next_up": "Tomorrow · Conditionals & loops",
+  "title": "Numbers & *Math* in JavaScript",
+  "subtitle": "One `number` type for whole numbers and decimals, plus a few traps with money and input.",
+  "points": [
+    "`0.1 + 0.2` isn't exactly 0.3: decimals are stored in binary",
+    "`Number(\"42px\")` is `NaN`; `parseInt(\"42px\")` reads digits until it hits text",
+    "`toFixed(2)` rounds for display and returns a **string**"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "console.log(7 / 2);            // → 3.5\nconst sum = 0.1 + 0.2;\nconsole.log(sum);  // → 0.30000000000000004\nconsole.log(sum.toFixed(2));   // → \"0.30\"\nconsole.log(Number(\"42\"));     // → 42\nconsole.log(Number(\"42px\"));   // → NaN\nconsole.log(parseInt(\"42px\")); // → 42\nconsole.log(Math.round(4.5));  // → 5\nconst roll = Math.random() * 6;\nconst dice = Math.floor(roll) + 1;\nconsole.log(dice);             // → 1 to 6"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "For money, count in paise: `1999` instead of `19.99`. Whole numbers add up exactly; divide by 100 only to display."
+  },
+  "caption": "JavaScript 7/69 🔢 Numbers & Math\n\nWhy does 0.1 + 0.2 print 0.30000000000000004? It's not a JavaScript bug: most languages do it.\n\n🔹 One number type for 7 and 3.5 alike\n🔹 Decimals are stored in binary, so some (like 0.1) are tiny approximations\n🔹 toFixed(2) → a rounded string for showing prices\n🔹 Number(\"42\") converts strictly: any extra text gives NaN (Not a Number)\n🔹 parseInt(\"42px\") is forgiving: it reads digits from the start\n🔹 Math.round, Math.floor, Math.ceil round to whole numbers\n🔹 Math.random() gives 0 up to (not including) 1. Times 6, floor, plus 1 → a dice roll\n\nYour task: write code that rolls two dice and prints their total.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Conditionals & loops",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 7 of 69, beginner lesson: Numbers and Math in JavaScript. Subtitle: one number type for whole numbers and decimals, plus a few traps with money and input. Points: 0.1 + 0.2 isn't exactly 0.3 because decimals are stored in binary; Number of \"42px\" is NaN while parseInt of \"42px\" reads digits until it hits text; toFixed(2) rounds for display and returns a string. Code in app.js: 7 / 2 prints 3.5; sum = 0.1 + 0.2 prints 0.30000000000000004; sum.toFixed(2) gives \"0.30\"; Number(\"42\") is 42, Number(\"42px\") is NaN, parseInt(\"42px\") is 42; Math.round(4.5) is 5; Math.floor of Math.random() times 6, plus 1, gives a dice roll from 1 to 6. Pro tip: for money, count in paise, 1999 instead of 19.99, because whole numbers add up exactly; divide by 100 only to display."
+}

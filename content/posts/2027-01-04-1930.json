@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-04-1930",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 2/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tomorrow · Data types & typeof",
+  "title": "*let*, const & var",
+  "subtitle": "Three ways to make a variable. Use `const` by default, `let` when it changes, and skip `var`.",
+  "points": [
+    "`const`: the name can't be pointed at a new value",
+    "`let`: for values that change, like a counter or a score",
+    "`var` ignores `{ }` blocks and leaks out, so modern code avoids it"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const team = [\"Asha\", \"Ravi\"];\nteam.push(\"Meera\");   // ✅ changing it: fine\n// team = [];         // ❌ TypeError\n\nlet score = 10;\nscore = 12;           // ✅ let can change\n\nif (true) { var leaky = 1; let safe = 2; }\nconsole.log(leaky);   // → 1 (var leaks out)\n// console.log(safe); // ❌ ReferenceError"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Thinking `const` freezes things. You can still `push` to a const array; it only stops `team = ...`."
+  },
+  "caption": "JavaScript 2/69 📦 let, const & var\n\nA variable is a labelled box for a value. JavaScript gives you three keywords to make one.\n\n1️⃣ const → the default. The name always points to the same value\n2️⃣ let → when the value must change: a counter, a running total, a score\n3️⃣ var → the old way. It ignores { } blocks, so a var inside an if leaks out. Use let or const instead\n\nReassign vs mutate:\n🔹 team = [] reassigns: not allowed with const\n🔹 team.push(\"Meera\") changes the array itself: allowed\n\nNaming rules:\n🔹 Start with a letter, _ or $, never a number\n🔹 camelCase: totalPrice, userName\n🔹 Case-sensitive: score and Score are different\n🔹 No reserved words like let, class or return\n\nYour task: make a const for your city and a let for today's cups of chai, then add one to the chai count.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Data types & typeof",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 2 of 69, beginner lesson: let, const and var. Subtitle: three ways to make a variable; use const by default, let when it changes, and skip var. Points: const means the name can't be pointed at a new value; let is for values that change, like a counter or a score; var ignores curly-brace blocks and leaks out, so modern code avoids it. Code in app.js: a const array team with Asha and Ravi gets Meera pushed in, which is fine; reassigning team to an empty array would be a TypeError. A let score changes from 10 to 12. Inside an if block, var leaky and let safe are declared; printing leaky outside gives 1 because var leaks out, while printing safe would be a ReferenceError. Common mistake: thinking const freezes things, but you can still push to a const array; it only stops reassigning it."
+}

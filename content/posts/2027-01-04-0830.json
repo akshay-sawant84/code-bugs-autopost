@@ -1,0 +1,50 @@
+{
+  "slot": "2027-01-04-0830",
+  "kind": "concept",
+  "level": "expert",
+  "series_label": "CSS 38/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Later today · What is JavaScript & where it runs",
+  "title": "How the browser *renders* a page",
+  "subtitle": "From HTML text to pixels in six steps. Every slow page is slow at one of them.",
+  "table": [
+    [
+      "1. HTML → DOM",
+      "Tags become a tree of nodes JS can change"
+    ],
+    [
+      "2. CSS → CSSOM",
+      "Styles become rules. CSS blocks rendering"
+    ],
+    [
+      "3. Render tree",
+      "Visible nodes only: `display: none` is out"
+    ],
+    [
+      "4. Layout",
+      "Size and position of every box"
+    ],
+    [
+      "5. Paint",
+      "Fill in text, colours, shadows, images"
+    ],
+    [
+      "6. Composite",
+      "Stack the layers and show the frame"
+    ]
+  ],
+  "tip": {
+    "label": "Interview tip",
+    "text": "\"What happens when you type a URL?\" After DNS and HTTP comes this: DOM, CSSOM, render tree, layout, paint, composite."
+  },
+  "caption": "CSS 38/38 🖥️ How the browser renders a page (the critical rendering path)\n\nThe last CSS post ties everything together: what the browser does with your files.\n\n1️⃣ HTML is parsed into the DOM, a tree of nodes\n2️⃣ CSS is parsed into the CSSOM. The browser waits for it before the first paint, so huge stylesheets delay everything\n3️⃣ DOM + CSSOM make the render tree. Elements with display: none aren't in it; visibility: hidden ones are, they just take empty space\n4️⃣ Layout works out every box's size and position\n5️⃣ Paint fills in the pixels\n6️⃣ Composite stacks layers on screen. transform and opacity changes can often skip straight here\n\n🔹 Change the DOM or a size with JavaScript → steps 4–6 can run again\n🔹 A plain script tag stops HTML parsing. That's why defer exists\n\nThat's CSS done ✅ JavaScript starts next, and it plugs straight into step 1.\n\nYour task: in Chrome DevTools, open the Performance panel, reload, and find the Layout and Paint entries.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, What is JavaScript & where it runs",
+  "hashtags": [
+    "#webdevelopment",
+    "#css",
+    "#webperformance",
+    "#learntocode",
+    "#frontenddevelopment"
+  ],
+  "alt_text": "CSS 38 of 38, expert concept: How the browser renders a page. Subtitle: from HTML text to pixels in six steps, and every slow page is slow at one of them. A table lists the steps: 1, HTML becomes the DOM, a tree of nodes JavaScript can change; 2, CSS becomes the CSSOM, and CSS blocks rendering; 3, the render tree keeps visible nodes only, so display none is out; 4, layout works out the size and position of every box; 5, paint fills in text, colours, shadows and images; 6, composite stacks the layers and shows the frame. Interview tip: for what happens when you type a URL, after DNS and HTTP comes DOM, CSSOM, render tree, layout, paint, composite."
+}

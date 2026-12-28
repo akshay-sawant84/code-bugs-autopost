@@ -1,0 +1,58 @@
+{
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "level": "beginner",
+  "slot": "2027-01-06-1300",
+  "kind": "cheatsheet",
+  "series_label": "JAVASCRIPT 6/69",
+  "next_up": "Tonight · Numbers & Math",
+  "title": "*String methods* cheat sheet",
+  "subtitle": "The string methods you'll use every week, with `s = \"chai\"`.",
+  "table": [
+    [
+      "`s.at(-1)`",
+      "Last character → `\"i\"` (`s.length` → 4)"
+    ],
+    [
+      "`s.includes(\"ai\")`",
+      "`true` if the text appears anywhere in `s`"
+    ],
+    [
+      "`s.startsWith(\"ch\")`",
+      "`true` if `s` begins with it (`endsWith` for the end)"
+    ],
+    [
+      "`s.slice(1, 3)`",
+      "Index 1 up to, not including, 3 → `\"ha\"`"
+    ],
+    [
+      "`s.substring(1, 3)`",
+      "Same as slice, but negative numbers count as 0"
+    ],
+    [
+      "`s.split(\",\")`",
+      "Text → array of parts. `arr.join(\", \")` goes back"
+    ],
+    [
+      "`s.padStart(3, \"0\")`",
+      "Pads to length 3: `\"7\"` → `\"007\"`"
+    ],
+    [
+      "`s.replaceAll(x, y)`",
+      "Swap every `x` for `y`. `replace()` swaps only the first"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "Calling `input.trim()` and moving on. Strings never change in place: save it, `const clean = input.trim()`."
+  },
+  "caption": "JavaScript 6/69 📋 String methods cheat sheet\n\nCleaning a form input, checking an email, formatting an order ID: this sheet covers most of it.\n\n🔹 length and at(-1): size and the last character\n🔹 includes / startsWith / endsWith: yes-or-no checks\n🔹 slice(start, end): cut out a part. The end index is not included\n🔹 split and join: turn \"Asha,Ravi\" into an array and back\n🔹 trim: removes the spaces users type by accident\n🔹 padStart(3, \"0\"): 7 → 007 for order numbers and times\n🔹 replaceAll: change every match, not just the first\n\nRemember: every one of these returns a new value. The original string stays the same.\n\nYour task: turn \"  ravi kumar  \" into \"RAVI-KUMAR\" using trim, toUpperCase and replaceAll.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Numbers & Math",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jscheatsheet"
+  ],
+  "alt_text": "JavaScript 6 of 69, beginner cheat sheet: String methods, using s equals chai. Table rows: s.at(-1) gives the last character, i, and s.length gives the count, 4; s.includes(\"ai\") is true if the text appears anywhere; s.startsWith(\"ch\") is true if s begins with it, and endsWith checks the end; s.slice(1, 3) goes from index 1 up to but not including 3, giving ha; s.substring(1, 3) is the same as slice, but negative numbers count as 0; s.split with a comma turns text into an array of parts and arr.join goes back; s.padStart(3, \"0\") pads to length 3, turning 7 into 007; s.replaceAll(x, y) swaps every x for y, while replace swaps only the first. Common mistake: calling input.trim() and moving on; strings never change in place, so save the result, const clean = input.trim()."
+}

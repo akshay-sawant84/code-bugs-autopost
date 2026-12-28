@@ -1,0 +1,34 @@
+{
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "level": "beginner",
+  "slot": "2027-01-06-0830",
+  "kind": "lesson",
+  "series_label": "JAVASCRIPT 5/69",
+  "next_up": "Later today · String methods cheat sheet",
+  "title": "Strings & *template literals*",
+  "subtitle": "Text in JavaScript is a string. Backticks let you drop values right into it.",
+  "points": [
+    "`\"double\"` and `'single'` quotes work the same: pick one and stay consistent",
+    "Backticks + `${ }` put any value or expression inside the text",
+    "Strings can't be changed: methods like `toUpperCase()` return a new one"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const name = \"Asha\";\nconst cups = 2;\nconsole.log(`${name} had ${cups + 1} chai`);\n// → Asha had 3 chai\n\nconst bill = `Item: Chai\nQty: ${cups}`;\nconsole.log(bill); // → 2 lines, no \\n needed\n\nconst word = \"chai\";\nconst loud = word.toUpperCase();\nconsole.log(word, loud); // → chai CHAI"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "Stop joining with `+`. Instead of `\"Hi \" + name + \"!\"`, put `${name}` inside backticks: no more missing spaces."
+  },
+  "caption": "JavaScript 5/69 🧵 Strings & template literals\n\nNames, messages, URLs, receipts: most of what an app shows is text.\n\n🔹 \"Asha\" and 'Asha' are the same string. Just be consistent\n🔹 Backticks make a template literal: `Hi ${name}` puts the value straight in\n🔹 Anything goes inside ${ }: maths, function calls, even a ternary\n🔹 Backtick strings can span many lines, no \\n needed\n🔹 Strings are immutable: word.toUpperCase() gives a new string and word stays \"chai\"\n\nYour task: with const item = \"samosa\" and const price = 15, print \"2 samosa cost ₹30\" using one template literal.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, String methods cheat sheet",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 5 of 69, beginner lesson: Strings and template literals. Subtitle: text in JavaScript is a string, and backticks let you drop values right into it. Points: double and single quotes work the same, so pick one and stay consistent; backticks with dollar curly braces put any value or expression inside the text; strings can't be changed, so methods like toUpperCase return a new one. Code in app.js: with name Asha and cups 2, a template literal prints Asha had 3 chai; a backtick string over two lines, Item: Chai and Qty: 2, prints on two lines with no backslash n needed; toUpperCase on the word chai gives CHAI while the original word stays chai. Pro tip: stop joining strings with plus; instead of \"Hi \" + name + \"!\", put ${name} inside backticks, so there are no more missing spaces."
+}
