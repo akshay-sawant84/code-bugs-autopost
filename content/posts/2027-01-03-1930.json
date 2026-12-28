@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-03-1930",
+  "kind": "concept",
+  "level": "expert",
+  "series_label": "CSS 37/38",
+  "track": "CSS",
+  "accent": "#3da9fc",
+  "next_up": "Tomorrow · How the browser renders a page",
+  "title": "Reflow vs *repaint*: why some CSS is slow",
+  "subtitle": "Animating `left` redoes layout and paint every frame. `transform` can skip both.",
+  "points": [
+    "**Layout** (`width`, `left`, `margin`): move furniture, the whole room shifts",
+    "**Paint** (`color`, `box-shadow`): repaint one wall, nothing moves",
+    "**Composite** (`transform`, `opacity`): slide a framed photo"
+  ],
+  "code": {
+    "lang": "css",
+    "file": "styles.css",
+    "snippet": "/* ❌ animates left: layout every frame */\n.menu { left: -300px; transition: left 0.3s; }\n.menu.open { left: 0; }\n\n/* ✅ animates transform: composite only */\n.panel {\n  transform: translateX(-300px);\n  transition: transform 0.3s;\n}\n.panel.open { transform: none; }"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "`will-change: transform` promotes an element to its own layer early. Use it on a few elements only: each layer costs GPU memory."
+  },
+  "caption": "CSS 37/38 ⚡ Reflow vs repaint: CSS performance\n\nYour side drawer stutters on a budget Android phone but is smooth on your laptop? Check which property you animate.\n\nEvery change goes through up to 3 steps:\n1️⃣ Layout (reflow) → sizes and positions. Changing width, left, margin or font-size can move everything around it\n2️⃣ Paint → pixels. color, background and box-shadow repaint, but nothing moves\n3️⃣ Composite → layers stacked by the GPU. transform and opacity can often skip straight here\n\n🔹 To animate movement, use transform: translate(), not left or top\n🔹 Layout thrashing: reading offsetHeight right after changing a style forces a layout immediately. Batch your reads, then your writes\n🔹 Measure, don't guess: Chrome DevTools → Performance panel to record, Rendering → Paint flashing to see what repaints\n\nYour task: record your site's menu animation in the Performance panel and look for purple Layout blocks.\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, How the browser renders a page",
+  "hashtags": [
+    "#css",
+    "#webperformance",
+    "#frontenddevelopment",
+    "#learntocode",
+    "#100daysofcode"
+  ],
+  "alt_text": "CSS 37 of 38, expert concept: Reflow vs repaint, why some CSS is slow. Subtitle: animating left redoes layout and paint every frame, while transform can skip both. Points: layout properties like width, left and margin are like moving furniture, the whole room shifts; paint properties like color and box-shadow are like repainting one wall, nothing moves; composite properties transform and opacity are like sliding a framed photo. Code in styles.css: a wrong version, a menu that starts at left minus 300 pixels and transitions left, causing layout on every frame, with an open class setting left to 0; a right version, a panel that starts at translateX minus 300 pixels and transitions transform, with an open class setting transform to none, so only compositing runs. Pro tip: will-change: transform promotes an element to its own layer early, so use it on a few elements only because each layer costs GPU memory."
+}

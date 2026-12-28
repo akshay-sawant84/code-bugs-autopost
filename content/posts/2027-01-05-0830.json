@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-05-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 3/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Later today · Operators",
+  "title": "Data types & *typeof*",
+  "subtitle": "Every value in JavaScript has a type. `typeof` tells you which one, with a couple of surprises.",
+  "points": [
+    "7 primitives: string, number, bigint, boolean, undefined, null, symbol. The rest are objects",
+    "`undefined` = no value yet. `null` = empty on purpose",
+    "`typeof null` gives `\"object\"`: an old bug kept so websites don't break"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "console.log(typeof \"chai\");     // → string\nconsole.log(typeof 42);         // → number\nconsole.log(typeof true);       // → boolean\nconsole.log(typeof 10n);        // → bigint\nconsole.log(typeof Symbol());   // → symbol\nlet order;\nconsole.log(typeof order);      // → undefined\nconsole.log(typeof null);       // → object 🐛\nconsole.log(typeof [1, 2]);     // → object\nconsole.log(Array.isArray([])); // → true"
+  },
+  "tip": {
+    "label": "Pro tip",
+    "text": "`typeof` can't tell null or arrays from objects. Check with `value === null` and `Array.isArray(value)`."
+  },
+  "caption": "JavaScript 3/69 🧩 Data types & typeof\n\nIs it text? A number? Nothing at all? Knowing the type of a value saves hours of confused debugging.\n\nThe 7 primitives:\n🔹 string \"chai\", number 42 or 3.5, boolean true/false\n🔹 undefined (no value yet), null (empty on purpose)\n🔹 bigint 10n for huge whole numbers, symbol for unique keys\nEverything else (arrays, functions, objects) is an object.\n\nnull vs undefined:\n1️⃣ let order; → order is undefined, nothing assigned yet\n2️⃣ order = null; → you're saying \"no order\", on purpose\n\ntypeof quirks:\n⚠️ typeof null → \"object\" (a bug from JavaScript's first version, never fixed)\n⚠️ typeof [1, 2] → \"object\" (arrays are objects)\n⚠️ typeof function → \"function\"\n\nYour task: guess the typeof of \"42\", 42 and [] , then check in the console.\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Operators",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 3 of 69, beginner lesson: Data types and typeof. Subtitle: every value in JavaScript has a type, and typeof tells you which one, with a couple of surprises. Points: there are 7 primitives, string, number, bigint, boolean, undefined, null and symbol, and the rest are objects; undefined means no value yet and null means empty on purpose; typeof null gives object, an old bug kept so websites don't break. Code in app.js prints typeof for several values: chai is string, 42 is number, true is boolean, 10n is bigint, Symbol() is symbol, an unassigned let order is undefined, null is object, marked with a bug emoji, the array 1, 2 is object, and Array.isArray of an empty array is true. Pro tip: typeof can't tell null or arrays from objects, so check with value === null and Array.isArray."
+}

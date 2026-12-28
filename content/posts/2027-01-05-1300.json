@@ -1,0 +1,34 @@
+{
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "level": "beginner",
+  "slot": "2027-01-05-1300",
+  "kind": "lesson",
+  "series_label": "JAVASCRIPT 4/69",
+  "next_up": "Tonight · This week in tech",
+  "title": "JavaScript *operators* in one snippet",
+  "subtitle": "Operators do the maths, compare values and combine true/false checks.",
+  "points": [
+    "`+ - * /` do maths, `%` gives the remainder, `**` is a power",
+    "`===` and `!==` compare value **and** type: always use these, not `==`",
+    "`&&` = both true, `||` = at least one, `!` flips true and false"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const price = 120, qty = 3;\nconsole.log(price * qty);      // → 360\nconsole.log(17 % 5, 2 ** 3);   // → 2 8\nconsole.log(5 === \"5\", 5 < 9); // → false true\n\nconst age = 19, paid = false;\nconsole.log(age >= 18 && paid); // → false\nconsole.log(age >= 18 || paid); // → true\nlet total = 100;\ntotal += 20;  // total = total + 20\nconsole.log(total, 2 + 3 * 4); // → 120 14"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "`=` assigns, `===` compares. `if (score = 10)` sets score to 10 instead of checking it."
+  },
+  "caption": "JavaScript 4/69 ➗ Operators\n\nAdding up a bill, checking if someone is 18+, keeping a score: it's all operators.\n\n1️⃣ Arithmetic: + - * / for maths, % for the remainder (17 % 5 → 2), ** for powers (2 ** 3 → 8)\n2️⃣ Comparison: < > <= >= and === / !== give true or false. Stick to === (more on == soon)\n3️⃣ Logical: && needs both sides true, || needs one, ! flips the value\n4️⃣ Shortcuts: total += 20 means total = total + 20. Also -=, *=, and ++ to add 1\n5️⃣ Precedence: * and / run before + and -, so 2 + 3 * 4 is 14. Add brackets when in doubt: (2 + 3) * 4 → 20\n\nYour task: is 2027 a leap year? Write year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0) and run it.\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, This week in tech",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 4 of 69, beginner lesson: JavaScript operators in one snippet. Subtitle: operators do the maths, compare values and combine true or false checks. Points: plus, minus, times and divide do maths, percent gives the remainder and double star is a power; triple equals and not-double-equals compare value and type, so always use these instead of double equals; double ampersand means both true, double pipe means at least one, and exclamation mark flips true and false. Code in app.js: price 120 times quantity 3 prints 360; 17 % 5 is 2 and 2 ** 3 is 8; 5 === \"5\" is false and 5 < 9 is true; with age 19 and paid false, age >= 18 && paid is false and age >= 18 || paid is true; total starts at 100, total += 20 makes it 120, and 2 + 3 * 4 is 14. Common mistake: a single equals sign assigns and triple equals compares, so if score = 10 sets score instead of checking it."
+}

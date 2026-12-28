@@ -55,18 +55,18 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 23 Dec | 13:00 | Css 10/38 | Intermediate | Concept | Inheritance: inherit, initial & unset | which properties inherit, inherit, initial, unset & revert | ✅ |
 | Wed 23 Dec | 19:30 | Css 11/38 | Intermediate | Lesson | Display & position | block / inline / inline-block / none, relative & absolute, fixed & sticky | ✅ |
 | Thu 24 Dec | 08:30 | Css 12/38 | Intermediate | Concept | z-index & stacking context | why z-index 9999 fails, what creates a stacking context, fixing overlap bugs | ✅ |
-| Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible | 📝 |
-| Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker | 📝 |
-| Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap | 📝 |
-| Fri 25 Dec | 13:00 | Css 16/38 | Intermediate | Cheat sheet | Flexbox cheat sheet | flex-direction, justify-content, align-items / align-content, flex: grow shrink basis, order & align-self | 📝 |
-| Fri 25 Dec | 19:30 | Dev Trends · 25 Dec |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 26 Dec | 08:30 | Css 17/38 | Intermediate | Lesson | CSS Grid | grid-template-columns, fr unit, repeat(), gap, placing items | 📝 |
-| Sat 26 Dec | 13:00 | Ai Tip 3 |  | AI tip | Ask AI to explain code line by line before changing it |  | 📝 |
-| Sat 26 Dec | 19:30 | Css 18/38 | Intermediate | Cheat sheet | Grid cheat sheet | grid-template-*, grid-column / grid-row, span, justify / align items, auto-flow | 📝 |
-| Sun 27 Dec | 08:30 | Css 19/38 | Intermediate | Lesson | Grid areas & responsive grids without media queries | grid-template-areas, auto-fit vs auto-fill, minmax(), card layouts | 📝 |
-| Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  | 📝 |
-| Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together | 📝 |
-| Mon 28 Dec | 08:30 | Css 21/38 | Intermediate | Cheat sheet | Centering anything cheat sheet | text, block with margin auto, flex, grid place-items, absolute + transform | 📝 |
+| Thu 24 Dec | 13:00 | Css 13/38 | Intermediate | Cheat sheet | Pseudo-classes cheat sheet | :hover :focus :active, :first-child :last-child, :nth-child(), :not(), :checked :disabled :focus-visible | ✅ |
+| Thu 24 Dec | 19:30 | Css 14/38 | Intermediate | Lesson | Pseudo-elements | ::before & ::after, content property, ::placeholder, ::selection, ::marker | ✅ |
+| Fri 25 Dec | 08:30 | Css 15/38 | Intermediate | Lesson | Flexbox | flex container vs items, justify-content, align-items, gap & flex-wrap | ✅ |
+| Fri 25 Dec | 13:00 | Css 16/38 | Intermediate | Cheat sheet | Flexbox cheat sheet | flex-direction, justify-content, align-items / align-content, flex: grow shrink basis, order & align-self | ✅ |
+| Fri 25 Dec | 19:30 | Dev Trends · 25 Dec |  | Trends | Trending for developers this week |  | ✅ |
+| Sat 26 Dec | 08:30 | Css 17/38 | Intermediate | Lesson | CSS Grid | grid-template-columns, fr unit, repeat(), gap, placing items | ✅ |
+| Sat 26 Dec | 13:00 | Ai Tip 3 |  | AI tip | Ask AI to explain code line by line before changing it |  | ✅ |
+| Sat 26 Dec | 19:30 | Css 18/38 | Intermediate | Cheat sheet | Grid cheat sheet | grid-template-*, grid-column / grid-row, span, justify / align items, auto-flow | ✅ |
+| Sun 27 Dec | 08:30 | Css 19/38 | Intermediate | Lesson | Grid areas & responsive grids without media queries | grid-template-areas, auto-fit vs auto-fill, minmax(), card layouts | ✅ |
+| Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  | ✅ |
+| Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together | ✅ |
+| Mon 28 Dec | 08:30 | Css 21/38 | Intermediate | Cheat sheet | Centering anything cheat sheet | text, block with margin auto, flex, grid place-items, absolute + transform | ✅ |
 | Mon 28 Dec | 13:00 | Css 22/38 | Intermediate | Lesson | Responsive design & media queries | viewport meta, @media (min-width), breakpoints, fluid images | 📝 |
 | Mon 28 Dec | 19:30 | Css 23/38 | Intermediate | Concept | Mobile-first design | why start small, min-width queries, progressive enhancement, testing on real phones | 📝 |
 | Tue 29 Dec | 08:30 | Css 24/38 | Intermediate | Lesson | Transitions & animations | transition, @keyframes, animation shorthand, timing functions | 📝 |
@@ -84,18 +84,18 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sat 02 Jan | 08:30 | Css 34/38 | Advanced | Concept | CSS architecture: BEM, utility-first & CSS Modules | naming conventions, utility classes, scoped CSS, picking one | 📝 |
 | Sat 02 Jan | 13:00 | Ai Tip 4 |  | AI tip | Never paste API keys or secrets into AI tools |  | 📝 |
 | Sat 02 Jan | 19:30 | Css 35/38 | Advanced | Concept | Tailwind CSS: how utility classes work | utility-first idea, config & theme, responsive prefixes, pros & cons | 📝 |
-| Sun 03 Jan | 08:30 | Css 36/38 | Advanced | Lesson | Accessible CSS | :focus-visible, contrast, prefers-reduced-motion, visually-hidden text |  |
-| Sun 03 Jan | 13:00 | Claude Tip 4 |  | Claude tip | Say what to do instead of what not to do |  |  |
-| Sun 03 Jan | 19:30 | Css 37/38 | Expert | Concept | Reflow vs repaint: CSS performance | layout, paint, composite, properties that trigger layout, will-change, measuring in DevTools |  |
-| Mon 04 Jan | 08:30 | Css 38/38 | Expert | Concept | How the browser renders a page | DOM + CSSOM = render tree, layout, paint, compositing layers |  |
-| Mon 04 Jan | 13:00 | Javascript 1/69 | Beginner | Lesson | What is JavaScript & where it runs | browser vs Node, &lt;script defer&gt;, console.log & DevTools |  |
-| Mon 04 Jan | 19:30 | Javascript 2/69 | Beginner | Lesson | let, const & var | block scope, reassign vs mutate, why var is avoided, naming rules |  |
-| Tue 05 Jan | 08:30 | Javascript 3/69 | Beginner | Lesson | Data types & typeof | 7 primitives + object, null vs undefined, typeof quirks |  |
-| Tue 05 Jan | 13:00 | Javascript 4/69 | Beginner | Lesson | Operators | arithmetic, comparison, logical && \|\| !, assignment shortcuts, precedence |  |
+| Sun 03 Jan | 08:30 | Css 36/38 | Advanced | Lesson | Accessible CSS | :focus-visible, contrast, prefers-reduced-motion, visually-hidden text | 📝 |
+| Sun 03 Jan | 13:00 | Claude Tip 4 |  | Claude tip | Say what to do instead of what not to do |  | 📝 |
+| Sun 03 Jan | 19:30 | Css 37/38 | Expert | Concept | Reflow vs repaint: CSS performance | layout, paint, composite, properties that trigger layout, will-change, measuring in DevTools | 📝 |
+| Mon 04 Jan | 08:30 | Css 38/38 | Expert | Concept | How the browser renders a page | DOM + CSSOM = render tree, layout, paint, compositing layers | 📝 |
+| Mon 04 Jan | 13:00 | Javascript 1/69 | Beginner | Lesson | What is JavaScript & where it runs | browser vs Node, &lt;script defer&gt;, console.log & DevTools | 📝 |
+| Mon 04 Jan | 19:30 | Javascript 2/69 | Beginner | Lesson | let, const & var | block scope, reassign vs mutate, why var is avoided, naming rules | 📝 |
+| Tue 05 Jan | 08:30 | Javascript 3/69 | Beginner | Lesson | Data types & typeof | 7 primitives + object, null vs undefined, typeof quirks | 📝 |
+| Tue 05 Jan | 13:00 | Javascript 4/69 | Beginner | Lesson | Operators | arithmetic, comparison, logical && \|\| !, assignment shortcuts, precedence | 📝 |
 | Tue 05 Jan | 19:30 | Tech News · 05 Jan |  | Trends | This week in tech |  | 📡 |
-| Wed 06 Jan | 08:30 | Javascript 5/69 | Beginner | Lesson | Strings & template literals | quotes vs backticks, ${} interpolation, multi-line strings, immutability |  |
-| Wed 06 Jan | 13:00 | Javascript 6/69 | Beginner | Cheat sheet | String methods cheat sheet | length / at(), includes / startsWith, slice / substring, split / join, trim / padStart / replaceAll |  |
-| Wed 06 Jan | 19:30 | Javascript 7/69 | Beginner | Lesson | Numbers & Math | integers & floats, 0.1 + 0.2, parseInt / Number, toFixed, Math.round / random |  |
+| Wed 06 Jan | 08:30 | Javascript 5/69 | Beginner | Lesson | Strings & template literals | quotes vs backticks, ${} interpolation, multi-line strings, immutability | 📝 |
+| Wed 06 Jan | 13:00 | Javascript 6/69 | Beginner | Cheat sheet | String methods cheat sheet | length / at(), includes / startsWith, slice / substring, split / join, trim / padStart / replaceAll | 📝 |
+| Wed 06 Jan | 19:30 | Javascript 7/69 | Beginner | Lesson | Numbers & Math | integers & floats, 0.1 + 0.2, parseInt / Number, toFixed, Math.round / random | 📝 |
 | Thu 07 Jan | 08:30 | Javascript 8/69 | Beginner | Lesson | Conditionals & loops | if / else & ternary, switch, for, while, for...of, break & continue |  |
 | Thu 07 Jan | 13:00 | Javascript 9/69 | Beginner | Lesson | Functions & arrow functions | declaration vs expression, default params, arrow syntax, return |  |
 | Thu 07 Jan | 19:30 | Javascript 10/69 | Beginner | Lesson | Array basics | creating arrays, index & length, push / pop / shift / unshift, slice vs splice |  |
