@@ -1,0 +1,27 @@
+{
+  "slot": "start-here",
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "START HERE",
+  "track": "Roadmap",
+  "accent": "#22d3ee",
+  "next_up": "Daily · 08:30, 13:00 and 19:30 IST",
+  "title": "Start here: the *roadmap*",
+  "subtitle": "One free course, 421 posts, 3 a day, in order, like a cheat-sheet book. Save this and start at HTML 1.",
+  "table": [
+    ["HTML, CSS", "Pages that look right on a phone (66)"],
+    ["JS, TypeScript", "Make them interactive, with types (87)"],
+    ["React, Next.js", "Real apps, the way companies build (61)"],
+    ["Git, Node.js", "Teamwork, servers and APIs (45)"],
+    ["SQL, PostgreSQL", "Store data properly, write real SQL (49)"],
+    ["Python, FastAPI", "Scripts, automation, backend APIs (73)"],
+    ["DevOps, Design", "Ship it, scale it, pass the interview (40)"]
+  ],
+  "tip": {
+    "label": "Try it now",
+    "text": "Every post has one tested example. Type it yourself, change one line, see what breaks. That is the whole method."
+  },
+  "caption": "Want to learn to code but every roadmap is 40 hours of video? This one is 421 posts, 2 minutes each, in order.\n\nHow this account works:\n1️⃣ Every post teaches one idea with one example that was actually run before posting\n2️⃣ Every track goes beginner → intermediate → advanced → expert\n3️⃣ Posts come at 08:30, 13:00 and 19:30 IST, every day, so you can follow along like a course\n4️⃣ Tue and Fri evenings: what happened in tech this week. Weekends: AI and Claude tips\n\nThe roadmap:\nHTML → CSS → JavaScript → TypeScript → React → Next.js → Git → Node.js → Databases → PostgreSQL → Python → FastAPI → DevOps → System Design\n\nWhere are you right now? Comment the track you are on and I will point you to the first post for it.\n\n💾 Save this for later\n👉 Follow @code_bugs: daily, the next lesson in the course",
+  "hashtags": ["#learntocode", "#codingforbeginners", "#webdevelopment", "#100daysofcode", "#codingroadmap"],
+  "alt_text": "Roadmap post from code_bugs titled Start here: the roadmap. A table of seven rows lists the tracks in order with what each teaches and how many posts it has: HTML and CSS, 66 posts; JavaScript and TypeScript, 87; React and Next.js, 61; Git and Node.js, 45; SQL and PostgreSQL, 49; Python and FastAPI, 73; DevOps and System Design, 40. A tip says every post has one tested example: type it yourself, change one line, see what breaks."
+}

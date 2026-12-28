@@ -343,13 +343,93 @@ class PublishTests(Base):
         cfg = common.load_config()
         z = common.tz(cfg)
         at = lambda t: datetime.fromisoformat(t).replace(tzinfo=z)
-        # the first trend slot (19:30) isn't written: alert in the first 20 minutes only
-        tday = first_trend().date
+        # a trend slot (19:30) whose post isn't written: alert in the first 20 minutes only.
+        # The real post for that slot exists once it has been written, so remove the copy in the
+        # temp posts dir to recreate "not written".
+        trend = first_trend()
+        tday = trend.date
+        (self.tmp / "posts" / f"{trend.slot_id}.json").unlink(missing_ok=True)
         self.assertTrue(publish.due_slot(cfg, at(f"{tday} 19:33"))[2])
         self.assertFalse(publish.due_slot(cfg, at(f"{tday} 19:53"))[2])
         # a written post that never went out: alert once, right after max_delay
         self.assertTrue(publish.due_slot(cfg, at(f"{day(0)} 11:03"))[2])
         self.assertFalse(publish.due_slot(cfg, at(f"{day(0)} 11:23"))[2])
+
+
+class FakeGraphWithInsights(FakeInstagram):
+    """FakeInstagram plus the account fields and per-post insights that scripts/insights.py reads."""
+
+    def __init__(self, insights=True):
+        super().__init__()
+        self.insights = insights
+        self.media = [
+            {"id": "m1", "caption": "CSS 1/38", "permalink": "https://instagram.com/p/m1", "timestamp": "2026-12-19T14:00:00+0000",
+             "media_type": "IMAGE", "like_count": 3, "comments_count": 1},
+            {"id": "m2", "caption": "Album", "permalink": "https://instagram.com/p/m2", "timestamp": "2026-12-20T03:00:00+0000",
+             "media_type": "CAROUSEL_ALBUM", "like_count": 9, "comments_count": 0},
+        ]
+
+    def request(self, method, url, params=None, data=None, timeout=None):
+        path = url.split("/v25.0/")[1]
+        self.calls.append((method, path))
+        if path == "1784" and method == "GET":
+            return FakeResp({"username": "code_bugs", "followers_count": 4, "follows_count": 82, "media_count": 63})
+        if path.endswith("/insights"):
+            if not self.insights:
+                return FakeResp({"error": {"message": "(#10) Permission missing", "code": 10}}, 400)
+            return FakeResp({"data": [{"name": "reach", "values": [{"value": 120}]},
+                                      {"name": "saved", "values": [{"value": 6}]},
+                                      {"name": "follows", "values": [{"value": 2}]}]})
+        return super().request(method, url, params, data, timeout)
+
+
+class InsightsTests(Base):
+    def setUp(self):
+        super().setUp()
+        import insights
+        self.insights = insights
+        self.ledger.write_text(json.dumps({"2026-12-19-1930": {"media_id": "m1", "permalink": "x"}}))
+        os.environ["IG_USER_ID"] = "1784"
+
+    def collect(self, fake):
+        cfg = common.load_config()
+        with mock.patch.object(publish.requests, "request", fake.request):
+            return self.insights.collect(publish.IG(cfg), limit=10)
+
+    def test_collect_joins_ledger_and_skips_album_insights(self):
+        fake = FakeGraphWithInsights()
+        account, rows, note = self.collect(fake)
+        self.assertEqual(account["followers_count"], 4)
+        self.assertEqual(note, "")
+        self.assertEqual(rows[0]["slot"], "2026-12-19-1930")                 # joined through the ledger
+        self.assertEqual((rows[0]["reach"], rows[0]["saved"], rows[0]["follows"]), (120, 6, 2))
+        self.assertEqual(rows[1]["media_type"], "CAROUSEL_ALBUM")
+        self.assertIsNone(rows[1]["reach"])                                  # albums: likes/comments only
+        self.assertEqual(sum(1 for c in fake.calls if c[1].endswith("/insights")), 1)
+
+    def test_missing_permission_degrades_to_likes(self):
+        fake = FakeGraphWithInsights(insights=False)
+        account, rows, note = self.collect(fake)
+        self.assertIn("instagram_manage_insights", note)
+        self.assertEqual(rows[0]["like_count"], 3)
+        self.assertIsNone(rows[0]["reach"])
+        self.assertEqual(sum(1 for c in fake.calls if c[1].endswith("/insights")), 1)   # asked once, not per post
+
+    def test_summarize_and_csv(self):
+        fake = FakeGraphWithInsights()
+        account, rows, note = self.collect(fake)
+        stats = self.insights.summarize(rows)
+        self.assertEqual(stats["posts"], 2)
+        self.assertEqual(stats["avg_likes"], 6.0)
+        self.assertEqual(stats["save_rate_pct"], 5.0)                        # 6 saves / 120 reach
+        self.assertEqual(stats["top_by_saves"][0]["slot"], "2026-12-19-1930")
+        out = self.tmp / "insights.csv"
+        self.insights.append_csv(out, rows)
+        self.insights.append_csv(out, rows)
+        lines = out.read_text().splitlines()
+        self.assertEqual(len(lines), 1 + 4)                                 # header + 2 rows × 2 snapshots
+        self.assertTrue(lines[0].startswith("snapshot,slot,label,title"))
+        self.assertIn("followers", self.insights.table(account, rows, stats, note))
 
 
 if __name__ == "__main__":
