@@ -1,0 +1,78 @@
+{
+  "slot": "2026-12-29-1930",
+  "kind": "trend",
+  "title": "This week in *tech*",
+  "subtitle": "A Christmas Day exploit, a new US chip law and India asks how to regulate AI.",
+  "items": [
+    {
+      "tag": "Security",
+      "headline": "Coinbase confirms a deposit bug was exploited on Christmas",
+      "why": "It says only company funds were hit and the bug is patched. Analysts traced about $80M. Money code needs extra tests."
+    },
+    {
+      "tag": "Chips",
+      "headline": "US chip export bill will become law without Trump's signature",
+      "why": "It bans sales of Nvidia's top Blackwell AI chips to China and requires location checks on exported chips."
+    },
+    {
+      "tag": "India IT",
+      "headline": "MeitY asks the public how India should regulate AI",
+      "why": "26 questions, from AI agents to deepfakes. Anyone can send comments until 31 Jan 2027."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Pick one question from MeitY's AI paper, like the one on deepfakes, and email a short answer before 31 Jan. Your view counts."
+  },
+  "caption": "A Christmas Day exploit, a new US chip law and India asks how to regulate AI 🌐\n\n🔹 Coinbase confirmed that attackers exploited a bug in how it processes deposits on 25 December. It says only a small amount of corporate cash was taken, customer funds and accounts were not affected, and the bug is patched. On-chain analysts traced about $80 million in withdrawals; Coinbase has not confirmed the amount.\n🔹 On 27 December, President Trump said he won't sign the Export Controls Modernization Act but will let it become law. Congress passed it unanimously. It bans sales of Nvidia's top Blackwell chips to China, requires location verification on exported advanced chips and raises penalties for violations.\n🔹 MeitY released a consultation paper on 24 December asking whether India needs a dedicated AI law. Its 26 questions cover AI agents acting for people, deepfakes, liability and safety testing for powerful models. Comments are open until 31 January 2027 on the MyGov portal or by email.\n\nYour task: read one question in the MeitY paper and write a 3-line answer in the comments. Best ones might be worth emailing in 👇\n\nSources: Security Affairs, Cointelegraph, ABC News, AP, MeitY, PPC Land, Elets eGov\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, CSS variables & dark mode",
+  "hashtags": [
+    "#technews",
+    "#artificialintelligence",
+    "#learntocode",
+    "#codingforbeginners",
+    "#cybersecurity"
+  ],
+  "alt_text": "Tech News, 29 Dec: This week in tech. A Christmas Day exploit, a new US chip law and India asks how to regulate AI. Three news cards. Security: Coinbase confirms a deposit bug was exploited on Christmas; it says only company funds were hit and the bug is patched, analysts traced about 80 million dollars, and money code needs extra tests. Chips: the US chip export bill will become law without Trump's signature; it bans sales of Nvidia's top Blackwell AI chips to China and requires location checks on exported chips. India IT: MeitY asks the public how India should regulate AI, with 26 questions from AI agents to deepfakes, and anyone can send comments until 31 January 2027. Tip for you: pick one question from MeitY's AI paper, like the one on deepfakes, and email a short answer before 31 January.",
+  "sources": [
+    {
+      "name": "Security Affairs: Attackers exploit Coinbase software flaw to steal $85 million",
+      "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Cointelegraph: Coinbase confirms Christmas Day exploit, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "ABC News: Trump says he won't sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "AP (via Breitbart): Trump says he won't sign chips export control bill but it can become law without him",
+      "url": "https://www.breitbart.com/news/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "MeitY: Regulatory Framework for Artificial Intelligence in India (consultation paper)",
+      "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "PPC Land: India asks who pays when an AI agent oversteps",
+      "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Elets eGov: MeitY Online Safety Consultation Paper",
+      "url": "https://egov.eletsonline.com/2026/12/meity-online-safety-consultation-paper/",
+      "date": "2026-12-25"
+    }
+  ],
+  "series_label": "TECH NEWS · 29 DEC",
+  "track": "Tech News",
+  "accent": "#34d399",
+  "next_up": "Tomorrow · CSS variables & dark mode",
+  "level": ""
+}
