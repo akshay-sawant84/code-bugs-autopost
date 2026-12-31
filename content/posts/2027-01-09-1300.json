@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-09-1300",
+  "kind": "ai_tip",
+  "level": "",
+  "series_label": "AI TIP 5",
+  "track": "AI Tools",
+  "accent": "#ff5fa2",
+  "next_up": "Tonight · Object methods cheat sheet",
+  "title": "Check AI-suggested *packages* exist",
+  "subtitle": "AI tools sometimes invent package names that sound real. Attackers can publish malware under those names.",
+  "points": [
+    "**Look it up first**: `npm view <name>` or pypi.org/project/<name>",
+    "**Found it?** Check downloads, a linked GitHub repo and how old it is",
+    "**Not found?** Ask the AI for an alternative from the official docs"
+  ],
+  "code": {
+    "lang": "text",
+    "file": "prompt.txt",
+    "snippet": "AI said: npm install react-form-validatorz\n\nBefore installing, check it's real:\n$ npm view react-form-validatorz\nnpm error 404 Not Found\n→ The AI made this package up\n\nFound it on npmjs.com? Still check:\n✔ weekly downloads\n✔ a linked GitHub repo\n✔ published years ago, not last week"
+  },
+  "tip": {
+    "label": "Did you know",
+    "text": "Registering the names AIs make up has a name: **slopsquatting**. A one-letter typo trick works the same way."
+  },
+  "caption": "AI Tip 5 📦 Check that AI-suggested packages actually exist\n\nAn AI tool tells you to run npm install some-perfect-package. It sounds right. It might not exist, or worse, someone may have published malware under that exact name.\n\n1️⃣ AI tools can invent package names that sound real. The same fake names can come up again and again\n2️⃣ Attackers can register those names and wait for people to install them. Security researchers call this slopsquatting\n3️⃣ Before installing, run npm view <name>, or open npmjs.com or pypi.org and search for it\n4️⃣ If it exists, look for real weekly downloads, a linked source repo and a long history\n5️⃣ If it doesn't, ask the AI: \"Which package does the official documentation recommend for this?\"\n\nSame rule for pip, npm, cargo and every other package manager.\n\nYour task: open your latest project's package.json or requirements.txt and check one package you never looked up.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Object methods cheat sheet",
+  "hashtags": [
+    "#aitools",
+    "#cybersecurity",
+    "#learntocode",
+    "#programming",
+    "#devsecurity"
+  ],
+  "alt_text": "AI Tip 5: Check AI-suggested packages exist. Subtitle: AI tools sometimes invent package names that sound real, and attackers can publish malware under those names. Points: look it up first with npm view and the package name, or on pypi.org; if you find it, check its downloads, a linked GitHub repo and how old it is; if it's not found, ask the AI for an alternative from the official docs. The example shows an AI suggesting npm install react-form-validatorz, then running npm view react-form-validatorz, which returns npm error 404 Not Found, meaning the AI made the package up. If a package is found on npmjs.com, still check weekly downloads, a linked GitHub repo, and that it was published years ago, not last week. Did you know: registering the names AIs make up is called slopsquatting, and a one-letter typo trick works the same way."
+}

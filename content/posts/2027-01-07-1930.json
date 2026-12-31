@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-07-1930",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 10/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tomorrow · Array methods: map, filter, reduce",
+  "title": "*Array* basics",
+  "subtitle": "One variable, an ordered list of values: names, scores, cart items.",
+  "points": [
+    "Indexes start at `0`; the last item is at `length - 1`",
+    "`push`/`pop` work on the end; `unshift`/`shift` work on the start",
+    "`slice` copies a part; `splice` cuts items out of the original"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const team = [\"Asha\", \"Ravi\", \"Meera\"];\nconsole.log(team[0], team.length); // → Asha 3\nconsole.log(team[team.length - 1]); // → Meera\nteam.push(\"Kabir\");   // add to end\nteam.shift();         // remove from start\nconsole.log(team); // → Ravi, Meera, Kabir\n\nconst nums = [10, 20, 30, 40];\nconsole.log(nums.slice(1, 3)); // → [20, 30]\nconsole.log(nums);   // → unchanged\nnums.splice(1, 2);   // removes 20 and 30\nconsole.log(nums);   // → [10, 40]"
+  },
+  "tip": {
+    "label": "Good to know",
+    "text": "A `const` array can still change: `push` works. `const` only stops you assigning a whole new array to `team`."
+  },
+  "caption": "JavaScript 10/69 📦 Array basics\n\nTen students, ten variables? No: one array holds them all, in order.\n\n🔹 [\"Asha\", \"Ravi\"] creates an array. Items can be any type\n🔹 team[0] is the first item, team.length is the count\n🔹 push adds to the end, pop removes from the end\n🔹 unshift adds to the start, shift removes from the start\n🔹 slice(1, 3) returns a copy from index 1 up to (not including) 3\n🔹 splice(1, 2) removes 2 items starting at index 1, from the original array\n\nEasy way to remember: splice has a \"p\" for \"permanent\".\n\nYour task: start with [\"chai\", \"coffee\"], add \"lassi\" to the end and \"juice\" to the start, then print the length.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Array methods: map, filter, reduce",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 10 of 69, beginner lesson: Array basics. Subtitle: one variable, an ordered list of values like names, scores or cart items. Points: indexes start at 0 and the last item is at length minus 1; push and pop work on the end, unshift and shift work on the start; slice copies a part while splice cuts items out of the original. Code in app.js: team is Asha, Ravi, Meera; team[0] and team.length print Asha 3; team[team.length - 1] prints Meera; push adds Kabir to the end and shift removes Asha, leaving Ravi, Meera, Kabir. Then nums is 10, 20, 30, 40; slice(1, 3) gives 20 and 30 and nums is unchanged; splice(1, 2) removes 20 and 30, leaving 10 and 40. Good to know: a const array can still change with push; const only stops you assigning a whole new array."
+}
