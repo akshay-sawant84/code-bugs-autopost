@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-09-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 13/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Later today · Check AI-suggested packages exist before installing them",
+  "title": "Objects & *JSON*",
+  "subtitle": "Group related values under names, then turn them into text for a server.",
+  "points": [
+    "`user.city` reads a key; `user[field]` reads a key stored in a variable",
+    "A function inside an object is a method; `this` is the object it's called on",
+    "`JSON.stringify` → text, `JSON.parse` → object. Methods are left out"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const user = {\n  name: \"Asha\",\n  city: \"Pune\",\n  greet() { return `Hi, ${this.name}`; },\n};\nconsole.log(user.greet()); // → Hi, Asha\nconst field = \"city\";\nconsole.log(user[field]);  // → Pune\nconst json = JSON.stringify(user);\n// → '{\"name\":\"Asha\",\"city\":\"Pune\"}'\nconst copy = JSON.parse(json);\nconsole.log(copy.name);    // → Asha"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Writing `user.field` when the key name is in a variable. That looks for a key called \"field\": use `user[field]`."
+  },
+  "caption": "JavaScript 13/69 🗂️ Objects & JSON\n\nAn array is a list. An object is a labelled box: name, city, phone, all in one place.\n\n🔹 { name: \"Asha\", city: \"Pune\" }: keys on the left, values on the right\n🔹 Dot notation (user.city) when you know the key\n🔹 Brackets (user[field]) when the key is in a variable or has a space\n🔹 Add or change a key any time: user.age = 21\n🔹 Methods are functions inside the object. this.name means \"this object's name\"\n🔹 JSON.stringify turns an object into text for APIs and localStorage. JSON.parse turns it back\n\nJSON keys always use double quotes, and functions don't survive the trip.\n\nYour task: make a book object with title, author and a describe() method that returns \"<title> by <author>\".\n\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Check AI-suggested packages exist before installing them",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 13 of 69, beginner lesson: Objects and JSON. Subtitle: group related values under names, then turn them into text for a server. Points: user.city reads a key, while user[field] reads a key stored in a variable; a function inside an object is a method, and this is the object it's called on; JSON.stringify turns an object into text and JSON.parse turns it back, leaving methods out. Code in app.js: a user object with name Asha, city Pune and a greet method that returns Hi plus this.name. user.greet() prints Hi, Asha; with field set to city, user[field] prints Pune. JSON.stringify(user) gives the text with name and city only, and JSON.parse of that text gives an object whose name prints Asha. Common mistake: writing user.field when the key name is in a variable; that looks for a key called field, so use user[field]."
+}

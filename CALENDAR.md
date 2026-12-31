@@ -67,15 +67,15 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Sun 27 Dec | 13:00 | Claude Tip 3 |  | Claude tip | Tell Claude WHY, not just WHAT, to get better answers |  | ✅ |
 | Sun 27 Dec | 19:30 | Css 20/38 | Intermediate | Concept | Flexbox vs Grid: when to use which | 1D vs 2D, content-first vs layout-first, using both together | ✅ |
 | Mon 28 Dec | 08:30 | Css 21/38 | Intermediate | Cheat sheet | Centering anything cheat sheet | text, block with margin auto, flex, grid place-items, absolute + transform | ✅ |
-| Mon 28 Dec | 13:00 | Css 22/38 | Intermediate | Lesson | Responsive design & media queries | viewport meta, @media (min-width), breakpoints, fluid images | 📝 |
-| Mon 28 Dec | 19:30 | Css 23/38 | Intermediate | Concept | Mobile-first design | why start small, min-width queries, progressive enhancement, testing on real phones | 📝 |
-| Tue 29 Dec | 08:30 | Css 24/38 | Intermediate | Lesson | Transitions & animations | transition, @keyframes, animation shorthand, timing functions | 📝 |
-| Tue 29 Dec | 13:00 | Css 25/38 | Intermediate | Lesson | Transforms | translate, rotate, scale, transform-origin, GPU-friendly animation | 📝 |
-| Tue 29 Dec | 19:30 | Tech News · 29 Dec |  | Trends | This week in tech |  | 📡 |
-| Wed 30 Dec | 08:30 | Css 26/38 | Intermediate | Lesson | CSS variables & dark mode | --custom-properties, var() with fallback, prefers-color-scheme, theme toggles | 📝 |
-| Wed 30 Dec | 13:00 | Css 27/38 | Advanced | Lesson | Fluid sizing with clamp(), min() & max() | fluid font sizes, clamp(min, preferred, max), min() & max(), fewer media queries | 📝 |
-| Wed 30 Dec | 19:30 | Css 28/38 | Advanced | Lesson | Container queries | container-type, @container, components that adapt, vs media queries | 📝 |
-| Thu 31 Dec | 08:30 | Css 29/38 | Advanced | Lesson | Modern selectors: :has(), :is(), :where() | :has() as a parent selector, :is() grouping, :where() zero specificity, real use cases | 📝 |
+| Mon 28 Dec | 13:00 | Css 22/38 | Intermediate | Lesson | Responsive design & media queries | viewport meta, @media (min-width), breakpoints, fluid images | ✅ |
+| Mon 28 Dec | 19:30 | Css 23/38 | Intermediate | Concept | Mobile-first design | why start small, min-width queries, progressive enhancement, testing on real phones | ✅ |
+| Tue 29 Dec | 08:30 | Css 24/38 | Intermediate | Lesson | Transitions & animations | transition, @keyframes, animation shorthand, timing functions | ✅ |
+| Tue 29 Dec | 13:00 | Css 25/38 | Intermediate | Lesson | Transforms | translate, rotate, scale, transform-origin, GPU-friendly animation | ✅ |
+| Tue 29 Dec | 19:30 | Tech News · 29 Dec |  | Trends | This week in tech |  | ✅ |
+| Wed 30 Dec | 08:30 | Css 26/38 | Intermediate | Lesson | CSS variables & dark mode | --custom-properties, var() with fallback, prefers-color-scheme, theme toggles | ✅ |
+| Wed 30 Dec | 13:00 | Css 27/38 | Advanced | Lesson | Fluid sizing with clamp(), min() & max() | fluid font sizes, clamp(min, preferred, max), min() & max(), fewer media queries | ✅ |
+| Wed 30 Dec | 19:30 | Css 28/38 | Advanced | Lesson | Container queries | container-type, @container, components that adapt, vs media queries | ✅ |
+| Thu 31 Dec | 08:30 | Css 29/38 | Advanced | Lesson | Modern selectors: :has(), :is(), :where() | :has() as a parent selector, :is() grouping, :where() zero specificity, real use cases | ✅ |
 | Thu 31 Dec | 13:00 | Css 30/38 | Advanced | Lesson | Native CSS nesting | & selector, nesting media queries, how deep is too deep, browser support | 📝 |
 | Thu 31 Dec | 19:30 | Css 31/38 | Advanced | Lesson | Logical properties | margin-inline / padding-block, inset, right-to-left languages, why they matter | 📝 |
 | Fri 01 Jan | 08:30 | Css 32/38 | Advanced | Lesson | Modern layout helpers | aspect-ratio, object-fit, scroll-snap, position: sticky patterns | 📝 |
@@ -96,15 +96,15 @@ Generated from `config.yaml` + `curriculum/syllabus.yaml` (Asia/Kolkata). **421 
 | Wed 06 Jan | 08:30 | Javascript 5/69 | Beginner | Lesson | Strings & template literals | quotes vs backticks, ${} interpolation, multi-line strings, immutability | 📝 |
 | Wed 06 Jan | 13:00 | Javascript 6/69 | Beginner | Cheat sheet | String methods cheat sheet | length / at(), includes / startsWith, slice / substring, split / join, trim / padStart / replaceAll | 📝 |
 | Wed 06 Jan | 19:30 | Javascript 7/69 | Beginner | Lesson | Numbers & Math | integers & floats, 0.1 + 0.2, parseInt / Number, toFixed, Math.round / random | 📝 |
-| Thu 07 Jan | 08:30 | Javascript 8/69 | Beginner | Lesson | Conditionals & loops | if / else & ternary, switch, for, while, for...of, break & continue |  |
-| Thu 07 Jan | 13:00 | Javascript 9/69 | Beginner | Lesson | Functions & arrow functions | declaration vs expression, default params, arrow syntax, return |  |
-| Thu 07 Jan | 19:30 | Javascript 10/69 | Beginner | Lesson | Array basics | creating arrays, index & length, push / pop / shift / unshift, slice vs splice |  |
-| Fri 08 Jan | 08:30 | Javascript 11/69 | Beginner | Lesson | Array methods: map, filter, reduce | map transforms, filter selects, reduce accumulates, chaining |  |
-| Fri 08 Jan | 13:00 | Javascript 12/69 | Beginner | Cheat sheet | Array methods cheat sheet | find / findIndex, some / every / includes, sort / toSorted, flat / flatMap, at / indexOf |  |
+| Thu 07 Jan | 08:30 | Javascript 8/69 | Beginner | Lesson | Conditionals & loops | if / else & ternary, switch, for, while, for...of, break & continue | 📝 |
+| Thu 07 Jan | 13:00 | Javascript 9/69 | Beginner | Lesson | Functions & arrow functions | declaration vs expression, default params, arrow syntax, return | 📝 |
+| Thu 07 Jan | 19:30 | Javascript 10/69 | Beginner | Lesson | Array basics | creating arrays, index & length, push / pop / shift / unshift, slice vs splice | 📝 |
+| Fri 08 Jan | 08:30 | Javascript 11/69 | Beginner | Lesson | Array methods: map, filter, reduce | map transforms, filter selects, reduce accumulates, chaining | 📝 |
+| Fri 08 Jan | 13:00 | Javascript 12/69 | Beginner | Cheat sheet | Array methods cheat sheet | find / findIndex, some / every / includes, sort / toSorted, flat / flatMap, at / indexOf | 📝 |
 | Fri 08 Jan | 19:30 | Dev Trends · 08 Jan |  | Trends | Trending for developers this week |  | 📡 |
-| Sat 09 Jan | 08:30 | Javascript 13/69 | Beginner | Lesson | Objects & JSON | keys & values, dot vs bracket, methods, JSON.stringify / parse |  |
-| Sat 09 Jan | 13:00 | Ai Tip 5 |  | AI tip | Check AI-suggested packages exist before installing them |  |  |
-| Sat 09 Jan | 19:30 | Javascript 14/69 | Beginner | Cheat sheet | Object methods cheat sheet | Object.keys / values / entries, Object.assign, Object.freeze, Object.hasOwn, structuredClone |  |
+| Sat 09 Jan | 08:30 | Javascript 13/69 | Beginner | Lesson | Objects & JSON | keys & values, dot vs bracket, methods, JSON.stringify / parse | 📝 |
+| Sat 09 Jan | 13:00 | Ai Tip 5 |  | AI tip | Check AI-suggested packages exist before installing them |  | 📝 |
+| Sat 09 Jan | 19:30 | Javascript 14/69 | Beginner | Cheat sheet | Object methods cheat sheet | Object.keys / values / entries, Object.assign, Object.freeze, Object.hasOwn, structuredClone | 📝 |
 | Sun 10 Jan | 08:30 | Javascript 15/69 | Beginner | Lesson | Destructuring, spread & rest | array destructuring, object destructuring, ...spread, ...rest params |  |
 | Sun 10 Jan | 13:00 | Claude Tip 5 |  | Claude tip | Put long documents first and your question last |  |  |
 | Sun 10 Jan | 19:30 | Javascript 16/69 | Beginner | Lesson | Optional chaining & nullish coalescing | ?., ??, ?? vs \|\|, ??= and \|\|= |  |

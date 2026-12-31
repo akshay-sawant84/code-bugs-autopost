@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-08-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 11/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Later today · Array methods cheat sheet",
+  "title": "Loop less: *map, filter, reduce*",
+  "subtitle": "Three methods that replace most array loops, without changing the original.",
+  "points": [
+    "`map` transforms every item and returns a new array of the same length",
+    "`filter` keeps only the items where your function returns `true`",
+    "`reduce` folds the array into one value; always pass a start value like `0`"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const marks = [35, 82, 67, 91, 48];\nconst bonus = marks.map((m) => m + 5);\n// → [40, 87, 72, 96, 53]\nconst passed = marks.filter((m) => m >= 50);\n// → [82, 67, 91]\nconst total = marks.reduce(\n  (sum, m) => sum + m, 0\n); // → 323\nconst passTotal = marks\n  .filter((m) => m >= 50)\n  .reduce((sum, m) => sum + m, 0);\nconsole.log(passTotal); // → 240"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Using `map` just to loop and print. If you don't use the new array, use `forEach` or `for...of`."
+  },
+  "caption": "JavaScript 11/69 🧮 map, filter, reduce\n\nThe three array methods you'll see in almost every JavaScript codebase (and every React app).\n\n1️⃣ map: same number of items, each one changed. Marks + 5 grace marks\n2️⃣ filter: fewer items, unchanged. Only marks of 50 or more\n3️⃣ reduce: many items in, one value out. sum starts at 0 and adds each mark\n🔹 Chain them: filter first, then reduce, read top to bottom like steps\n🔹 All three return something new; marks stays exactly as it was\n\nYour task: from [120, 45, 300, 80], keep prices above 100 and add them up with filter and reduce.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Array methods cheat sheet",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 11 of 69, beginner lesson: Loop less: map, filter, reduce. Subtitle: three methods that replace most array loops, without changing the original. Points: map transforms every item and returns a new array of the same length; filter keeps only the items where your function returns true; reduce folds the array into one value, so always pass a start value like 0. Code in app.js: marks are 35, 82, 67, 91, 48. map adds 5 to each, giving 40, 87, 72, 96, 53. filter keeps marks of 50 or more, giving 82, 67, 91. reduce adds them all starting from 0, giving 323. A chain of filter then reduce adds only the passing marks and prints 240. Common mistake: using map just to loop and print; if you don't use the new array, use forEach or for...of."
+}

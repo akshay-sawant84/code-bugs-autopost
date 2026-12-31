@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-07-1300",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 9/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tonight · Array basics",
+  "title": "Functions & *arrow functions*",
+  "subtitle": "Write the logic once, name it, reuse it with new inputs.",
+  "points": [
+    "`function greet() {}` declarations can be called before the line they're written on",
+    "`const square = function () {}` expressions work only after that line",
+    "`(n) => n * 2` is an arrow function: one expression, returned automatically"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "console.log(greet(\"Ravi\")); // → Hi, Ravi!\nconsole.log(greet());       // → Hi, friend!\nfunction greet(name = \"friend\") {\n  return `Hi, ${name}!`;\n}\n\nconst square = function (n) {\n  return n * n;\n};\nconst double = (n) => n * 2;\nconsole.log(square(4), double(21)); // → 16 42"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Adding `{ }` to an arrow and getting `undefined`. `(n) => { n * 2 }` needs `return`; `(n) => n * 2` doesn't."
+  },
+  "caption": "JavaScript 9/69 ⚙️ Functions & arrow functions\n\nCopy-pasting the same 5 lines three times? That's a function waiting to happen.\n\n🔹 function greet(name) { ... } is a declaration. It's hoisted, so you can call it above where it's written\n🔹 const square = function (n) { ... } is an expression. Use it only after that line\n🔹 name = \"friend\" is a default parameter, used when nothing is passed\n🔹 return sends a value back. No return means the function gives undefined\n🔹 (n) => n * 2 is an arrow function: short, and the value is returned for you\n🔹 With curly braces, an arrow needs return like any other function\n\nYour task: write an arrow function addTip(bill, percent = 10) that returns the bill plus the tip.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Array basics",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 9 of 69, beginner lesson: Functions and arrow functions. Subtitle: write the logic once, name it, and reuse it with new inputs. Points: function declarations can be called before the line they're written on; function expressions stored in a const work only after that line; n arrow n times 2 is an arrow function with one expression, returned automatically. Code in app.js: greet(\"Ravi\") prints Hi, Ravi! and greet() with no argument prints Hi, friend!, even though the greet declaration with a default parameter of friend comes below the calls. Then square is a function expression returning n times n, double is an arrow function returning n times 2, and square(4), double(21) prints 16 42. Common mistake: adding curly braces to an arrow function and getting undefined; with braces you need return, without them you don't."
+}

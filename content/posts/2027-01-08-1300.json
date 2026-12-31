@@ -1,0 +1,58 @@
+{
+  "slot": "2027-01-08-1300",
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 12/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tonight · Trending for developers this week",
+  "title": "*Array methods* cheat sheet",
+  "subtitle": "Search, check, sort and flatten. `fn` is a function that tests each item.",
+  "table": [
+    [
+      "`arr.find(fn)`",
+      "First item that passes `fn`, or `undefined`"
+    ],
+    [
+      "`arr.includes(x)`",
+      "`true` if `x` is in the array"
+    ],
+    [
+      "`arr.some(fn)`",
+      "`true` if at least one item passes"
+    ],
+    [
+      "`arr.every(fn)`",
+      "`true` only if every item passes"
+    ],
+    [
+      "`arr.findIndex(fn)`",
+      "Index of the first item that passes, or `-1`"
+    ],
+    [
+      "`arr.toSorted(cmp)`",
+      "Sorted copy. For numbers, `cmp` = `(a, b) => a - b`"
+    ],
+    [
+      "`arr.at(-1)`",
+      "Last item. `arr.indexOf(x)` gives a position or `-1`"
+    ],
+    [
+      "`arr.flatMap(fn)`",
+      "`map`, then flatten one level. `flat()` only flattens"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`[10, 9, 1].sort()` gives `[1, 10, 9]`: it sorts as text and changes the array. Pass `(a, b) => a - b`."
+  },
+  "caption": "JavaScript 12/69 📋 Array methods cheat sheet\n\nmap, filter and reduce cover a lot. These cover almost everything else.\n\n🔹 find: get the first matching item (a user by name, an order by ID)\n🔹 includes: is this value in the list? true or false\n🔹 some / every: does any item pass? do all of them?\n🔹 findIndex and indexOf: where is it? -1 means not found\n🔹 toSorted: sorted copy, original array safe. sort() changes the original\n🔹 at(-1): last item without writing arr[arr.length - 1]\n🔹 flat / flatMap: turn [[1, 2], [3]] into [1, 2, 3]\n\nYour task: with scores = [45, 78, 12, 90], use some to check if anyone scored above 80, then print a sorted copy.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: tonight, Trending for developers this week",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jscheatsheet"
+  ],
+  "alt_text": "JavaScript 12 of 69, beginner cheat sheet: Array methods, where fn is a function that tests each item. Table rows: arr.find(fn) gives the first item that passes, or undefined; arr.includes(x) is true if x is in the array; arr.some(fn) is true if at least one item passes; arr.every(fn) is true only if every item passes; arr.findIndex(fn) gives the index of the first item that passes, or -1; arr.toSorted(cmp) gives a sorted copy, where cmp for numbers is a, b arrow a minus b; arr.at(-1) gives the last item, and arr.indexOf(x) gives a position or -1; arr.flatMap(fn) maps then flattens one level, while flat() only flattens. Common mistake: sorting 10, 9, 1 with sort() gives 1, 10, 9 because it sorts as text and changes the array; pass a minus b."
+}

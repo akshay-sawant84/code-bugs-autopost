@@ -1,0 +1,58 @@
+{
+  "slot": "2027-01-09-1930",
+  "kind": "cheatsheet",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 14/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Tomorrow · Destructuring, spread & rest",
+  "title": "*Object* methods",
+  "subtitle": "List, check, copy and lock keys. `user` = `{ name: \"Asha\", city: \"Pune\" }`",
+  "table": [
+    [
+      "`Object.keys(user)`",
+      "Array of keys: `[\"name\", \"city\"]`"
+    ],
+    [
+      "`Object.values(user)`",
+      "Array of values: `[\"Asha\", \"Pune\"]`"
+    ],
+    [
+      "`Object.entries(user)`",
+      "`[key, value]` pairs. Loop with `for...of`"
+    ],
+    [
+      "`Object.hasOwn(obj, k)`",
+      "Is `k` a key of `obj` itself? `true` / `false`"
+    ],
+    [
+      "`Object.assign(a, b)`",
+      "Copies keys of `b` into `a` (changes `a`)"
+    ],
+    [
+      "`Object.fromEntries(p)`",
+      "Object from `[key, value]` pairs"
+    ],
+    [
+      "`Object.freeze(user)`",
+      "No adding, changing or deleting keys"
+    ],
+    [
+      "`structuredClone(user)`",
+      "Deep copy: nested objects copied too"
+    ]
+  ],
+  "tip": {
+    "label": "Common mistake",
+    "text": "`Object.assign` and `freeze` are shallow: nested objects stay shared and editable. Need a full copy? `structuredClone`."
+  },
+  "caption": "JavaScript 14/69 🧰 Object methods cheat sheet\n\nYou made objects. Now loop over them, check them, copy them and lock them.\n\n🔹 keys / values / entries: turn an object into an array you can map or loop\n🔹 hasOwn: does this object have the key? Safer than checking user.city !== undefined\n🔹 assign: copy keys from one object into another (the first one changes)\n🔹 fromEntries: the reverse of entries. Pairs in, object out\n🔹 freeze: lock an object so nobody changes it by accident. In modules, changing it throws a TypeError\n🔹 structuredClone: a true copy, nested objects included\n\nWatch out: const copy = user is not a copy. Both names point to the same object.\n\nYour task: with prices = { chai: 20, samosa: 15, vada: 25 }, use Object.values and reduce to get the total.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, Destructuring, spread & rest",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jscheatsheet"
+  ],
+  "alt_text": "JavaScript 14 of 69, beginner cheat sheet: Object methods. Subtitle: list, check, copy and lock keys, where user is an object with name Asha and city Pune. Table rows: Object.keys(user) gives an array of keys, name and city; Object.values(user) gives an array of values, Asha and Pune; Object.entries(user) gives key and value pairs you can loop with for...of; Object.hasOwn(obj, k) tells you, true or false, whether k is a key of obj itself; Object.assign(a, b) copies the keys of b into a and changes a; Object.fromEntries(p) builds an object from key and value pairs; Object.freeze(user) stops adding, changing or deleting keys, which only works at the top level; structuredClone(user) makes a deep copy where nested objects are copied too. Common mistake: Object.assign and freeze are shallow, so nested objects stay shared and editable; for a full copy use structuredClone."
+}

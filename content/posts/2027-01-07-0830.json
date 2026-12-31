@@ -1,0 +1,34 @@
+{
+  "slot": "2027-01-07-0830",
+  "kind": "lesson",
+  "level": "beginner",
+  "series_label": "JAVASCRIPT 8/69",
+  "track": "JavaScript",
+  "accent": "#f7df1e",
+  "next_up": "Later today · Functions & arrow functions",
+  "title": "*Conditionals* & loops",
+  "subtitle": "Make your code choose with `if`, and repeat work with loops instead of copy-paste.",
+  "points": [
+    "`if / else` runs one block or the other; `cond ? a : b` is the one-line version",
+    "`switch` compares one value against many `case`s. Add `break` to each",
+    "`for...of` walks an array; `continue` skips an item, `break` stops the loop"
+  ],
+  "code": {
+    "lang": "javascript",
+    "file": "app.js",
+    "snippet": "const runs = 47;\nif (runs >= 50) {\n  console.log(\"Fifty!\");\n} else {\n  console.log(`${50 - runs} to go`);\n} // → 3 to go\n\nconst overs = [4, 12, 0, 6];\nfor (const score of overs) {\n  if (score === 0) continue; // skip maidens\n  console.log(score); // → 4, 12, 6\n}"
+  },
+  "tip": {
+    "label": "Common mistake",
+    "text": "Writing `if (x = 5)`. One `=` assigns, so it's always true. Compare with `===`."
+  },
+  "caption": "JavaScript 8/69 🔁 Conditionals & loops\n\nEvery app makes decisions (passed or failed?) and repeats work (print every score). Here's how.\n\n🔹 if / else if / else: the first true condition wins\n🔹 Ternary: const label = runs >= 50 ? \"Fifty\" : \"Not yet\"\n🔹 switch (day) { case \"Sat\": ... break; } for one value with many options. Forget break and it falls into the next case\n🔹 for (let i = 0; i < 5; i++) counts; while (cond) repeats until cond is false\n🔹 for...of gives you each item of an array, no index needed\n🔹 continue skips to the next item, break leaves the loop\n\nYour task: loop over [12, 7, 50, 3] and print \"Half-century!\" only for scores of 50 or more.\n\n\n💾 Save this for later\n👉 Follow @code_bugs: later today, Functions & arrow functions",
+  "hashtags": [
+    "#javascript",
+    "#webdevelopment",
+    "#learntocode",
+    "#codingforbeginners",
+    "#jsbasics"
+  ],
+  "alt_text": "JavaScript 8 of 69, beginner lesson: Conditionals and loops. Subtitle: make your code choose with if, and repeat work with loops instead of copy-paste. Points: if/else runs one block or the other, and the ternary condition ? a : b is the one-line version; switch compares one value against many cases, with a break in each; for...of walks an array, continue skips an item and break stops the loop. Code in app.js: with runs set to 47, an if/else prints Fifty! when runs is 50 or more, otherwise prints 3 to go. Then a for...of loop over the overs 4, 12, 0, 6 skips the 0 with continue and prints 4, 12 and 6. Common mistake: writing if (x = 5); a single equals sign assigns, so it is always true; compare with triple equals."
+}
