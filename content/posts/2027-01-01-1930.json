@@ -1,0 +1,73 @@
+{
+  "slot": "2027-01-01-1930",
+  "kind": "trend",
+  "title": "New year, new *releases* for devs",
+  "subtitle": "FastAPI talks to AI agents, Node.js 27 takes shape and Ruby gets a faster JIT.",
+  "items": [
+    {
+      "tag": "Python",
+      "headline": "FastAPI 0.169 adds MCP support with `app.mcp()`",
+      "why": "Turn a Python function into a tool that AI assistants like Claude can call. 0.170 adds auto `HEAD` for `GET` routes."
+    },
+    {
+      "tag": "Node.js",
+      "headline": "Node.js 27 alpha: `navigator` and `URLPattern` now stable",
+      "why": "Node 27 is the first on the new yearly cycle: 6 months Alpha, 6 months Current, then LTS."
+    },
+    {
+      "tag": "Languages",
+      "headline": "Ruby 4.1 makes its ZJIT compiler production-ready",
+      "why": "It uses 16% less memory than Ruby 4.0 on railsbench. Ruby ships a new version every 25 December."
+    }
+  ],
+  "tip": {
+    "label": "For you",
+    "text": "Build a tiny MCP server: `uv add \"fastapi[standard,mcp]\"`, add one `@mcp.tool` function, then list it with `fastmcp list`."
+  },
+  "caption": "New year, new releases: FastAPI can now talk to AI agents 🤖\n\n🔹 FastAPI 0.169.0 (27 December) adds MCP support. mcp = app.mcp() creates a Model Context Protocol server at /mcp, and a one-line decorator, mcp.tool, turns a normal Python function into a tool that AI assistants can discover and call. Install it with the mcp extra: fastapi[standard,mcp]. A day later, 0.170.0 added automatic HEAD support for GET routes.\n🔹 Node.js 27.0.0-alpha.0.6.0 (30 December) marks the global navigator and URLPattern as stable and adds File API support. Node 27 is the first major on the new yearly cycle: six months of Alpha, six months as Current, then LTS. It's an alpha, so try it, but keep Node 26 LTS for real projects.\n🔹 Ruby 4.1.0 (25 December) makes the ZJIT compiler ready for production (turn it on with --zjit) and uses 16% less memory than Ruby 4.0 on railsbench. Ractors get their own garbage collection, which made a 16-worker benchmark about 8.6x faster.\n\nYour task: follow the FastAPI MCP tutorial and build one tool, like get_score(team) for cricket scores. Comment 🛠️ when it works 👇\n\nSources: FastAPI on GitHub, FastAPI docs, Node.js Blog, Node.js Releases, ruby-lang.org\n\n💾 Save this for later\n👉 Follow @code_bugs: tomorrow, CSS architecture: BEM, utility-first & CSS Modules",
+  "hashtags": [
+    "#fastapi",
+    "#nodejs",
+    "#learntocode",
+    "#codingforbeginners",
+    "#devnews"
+  ],
+  "alt_text": "Dev Trends, 01 Jan: New year, new releases for devs. FastAPI talks to AI agents, Node.js 27 takes shape and Ruby gets a faster JIT. Three cards. Python: FastAPI 0.169 adds MCP support with app.mcp(); turn a Python function into a tool that AI assistants like Claude can call, and 0.170 adds automatic HEAD for GET routes. Node.js: the Node.js 27 alpha makes navigator and URLPattern stable; Node 27 is the first on the new yearly cycle of 6 months Alpha, 6 months Current, then LTS. Languages: Ruby 4.1 makes its ZJIT compiler production-ready and uses 16% less memory than Ruby 4.0 on railsbench; Ruby ships a new version every 25 December. Tip for you: build a tiny MCP server by installing fastapi with the standard and mcp extras, adding one mcp.tool function, then listing it with fastmcp list.",
+  "sources": [
+    {
+      "name": "FastAPI on GitHub: Release 0.169.0 (MCP support with app.mcp())",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "FastAPI docs: MCP - Model Context Protocol",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "FastAPI on GitHub: Release 0.170.0 (automatic HEAD for GET routes)",
+      "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.0",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Node.js Blog: Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Node.js: Node.js Releases (annual release cycle from Node.js 27)",
+      "url": "https://nodejs.org/en/about/previous-releases",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "ruby-lang.org: Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "date": "2026-12-25"
+    }
+  ],
+  "level": "",
+  "series_label": "DEV TRENDS · 01 JAN",
+  "track": "Dev Trends",
+  "accent": "#fbbf24",
+  "next_up": "Tomorrow · CSS architecture: BEM, utility-first & CSS Modules"
+}
