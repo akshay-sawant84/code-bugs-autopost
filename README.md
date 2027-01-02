@@ -158,6 +158,7 @@ duplicate runs are harmless (a post never goes out twice).
 | Fewer posts a week | Delete a line from `schedule.slots` (the path just takes longer) |
 | Add topics | Add items to `curriculum/syllabus.yaml` (counters like 12/34 update) |
 | Write posts on your machine | Open the repo in Claude Code → `/generate-posts 10 6` or `/write-trend-post` |
+| See how posts perform | Actions → **Weekly insights** (or `python scripts/insights.py`); plan in [`MARKETING.md`](MARKETING.md) |
 
 ## Local commands
 
@@ -188,6 +189,8 @@ content/published.json               what has been posted (written by the publis
 templates/post.html.j2               the post design (dark + light; code, cards, concept badge)
 samples/                             layout samples, never published
 brand/                               logo, profile picture, bio options
-scripts/                             plan, validate, render, publish, refresh_token, check_schedule, …
-.github/workflows/                   generate (weekly), trends (same day), publish, refresh-token, check
+MARKETING.md                         growth plan: profile, formats, launch, daily loop, KPIs
+marketing/                           launch copy, the "Start here" post, weekly insights.csv
+scripts/                             plan, validate, render, publish, insights, refresh_token, check_schedule, …
+.github/workflows/                   generate (weekly), trends (same day), publish, insights (weekly), refresh-token, check
 ```
